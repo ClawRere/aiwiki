@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>工具目录：Designeer / LeiBox / DesignBookmark - AI Wiki 动效知识库</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><h1><a href="index.html">AI Wiki · 动效知识库</a></h1>
+<p>Motion / 动效资料整理 · aiwiki.ldddd.eu.org</p></header>
+<nav class="main"><a href="index.html">首页</a><a href="prompts-basic.html">16 种基础提示词</a><a href="prompts-advanced.html">8 种高级提示词</a><a href="micro-interactions.html">36 微交互</a><a href="names.html">44 个动效名字</a><a href="motion-120.html">Motion Prompt 120</a><a href="tools.html" class="active">工具目录</a><a href="frameworks.html">视频与渲染框架</a><a href="six-terms.html">六词调研</a><a href="qq-motion.html">QQ 动效截图</a><a href="summary.html">学习总结</a></nav>
+<main>
+<h1>工具目录：Designeer / LeiBox / DesignBookmark</h1>
+<p style="color:#475569">找界面、动效、组件工具时先查的三个站。</p>
+<h1>Designeer 学习整理（2026-11-03，用户 QQ 确认“加上”）</h1>
+<ul>
+<li>网址：https://designeer.xyz</li>
+<li>定位：给设计师 / 前端开发者的精选目录站，不是工具本身，不是智能家居产品。</li>
+<li>规模：422 个工具，17 个区，人工精选、不排名。组件库 109 个、Agents &amp; MCP 35 个、Motion 11 个、Type 7 个、Color 5 个、Shaders 7 个、白板 4 个；另有 132 位设计工程师（每人一句话介绍）。</li>
+<li>V2 新版：界面重做、独立创作者 / 工作室视觉作品、收藏夹 + 文件夹；月访问 10 万+，推广位 49 美元起。</li>
+<li>Agent 友好入口（以后找工具先查它）：llms.txt、llms-full.txt（422 条一行一条）、skill.md、agent-permissions.json、WebMCP 只读工具（search_tools、list_sections、get_section）。WebMCP 仍是 W3C 草案、需浏览器 flag，今天不一定能直接调。</li>
+<li>与现有学习线的关系：</li>
+<li>motion-prompt（120 个动效术语）：管“效果叫什么”。</li>
+<li>designeer（422 个工具）：管“用什么工具做”。</li>
+<li>合起来补：公众号排版、文本创作、小八界面。</li>
+<li>与 AURA Grid 无关：AURA 是私有云智能家居中台，别混线。</li>
+<li>风险：单人维护、无 GitHub 仓库、无开源协议、不可自部署；赞助位明码标价，不当中立排名。</li>
+<li>使用口径：以后用户说“找个界面 / 动效 / 组件工具”时，先查 designeer 的 llms-full.txt 或分区，再给具体工具名和链接，不凭印象编。</li>
+</ul>
+<h1>LeiBox（leibox.pantoria.cn）调研笔记</h1>
+<p>调研时间：2026-11-11 22:0x（用户 QQ 让了解 leibox.pantoria.cn）
+调研方式：经代理 curl 直拉首页 + /docs/installation 页面全文、GitHub API 核实仓库、两次网页搜索（均无独立报道）</p>
+<h2>结论一句话</h2>
+<p>LeiBox 是个人开发者“雷师傅”做的免费 UI 灵感与交互组件收藏站：58 个可交互动效组件，带真实演示和六框架源码包，还能装成 AI Skill 让 Claude Code / Codex 直接调用——本质上是一个前端动效素材库，不是产品、不是 SaaS、不用登录、没有付费项。</p>
+<h2>网站是什么</h2>
+<ul>
+<li>网址：https://leibox.pantoria.cn</li>
+<li>定位（站内自述）：“个人收藏的 UI 灵感、交互实验与设计参考，供学习研究用”（meta description 原文：LeiBox is a personal collection of UI inspiration, interaction experiments and design references for learning and research.）</li>
+<li>作者：雷师傅（GitHub 账号 leishifu666，2024-12-10 注册，18 个公开仓库）</li>
+<li>技术：Next.js 站点（Geist 字体、_next 静态资源），中文字体用小米 MiSans VF</li>
+<li>内容量：58 个组件，持续精选更新中；分类有画布交互（7）、面板形变（6）、拖拽与聚焦（5）、文字选区（2）、菜单交互（2）、页面模板（1）、动效交互等</li>
+<li>组件举例：玻璃文件夹展开、点阵波纹与旋涡、字符鲨鱼追踪价格路径、蜘蛛牵引切歌、AI 品牌封面三联卡片、模型思考强度滑块、Agent 对话输入框、验证码输入验证、弹性图片手风琴、墨水扩散图片轮播等</li>
+<li>每个组件都有真实运行演示（先点开、拖一拖、玩一玩），再看文档和代码；多数示例提供 React、Vue、Svelte、Solid、Preact、原生 TypeScript 六种版本</li>
+<li>使用方式：打开示例、选框架、核对来源与许可、复制完整文件、只装项目所缺的依赖；代码直接复制进自己仓库，不会自动更新</li>
+</ul>
+<h2>AI 接入（LeiBox Skill / MCP）</h2>
+<ul>
+<li>安装命令（站内给出）：<code>npx skills add https://leibox.pantoria.cn --skill leibox</code></li>
+<li>作用：安装一次后，AI（Claude Code、Codex，演示图里还有 Cursor）可按需求找组件、选框架、把完整源码拉进项目</li>
+<li>站内另有 /docs/mcp 页面（MCP 接入文档，本次未细读）</li>
+<li>这是该站与常见组件库最大的不同：整个目录同时服务人和 AI agent</li>
+</ul>
+<h2>关键事实（已核实）</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>事实</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>网站可访问</td>
+<td>经代理 HTTPS 200，首页 175KB；直连超时（本机直连 20 秒无响应，走代理正常）</td>
+<td>2026-11-11 实测</td>
+</tr>
+<tr>
+<td>GitHub 仓库</td>
+<td>https://github.com/leishifu666/LeiBox</td>
+<td>GitHub API</td>
+</tr>
+<tr>
+<td>仓库创建时间</td>
+<td>2026-10-22</td>
+<td>GitHub API</td>
+</tr>
+<tr>
+<td>Star / Fork</td>
+<td>224 / 27（2026-11-11 查询时）</td>
+<td>GitHub API</td>
+</tr>
+<tr>
+<td>最近更新</td>
+<td>2026-11-11（查询当天仍在更新）</td>
+<td>GitHub API</td>
+</tr>
+<tr>
+<td>仓库描述</td>
+<td>“为你的页面，挑一箱好玩的组件。可交互演示、组件文档与六框架代码包，支持 LeiBox Skill 按需检索和接入。仅供学习使用，复用请遵循来源与许可。”</td>
+<td>GitHub API</td>
+</tr>
+<tr>
+<td>许可</td>
+<td>仓库 license 为 Other / NOASSERTION（无标准开源协议）；站内 FAQ：“仅供学习使用。各条目遵循各自的来源和许可”</td>
+<td>GitHub API + 站内 FAQ</td>
+</tr>
+<tr>
+<td>费用</td>
+<td>未见任何付费项/价格页，全站免费浏览、免费复制学习</td>
+<td>首页 + /docs/installation 全文</td>
+</tr>
+<tr>
+<td>登录</td>
+<td>浏览、演示、复制代码均无需登录；站内只有“联系与投稿”表单（推荐组件、参考链接、称呼、回复邮箱选填）</td>
+<td>首页全文</td>
+</tr>
+<tr>
+<td>投稿</td>
+<td>投稿内容经查看后再收录，需附原始来源</td>
+<td>首页全文</td>
+</tr>
+</tbody>
+</table>
+<h2>可信度判断</h2>
+<ul>
+<li><strong>真实个人项目，可信度中等偏高</strong>：GitHub 仓库真实存在、持续更新（当天还在提交）、Star 224 不算高但与 2026-10-22 建站时间相符；作者身份只有网名“雷师傅”，无实名、公司或联系方式之外的信息。</li>
+<li><strong>无独立第三方报道</strong>：两次网页搜索（“leibox pantoria”“LeiBox 雷师傅 UI 组件库”）均未找到介绍该站的文章，只有同名无关产品（韩国法律科技 LBOX、LeadBoxer 等），说明这是个很新的小众个人站。</li>
+<li><strong>合规性未核实</strong>：页面页脚未见 ICP 备案号；母域名 pantoria.cn 根地址两次请求均无响应（000），无法确认主站情况。仅供学习参考，不建议在正式商用项目里直接照搬组件而不核对各条目的原始许可。</li>
+<li><strong>安全方面</strong>：站内无登录、无支付、无可疑下载项；复制代码前站内明确提示“核对来源与许可”“在自己的项目中验证实际渲染、交互与卸载清理”，态度谨慎，未见钓鱼或收费陷阱迹象。</li>
+</ul>
+<h2>与用户的相关性</h2>
+<p><strong>相关，且正好落在用户已有的工具清单方向上：</strong></p>
+<ol>
+<li><strong>Designeer / motion-prompt 同类</strong>：用户 2026-11-03 已把 https://designeer.xyz 列为常用工具清单（“以后找界面/动效/组件工具先查它，与 motion-prompt 搭配用”）。LeiBox 就是同一类东西——界面/动效/组件工具，且自带 58 个可直接玩的真实演示，比纯目录更进一步。可考虑加入常用工具清单（需用户点头）。</li>
+<li><strong>AI Skill 接入方式与用户现有工作流同构</strong>：用户 2026-11-08/09 刚装了一批 skill（含 local-motion-prompt）；LeiBox Skill（<code>npx skills add … --skill leibox</code>）是同款用法，Claude Code / Codex 可直接调全站组件，适合以后做网页、artifact 页面或小八相关界面时调用。</li>
+<li><strong>可能用得上的场景</strong>：小七的图片/视频学习站（artslug.ldddd.eu.org）、各类 artifact 页面、公众号之外的网页小项目——需要动效细节时可来这里挑。但注意：这是前端组件库，不是内容创作工具，与公众号写稿无直接关系。</li>
+<li><strong>不相关的事项</strong>：与考公、求职、追尾索赔、健康、Saltline 游戏本身均无直接关系。</li>
+</ol>
+<h2>注意事项</h2>
+<ul>
+<li>仅供学习使用：各组件条目遵循各自原始来源的许可，复制进商用项目前务必逐条核对许可；仓库本身没有标准开源协议（NOASSERTION）。</li>
+<li>站点很新（2026-10-22 建库），内容量 58 个组件，未来可能增减；Star 224 属于小众项目，社区支持有限。</li>
+<li>直连访问曾超时，走代理才通；用户在国内正常访问应无此问题（本次为本机网络环境所致，未核实国内访问情况）。</li>
+<li>未核实项：母域名 pantoria.cn 的归属与用途（根地址无响应）；MCP 接入的具体配置（仅确认有 /docs/mcp 页面）；各组件原始来源与许可的逐条情况（站内称每条目保留来源与许可，本次未逐条核对）。</li>
+</ul>
+<h1>DesignBookmark Motion（designbookmark.com/motion）调研笔记</h1>
+<p>整理时间：2026-11-28。用户 2026-11-28 12:06 经 QQ：“学习：https://designbookmark.com/motion”。来源：站点原文（2026-11-28 读取）+ 多方评测/技能文档交叉核实。</p>
+<h2>站点是什么</h2>
+<p>DesignBookmark（designbookmark.com）是一个设计资源导航站：面向设计师的 all-in-one 资源目录，收录 2200+ 资源，分 Motion、Development、Marketing &amp; Growth 等类目，另有每周通讯 The weekly drop。首页多为赞助工具条目（Shutterstock、Bolt.new、Wix Studio 等）。</p>
+<p>Motion 分区是 2026 年 11 月中旬新开的栏目（相关帖子 2026-11-12 至 11-16）。</p>
+<h2>Motion 分区内容</h2>
+<p>口号：“Animated components, running live. Copy one for Claude or Codex, paste it into your project, and it builds it for you.”</p>
+<ul>
+<li><strong>76 个动效组件</strong>（站方/多方口径；本次文本抓取列出 54 个标题，页面为 JS 动态加载，数量会变，以站内实时为准）。</li>
+<li>每个卡片都是可交互的真实演示，点开能直接玩；卡片上有三个按钮：Copy for Claude、Copy for Codex、Copy code。</li>
+<li>分类筛选：All、Buttons、Inputs、Navigation、Cards、AI、Text、Saved。</li>
+<li>提示词指向组件的 HTML 文件、附近的 CSS/JS，以及共享文件 <code>designbookmark.com/motion-src/shared/</code>（tokens.css、base.css、motion.js，含弹簧刚度/阻尼/质量等参数）。Copy code 可能返回带内嵌样式脚本的完整 HTML 页，需从演示环境里抽出组件、按项目字体与配色收敛。</li>
+<li>部分卡片是第三方作者的（Kokonut UI、SmoothUI 等），同名会重名（如 Command button 在 DesignBookmark 和 Kokonut UI 下都有），复制前认准作者。</li>
+<li>另有同名 Claude Code Agent Skill（awesomeskills.dev 有收录）：教 agent 打开 Motion 页、按卡片取提示词或源码再落到项目里。</li>
+</ul>
+<h2>代表组件（本次抓取的 54 个标题，节选）</h2>
+<p>按钮类：Magnetic button（磁吸按钮）、Command button、Hold to publish（长按发布）、Like burst、Copy button、Loading to success；
+输入类：Springy input、Jelly slider（果冻滑块）、Tag input、OTP code、Password strength、Number stepper、Range slider、Toggle switch；
+导航/容器：Spring dropdown、Morph island、Command palette、Tab pill、Bottom bar、Segmented control、Step progress、Swipe deck、Expand card、Fan cards；
+AI 类：Thinking sphere、Streaming reply、Ghost suggestion、Goo thinking、Prompt box；
+文字类：Word roll、Scramble text（乱码解码）、Read along、Roll links、Weight wave、Goo morph；
+其他：Dust delete、Storage meter、Mention picker、Invite people、Focus mode、Plan switch、Letter limit、Pull cord、Morph tooltip、File drop、Rubber dock、Parallax ticket、Glass lens、Pull to refresh、Stat card、Profile card、Date range。</p>
+<h2>与已有沉淀的对照</h2>
+<ul>
+<li><strong>motion-prompt（120 个编号动效，MIT，已装 local-motion-prompt）</strong>：给动效起准确名字 + 规格；DesignBookmark 是现成可玩组件 + 可复制提示词。互补：一个定名，一个给成品。</li>
+<li><strong>LeiBox（58 个可交互组件，六框架源码，可装 Skill，无标准协议仅供学习）</strong>：精神最像（现场演示 + 代码）；区别是 DesignBookmark 提示词优先、直接喂 Claude/Codex，且含第三方组件；LeiBox 是代码优先、六框架直出。</li>
+<li><strong>Designeer</strong>：同为精选目录；DesignBookmark 更广（全部设计资源），Designeer 偏设计师/前端工具。</li>
+<li><strong>MotionGit（.motion 视频模板）</strong>：出视频；DesignBookmark 出网页 UI 组件，不是一条线。</li>
+<li><strong>16 种/8 种高级动效提示词清单（2026-11-27/28 已学）</strong>：Magnetic button、Scramble text（≈文字解码）、Word roll 等有概念重叠；DesignBookmark 的价值是现场可玩 + 一键复制提示词，不用再手写提示词。</li>
+</ul>
+<h2>注意点</h2>
+<ul>
+<li><strong>无明确协议</strong>：站内未声明复制片段的 license（theindependentai.com 2026-11-22 明确提醒）。学习、自用页面没问题；商用前须先确认授权。第三方卡片各有各的来源与协议。</li>
+<li>组件数量与内容会变；复制前以卡片实时内容为准。</li>
+</ul>
+<h2>结论（实际价值）</h2>
+<p>对用户最直接可用的动效资源站：做网页、空间要加动效时，先上这站挑一个现成的，复制 Claude/Codex 提示词喂给 Muse（或 codex-home），比从零写提示词快；现场能试手感再决定。适合 Muse Dash、考公每日练页面、H5 小队页、图片视频学习站这类页面的动效升级。Skill 是否装（awesomeskills 有同名 skill），等用户一句话。</p>
+<div class="src">来源文件：<code>designeer.md</code>、<code>leibox-pantoria.md</code>、<code>designbookmark-motion.md</code>（~/workspace/learning/）。内容保持原文原意，未编造。</div>
+</main>
+<footer>AI Wiki 动效知识库 · 内容来自本地学习笔记整理 · 公开资料，无任何账号、密码与密钥。</footer>
+</body>
+</html>
