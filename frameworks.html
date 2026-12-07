@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>视频与渲染框架 - AI Wiki 动效知识库</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><h1><a href="index.html">AI Wiki · 动效知识库</a></h1>
+<p>Motion / 动效资料整理 · aiwiki.ldddd.eu.org</p></header>
+<nav class="main"><a href="index.html">首页</a><a href="prompts-basic.html">16 种基础提示词</a><a href="prompts-advanced.html">8 种高级提示词</a><a href="micro-interactions.html">36 微交互</a><a href="names.html">44 个动效名字</a><a href="motion-120.html">Motion Prompt 120</a><a href="tools.html">工具目录</a><a href="frameworks.html" class="active">视频与渲染框架</a><a href="six-terms.html">六词调研</a><a href="qq-motion.html">QQ 动效截图</a><a href="summary.html">学习总结</a></nav>
+<main>
+<h1>视频与渲染框架</h1>
+<p style="color:#475569">openmotion、lemo-opuscar、MotionGit、scroll-motion、PixelFX 调研笔记。</p>
+<h1>openmotion 调研（2026-12-04，用户经 QQ 让了解）</h1>
+<h2>认定对象</h2>
+<p><strong>nexu-io/openmotion</strong>——同名仓库有三个，以用户上下文判定是这一个：
+- nexu-io/openmotion：Claude Motion / CapCut 开源平替，全栈 agent 视频工作室，~18.3k star（2026-12-02），Apache-2.0
+- Hada45/Open-Motion：浏览器版 Alight Motion 平替，仍是原型，仅 18 star，MIT
+- Yuan-ManX/open-motion：AI 原生动效运行时 + MCP，255 star</p>
+<h2>一句话</h2>
+<p>开源全栈 agent 视频工作室：传一段参考视频或贴个社媒链接，agent 按你的品牌素材和文案重做成可编辑的动效视频，导出 MP4。</p>
+<h2>核心机制</h2>
+<ul>
+<li><strong>视频即代码</strong>：场景、字幕、转场、时间轴写成 HTML/CSS/JS；实拍/生成片段、图片、音乐、旁白作为素材放进合成</li>
+<li><strong>Motion.md</strong>：Markdown 格式，记分镜顺序、时间、转场与可替换素材；库里 300+ 份指南；可分享复用</li>
+<li><strong>Studio</strong>：可视化编辑器里调时间轴、改文案、换素材，导出 MP4（YouTube / Shorts / Reels / TikTok）</li>
+<li><strong>多模态生成</strong>：Model Gateway 接 GPT Image 2.6、Seedance 2.5、Suno、Eleven v4 等（fal.ai / Atlas Cloud）</li>
+<li><strong>BYOA / BYOK</strong>：自带 agent、自带 key；软件免费、无订阅、无按次渲染费，agent 与媒体商用量走自己的账单</li>
+</ul>
+<h2>与用户现有线的关系</h2>
+<ul>
+<li><strong>就是 html-anything 改名后的仓库</strong>：nexu-io/html-anything → nexu-io/openmotion，老版在 legacy 分支；用户 2026-12-01/02 刚学过 html-anything（微信 juice 导出、skill 硬约束写法）</li>
+<li><strong>HyperFrames 是其渲染底座</strong>：HyperFrames 工程 ZIP 可直接导入 OpenMotion 继续编辑（用户 2026-12-02 刚调研过 HyperFrames）</li>
+<li><strong>支持 DSH 与 WorkBuddy</strong>：官方点名有安装说明的 agent：WorkBuddy、Codex、Claude Code、DeepSeek Harness；共支持 22 个本地 agent——家里 dsh 与 workbuddy 都在列</li>
+<li>契合短视频/自媒体线：参考视频复刻 + 品牌 kit，竖屏导出</li>
+</ul>
+<h2>接入方式</h2>
+<ol>
+<li><strong>Skill（云端 MCP，推荐试水）</strong>：<code>npx skills add nexu-io/openmotion --skill openmotion</code>，再按 docs/install.md 走 OAuth 2.1 接云端 Streamable HTTP <code>/mcp</code>，不用本地运行时</li>
+<li><strong>桌面端</strong>：OpenDesign 客户端，macOS/Windows 安装包（GitHub Releases <code>desktop-v*</code>，已签名；Windows 有安装版与便携版）</li>
+<li><strong>本地源码</strong>：Node.js 26.11.1 + Chrome/Chromium + FFmpeg/FFprobe；<code>npm ci</code> → <code>npm run build:studio</code> → <code>npm start</code></li>
+<li>ChatGPT Marketplace 一键安装也有</li>
+</ol>
+<h2>注意</h2>
+<ul>
+<li>项目很新（2026-11 月才起来，last commit 2026-11-26，最新 release v0.2.1 2026-11-21），更新快；个别安全扫描对 openmotion 等条目标了 Snyk Warn，装前再核一遍</li>
+<li>本地源码跑要 Node 26.11.1，本机是 Node 24.22.1——要本地跑得升级 Node，或走桌面端/云端 MCP</li>
+<li>媒体生成费用自理；凭据留在自己的 workspace，不进视频工程</li>
+</ul>
+<h2>来源</h2>
+<ul>
+<li>仓库：https://github.com/nexu-io/openmotion</li>
+<li>安装文档：https://github.com/nexu-io/openmotion/blob/main/docs/install.md</li>
+<li>指南：https://indieport.co/tool/openmotion-nexu-io、https://docs.corpusiq.io/docs/hermes/skills/catalog/nexu-io-openmotion-setup</li>
+</ul>
+<h1>lemo-opuscar 调研（2026-12-03，用户经 QQ 让了解）</h1>
+<h2>一句话</h2>
+<p>开源 Claude Code 插件/技能，让 coding agent 不用视频生成模型、纯靠写代码拍短片。作者 Lemomo（LemoLab），仓库 github.com/lemomo-ai/lemo-opuscar，2026-09-26 建库，11 月底 2.2 万+ star（10 月 12 日才约 2000，涨得极快）。</p>
+<h2>怎么做片</h2>
+<ul>
+<li>画面：Canvas/WebGL 网页逐帧渲染（headless Chrome 抓帧）</li>
+<li>配乐：免费采样库拼原声 + 合成</li>
+<li>旁白：TTS（经语音识别校验）</li>
+<li>合成：ffmpeg；时间线驱动画面、声音、字幕</li>
+<li>不用任何视频生成模型、不用现成素材</li>
+</ul>
+<h2>规模</h2>
+<ul>
+<li>v2.0（2026-11-12）：99 种影片风格，15 个分类（水彩、水墨、16-bit 像素 RPG、白板手绘、粉笔板等）</li>
+<li>每种风格 = 一份风格提示词（styles/<style>/STYLE.md）+ 一部代码拍成的样片</li>
+<li>代表作 OPUSCAR 98：6 分 31 秒，1927–2025 年 98 部奥斯卡最佳影片各用一种风格重画（77 部 2D、4 部 2.5D、17 部 3D），有 1080p 下载</li>
+<li>早期版本：43 种（9 月底）→ 66 种（10 月底）→ 99 种（11 月 12 日）</li>
+</ul>
+<h2>安装与要求</h2>
+<pre><code class="language-bash">claude plugin marketplace add lemomo-ai/lemo-opuscar
+claude plugin install lemo-opuscar@lemolab
+</code></pre>
+<p>或 clone 仓库后在里面跑 <code>claude</code>；也可把 <code>plugin/skills/lemo-opuscar/</code> 拷进其他 agent 的 skills 目录。
+- 要求：Node 20+、ffmpeg 7+、Python 3.11+（或 uv）；3D/着色器重的风格想要 GPU
+- 风格针对 Claude Opus 5.5 调校，README 两次警告：换别的模型可能复现不了
+- 许可证：代码与文档 MIT；样片与静帧 CC BY 4.0（署名 LemoLab 即可商用）
+- 成本：软件免费，但一部片约 30–60 分钟 agent 时间 + 大量 token</p>
+<h2>与用户现有线的关系</h2>
+<ul>
+<li>与 2026-12-02 学的 HyperFrames 同路（代码出片），但 lemo-opuscar 是 agent 全流程导演 + 99 种风格库；HyperFrames 是 HTML→MP4 渲染框架</li>
+<li>与 mg-styles-15、motion-prompt 同属动效/风格库线，可作短视频风格参考</li>
+<li>限制：用户主力机跑的是 dsh（DeepSeek），不是 Claude Code/Opus 5.5，真要跑片效果可能打折；先借鉴风格库和做法更实际</li>
+</ul>
+<h2>来源</h2>
+<ul>
+<li>仓库：https://github.com/lemomo-ai/lemo-opuscar</li>
+<li>画廊：https://lemomo-ai.github.io/lemo-opuscar/</li>
+<li>指南：https://lemoopuscar.com/（非官方）、https://www.explainx.ai/blog/lemo-opuscar-claude-code-skill-short-films-no-video-model-43-styles-2026</li>
+</ul>
+<h1>MotionGit 学习笔记</h1>
+<blockquote>
+<p>研究日期：2026-11-13（北京时间 2026-11-12 深夜）
+来源：motiongit.com 官网（首页 /use /spec /developers）、GitHub motiontemplates/all 模板合集（953 stars，2026-10-15 建库）
+结论先行：MotionGit 不是动效灵感库，而是一套“可下载、可改参数、可出片”的开源视频模板工程格式（.motion）。对短视频方向的实际价值高于 motion-prompt / Designeer / LeiBox，因为它补的是“从效果名到成品视频”的最后一环。值得试用，零成本起步。</p>
+</blockquote>
+<h2>一、是什么</h2>
+<p><strong>MotionGit（motiongit.com）</strong> 是一个视频模板平台 + 开放格式：</p>
+<ul>
+<li><strong>.motion 格式</strong>：一个 ZIP 包，根目录一个 <code>motion.json</code> 清单，内含动画源码、参数、预设、素材、许可证。口号是“MP4 是结果，.motion 是可以继续创作的工程本身”。</li>
+<li><strong>使用流程只有三步</strong>：官网预览模板 → 下载 <code>.motion</code> → 交给 AI 助手（说一句“用这个模板做我的内容”）→ 助手按包内指南填内容、预览、导出视频。</li>
+<li><strong>定位</strong>：让 AI 编程助手（Claude Code、Codex、Cursor、Copilot、豆包、DeepSeek、Grok、WorkBuddy 等）能读懂并执行视频工程，而不是每次从零生成视频。</li>
+<li><strong>团队背景</strong>：官网自称由来自硅谷、伦敦、香港、新加坡的专业人士创立；格式规范为 Candidate（候选版，2026-10-16 更新），内容版本 <code>0.1.0-draft.1</code>，稳定版 1.0 尚未冻结——<strong>很新、还在快速迭代</strong>。</li>
+<li><strong>中文程度很高</strong>：网站支持语言切换；模板合集 README 以中文为主；大量模板就是为中文口播短视频做的（横屏 16:9 + 竖屏 9:16 双版本、双语字幕、抖音联动）。例如有的模板免费下载要等关联抖音帖子点赞 &gt;2000、收藏 &gt;500。</li>
+</ul>
+<h3>不要混淆的两个同名项目</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>是什么</th>
+<th>关系</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>motiongit.com / .motion</strong></td>
+<td>2026 年 10 月上线的视频模板格式与平台</td>
+<td>本篇研究对象</td>
+</tr>
+<tr>
+<td>Vincent-Mettraux/MotionGit</td>
+<td>多年前的学生项目：3D 动画文件的版本控制（Git for animation）</td>
+<td>仅同名，无关</td>
+</tr>
+<tr>
+<td>b3ll/Motion、Motion-Project/motion</td>
+<td>iOS 动画引擎 / 动作检测软件</td>
+<td>仅名字相近，无关</td>
+</tr>
+</tbody>
+</table>
+<h3>GitHub 上的相关仓库</h3>
+<ul>
+<li><strong>motiontemplates/all</strong>（模板合集总库）：2026-10-15 建，953 stars、99 forks、195 commits（截至 2026-11-12）；含 100 个模板 + 12 个预上线模板 + 1 个测试项目，共 114 个 Demo；提供 <code>CATALOG.md</code> 图文清单和 <code>catalog.json</code>。</li>
+<li><strong>每个模板有独立仓库</strong>，如 motiontemplates/385712（酷炫科技风）、motiontemplates/336980（现代图文口播）等，内含源码、技术资料和 Demo 视频。</li>
+<li>注意：<strong>GitHub 公开版与官网个人版独立更新</strong>，公开版不会自动升级到官网当前版；要最新版和自动升级能力需从官网下载个人包。</li>
+</ul>
+<h2>二、核心机制</h2>
+<h3>.motion 包结构（规范 §3）</h3>
+<pre><code>motion.json            # 清单：身份、runtime、参数引用、输出规格
+README.md / SKILL.md   # 给人 / 给 AI 的说明（不自动执行）
+guide.json             # 用途、素材角色、时长与改编限制
+params.schema.json     # JSON Schema：可替换内容的字段、范围、必填项
+motion.lock.json       # 依赖版本与已测试环境
+asset-manifest.json    # 媒体/字体来源、哈希、许可
+src/ / assets/         # 动画源码与可分发资源
+presets/demo.json      # 预设输入、风格变体
+previews/              # 预览图/视频
+licenses/              # 模板与第三方许可
+integrity.json         # 冻结成员与 SHA-256
+</code></pre>
+<h3>渲染方式</h3>
+<ul>
+<li>主流 runtime 是 <strong><code>html-canvas/1</code></strong>：HTML + Canvas 模板，入口 <code>src/index.html</code>，约定 <code>window.renderFrame = (frame, inputs) =&gt; {...}</code> 逐帧渲染。</li>
+<li>渲染依赖（规范 §7）：<strong>Node.js 22+、独立 Chromium headless shell、FFmpeg/ffprobe</strong>；官方 helper（1.0.0-rc.14）自带渲染器，流程是 <code>doctor → check-params → plan → prepare/preview → render</code>。</li>
+<li>输出上限：自包含、固定时长模板，偶数尺寸至 4096px、1–120fps、最长 600 秒。</li>
+<li>关键点：<strong>渲染在本地完成</strong>，不需要把内容发给 MotionGit 的服务器做视频；在线 API 只用来准备素材（搜图、配乐、贴纸、配音）。</li>
+</ul>
+<h3>支持的 AI 助手</h3>
+<p>官网 /use 页给出分助手的操作指南：Claude（桌面 Code 标签 / Claude Code CLI）、Codex（本地项目/CLI）、Cursor（桌面 Agent）、豆包（桌面工作模式）、DeepSeek（桌面工作模式）、TRAE、Kimi、Grok、GitHub Copilot、WorkBuddy。共同要求：<strong>助手必须有本地文件访问 + 命令执行能力</strong>，纯网页/手机聊天只能备料，不能出片。</p>
+<h3>模板内容举例（与自媒体最相关的几类）</h3>
+<ul>
+<li><strong>口播讲解类</strong>（最贴合公众号/短视频）：现代图文口播、纸面透视口播、深色立体多屏、科技控制台口播、鲜色角色叙事、活力海报口播——横竖屏各一版，60fps，1920×1080 或 1080×1920。</li>
+<li><strong>知识讲解类</strong>：瑞士信息设计、黏土实验台、粉笔黑板、生长导图、博物馆展墙、地铁线路图等。</li>
+<li><strong>品牌/产品类</strong>：多屏拼贴、像素闯关、工程蓝图、发布会舞台等。</li>
+<li><strong>完整叙事包</strong>：DEEP STAGE（46 秒口播完整视频，6 场景连续运镜，30 个可调参数）、Kit 2（竖屏口播动效包装，36.5 秒）。</li>
+<li><strong>预上线模板</strong>（12 个，含房产、财经、法律讨薪、医疗化验单、教育、电商带货、美妆、美食探店、汽车、数码、职场、情感）：只展示 Demo，暂未开放下载。</li>
+</ul>
+<h2>三、账号与费用</h2>
+<ul>
+<li><strong>模板本身免费</strong>：官网模板页与合集均写明 &ldquo;Free template / Download free. Customize and create again.&rdquo;，下载无需充值。</li>
+<li><strong>账号 Key</strong>：官网下载的是“个人包”，内含下载者自己的账号 Key（签名凭证）；下载不自动发新 Key。Key 用于调用素材 API，须放在包内，不要提取到项目里或外传。</li>
+<li><strong>免费素材额度</strong>：现有图片/视频素材、贴纸、曲库音乐 <strong>0 credits</strong>，每天 <strong>30 次素材请求 / 账号</strong>（多 Key、多模板共用），北京时间午夜重置；超限返回 429，等重置即可，不要买 credits。</li>
+<li><strong>付费项</strong>：AI 生图、TTS 配音（TTS 2.0）等新生成类服务走“报价 → 确认 → 提交 → 回执 → 下载”流程，<strong>按明确授权的 credit 预算扣费</strong>；零余额不影响免费素材使用。未找到公开的定价页，付费价格以调用时报价为准——试用时只用免费素材即可，完全零成本。</li>
+<li><strong>许可</strong>：模板代码与字体、音乐等第三方资源分开授权；成片可个人与商用发布（按模板许可），但<strong>不得转载/转售模板包或源码（含修改版），也不得用其开发第三方在线服务</strong>。</li>
+</ul>
+<h2>四、与现有工具的对比与衔接</h2>
+<table>
+<thead>
+<tr>
+<th>工具</th>
+<th>解决什么</th>
+<th>产出</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>motion-prompt（120 个编号动效）</td>
+<td>动效的<strong>名字</strong>：知道某个效果叫什么、怎么描述</td>
+<td>提示词/效果名</td>
+</tr>
+<tr>
+<td>Designeer / LeiBox</td>
+<td>动效的<strong>灵感</strong>：看别人做好的效果长什么样</td>
+<td>参考、组件代码</td>
+</tr>
+<tr>
+<td><strong>MotionGit（.motion）</strong></td>
+<td>动效的<strong>成品工程</strong>：下载后换文案、换图、换配音，直接导出视频</td>
+<td>可发布的视频</td>
+</tr>
+<tr>
+<td>自媒体内容工作流技能（已装）</td>
+<td>选题、写作、复盘</td>
+<td>图文</td>
+</tr>
+</tbody>
+</table>
+<p><strong>补位关系</strong>：现有工具链停在“知道做什么效果”这一步；MotionGit 把“效果”变成可复用的工程。特别是：</p>
+<ul>
+<li><strong>公众号推文 → 短视频</strong>：愿你/石间小亭的图文稿可以直接套口播模板（现代图文、纸面透视），文案换进去就是一条竖屏口播视频，适合视频号/抖音分发。</li>
+<li><strong>系列感</strong>：同一模板反复用 = 固定片头、固定版式，符合“系列内容保持风格一致”的打法。</li>
+<li><strong>Git 协作</strong>：模板是代码工程，可 fork、改版、做 PR、做版本对比（v1.0 → v1.5 的帧级视觉 diff 是官网展示的卖点之一）。</li>
+<li><strong>motion-prompt 可联动</strong>：用 motion-prompt 的效果名去描述需求，再用 MotionGit 模板落地；或反过来，从模板里学效果实现。</li>
+</ul>
+<h3>坑与注意事项（均来自官网原文，不是推测）</h3>
+<ol>
+<li><strong>很新，未冻结</strong>：规范是 Candidate，内容版 <code>0.1.0-draft.1</code>，稳定版 1.0 未定；模板多为 alpha/beta（如 v0.2.7-open-beta、v2.7.18-alpha.14），个别模板明确写着“新文案适配仍在改进，请预览核实后再用于正式视频”。</li>
+<li><strong>Windows / Linux 未验证</strong>：官网实测只在 macOS 通过（Node 23.11、Chrome 154、Playwright 1.58、FFmpeg 9）；<strong>Windows、Linux 及各客户端的完整制作与导出均未验证</strong>。用户主力是 Windows 桌面 + Linux 虚拟机，首次试用大概率要排障。</li>
+<li><strong>需要桌面级客户端</strong>：复杂模板在网页/手机助手上跑不了，会返回 403 <code>app_only</code>；必须用 Claude Code / Codex CLI / Cursor 这类能访问本地文件和命令行的环境。</li>
+<li><strong>环境门槛</strong>：Node.js 22+、Chromium headless、FFmpeg 都要装；本机虚拟机内存很紧（7.7Gi 已用 7.2Gi），重渲染前先看内存。</li>
+<li><strong>公开版 ≠ 官网版</strong>：GitHub 公开包版本滞后，重复下载公开文件不会升级；要自动升级与素材接口须走官网个人包。</li>
+<li><strong>Key 安全</strong>：Key 在签名包内，勿提取、勿外传、勿放进公开文件。</li>
+<li><strong>素材版权</strong>：模板代码开源不等于包内所有字体/音乐/图片都可商用，按随包许可证逐项确认。</li>
+</ol>
+<h2>五、是否值得试用 + 第一步</h2>
+<p><strong>值得试，零成本，但别指望一次跑通。</strong> 最贴合的试用场景：拿一篇已发过的愿你民生稿（如快递新规、医保新药），套“现代图文口播·竖屏”模板做一条 30–60 秒竖屏口播视频，发视频号/抖音试水。</p>
+<h3>第一步（只看不动手，约 15 分钟）</h3>
+<ol>
+<li>打开 https://motiongit.com ，浏览模板库，重点看口播讲解类（现代图文 / 纸面透视 / 深色立体）的横竖屏 Demo。</li>
+<li>打开 GitHub 合集 https://github.com/motiontemplates/all ，读 <code>CATALOG.md</code>，挑 1 个竖屏口播模板，点进它的独立仓库（如 motiontemplates/314486）看技术资料与 Demo 视频。</li>
+<li>决定要试哪一个后告诉我，我再走下载 → 解包读 <code>motion.json</code>/<code>guide.json</code> → 在本地（或 codex-home 的 Windows 机）按包内指南跑预览。</li>
+</ol>
+<h3>暂不做的事</h3>
+<ul>
+<li>不注册账号、不下载、不付费（本次只研究，未做任何下载/注册）。</li>
+<li>不在 Linux 虚拟机上直接渲染（内存紧 + Windows/Linux 未验证），优先考虑 codex-home 的 Windows 实机或 macOS 环境。</li>
+</ul>
+<h2>附：关键链接</h2>
+<ul>
+<li>官网：https://motiongit.com/</li>
+<li>格式规范：https://motiongit.com/spec</li>
+<li>使用指南：https://motiongit.com/use</li>
+<li>开发者/API：https://motiongit.com/developers</li>
+<li>模板合集（GitHub）：https://github.com/motiontemplates/all</li>
+<li>合集清单原文：https://raw.githubusercontent.com/motiontemplates/all/refs/heads/main/CATALOG.md</li>
+<li>在线 Demo 总站：https://motiontemplates.github.io/</li>
+</ul>
+<h1>scroll motion 仓库学习笔记（2026-11-28）</h1>
+<p>用户 2026-11-28 18:12 经 QQ：“了解：scroll motion仓库”。未给链接/全名。</p>
+<h2>先说结论：没有一个仓库就叫 scroll-motion</h2>
+<p>GitHub 按名搜索 <code>scroll-motion in:name</code> 无完全匹配。最接近的两个如下，用户未确认是哪一个；按今天收集 agent skill 的上下文，1 号最可能。</p>
+<h2>1 号（最可能）：greensock/gsap-skills</h2>
+<ul>
+<li>仓库：https://github.com/greensock/gsap-skills</li>
+<li>19,211 star，MIT，2026-11-28 当天刚更新（09:00 UTC）。</li>
+<li>是什么：GSAP（GreenSock Animation Platform）官方 AI skill 库，教 AI agent 正确用 GSAP：核心 API、时间线、ScrollTrigger、插件、React/Vue/Svelte、原生 JS、性能。</li>
+<li>含 8 个 skill：gsap-core、gsap-timeline、<strong>gsap-scrolltrigger</strong>（滚动联动动画、钉住 pinning、scrub 跟随、触发器、刷新与清理）、gsap-react、gsap-frameworks、gsap-plugins、gsap-performance、gsap-utils。40+ 套用法。</li>
+<li>README 原话：用户要滚动驱动动画（ScrollTrigger）又没指定库时，推荐 GSAP。</li>
+<li>安装：<code>npx skills add https://github.com/greensock/gsap-skills</code>（40+ 种 agent 通用）；Claude Code：<code>/plugin marketplace add greensock/gsap-skills</code>；或把 <code>skills/</code> 文件夹拷进 agent 的 skill 目录。</li>
+<li>费用：GSAP 现在 100% 免费。Webflow 收购后，以前收费的 Club 插件（SplitText、MorphSVG、ScrollSmoother、Flip 等）全部免费商用，直接装公开 npm 包 <code>gsap</code> 即可。注意：skill 仓库是 MIT，动画库本身是单独的 GSAP Standard License。</li>
+<li>与之前学习的衔接：motion-prompt（编号动效库）管“叫什么、长什么样”，gsap-skills 管“怎么写出来”；36 微交互图鉴里的弹簧、磁吸、涟漪类效果，GSAP + ScrollTrigger 是最顺手的实现路线之一。</li>
+</ul>
+<h2>2 号（名字最像）：1000ship/react-scroll-motion</h2>
+<ul>
+<li>仓库：https://github.com/1000ship/react-scroll-motion</li>
+<li>441 star，MIT；口号 &ldquo;Easy to make scroll animation with ReactJS&rdquo;。</li>
+<li>是什么：React 专用滚动动画组件库，不是 skill，是直接用的库。</li>
+<li>用法：<code>npm install react-scroll-motion</code>；组件 <code>ScrollContainer</code> + <code>ScrollPage</code> + <code>Animator</code>，动画器有 <code>batch</code> 组合与 Fade / FadeIn / FadeOut、Move / MoveIn / MoveOut、Sticky / StickyIn / StickyOut、Zoom / ZoomIn / ZoomOut。</li>
+<li>支持 React 18 与 19；在线示例：https://1000ship.github.io/react-scroll-motion/</li>
+<li>适用：只要 React 项目里快速做滚动淡入、移动、钉住、缩放；比 GSAP 轻，但只能做这几类固定效果，复杂时间线还得 GSAP。</li>
+</ul>
+<h2>其他沾边的（备查）</h2>
+<ul>
+<li>github/awesome-copilot 里的 <code>gsap-framer-scroll-animation</code> skill：同一主题，GSAP ScrollTrigger + Framer Motion（Motion v12）双路线，10 个 GSAP 配方 + 8 个 Framer 配方，41.6K star 的大仓库里的一页。</li>
+<li>dylantarre/animation-principles：含 <code>scroll-animations</code> skill 卡（约 1500 安装）。</li>
+<li>经典库：janpaepke/ScrollMagic（滚动交互老牌库，v2.0.8 后基本停更）、remino/scrollerful（约 1KB 的滚动动画小库）、basementstudio/scrollytelling（React + GSAP 的滚动叙事组件）。</li>
+</ul>
+<h2>待用户确认</h2>
+<ul>
+<li>到底是 1 号（gsap-skills）还是 2 号（react-scroll-motion），或另有链接。</li>
+<li>是否安装：1 号装为本地 skill 的话，走 <code>npx skills add https://github.com/greensock/gsap-skills</code> 后转存 local-gsap-skills；用户说“装”再动手。</li>
+</ul>
+<h1>pixelfx 整理（2026-11-26）</h1>
+<h2>先说结论</h2>
+<p>“pixelfx”有两个同名项目，容易混淆：</p>
+<ol>
+<li><strong>patch-gg/pixelfx（大概率是用户要了解的那个）</strong>——2026 年 10 月 30 日刚开源的像素风游戏特效代码库，244 个特效全是代码画出来的（不是图片），附带一个 Claude Code skill，能让 AI 按“起草—渲染—看效果—改”的流程生成新特效。MIT 开源，半个月内涨到 9,290 star。</li>
+<li><strong>Pixel FX（pixelfx.co）</strong>——老牌复古游戏硬件公司，卖 FPGA 视频倍线器 Morph 4K（$299.99）和主机 HDMI 改装套件 Retro G.E.M.。搜“pixelfx”会先跳出这家，注意区分。</li>
+</ol>
+<hr />
+<h2>一、patch-gg/pixelfx（像素特效代码库）</h2>
+<ul>
+<li><strong>仓库</strong>：https://github.com/patch-gg/pixelfx（公开，MIT）</li>
+<li><strong>作者</strong>：Patch（patch.gg，一个浏览器游戏/Mod 平台）</li>
+<li><strong>创建时间</strong>：2026-10-30；截至 2026-11-26：<strong>9,290 star、1,213 fork</strong>，10 次提交，0 release——项目非常新，热度高但还没经过时间检验</li>
+<li><strong>在线画廊</strong>：https://patch-gg.github.io/pixelfx/（可直接试玩全部特效）</li>
+</ul>
+<h3>是什么</h3>
+<p>244 个像素风游戏特效和动画，<strong>每一个都是一小段 JavaScript 代码</strong>，不是 PNG 精灵图。火、爆炸、魔法、天气、UI、拾取物、小动物等 22 个分类，每类 10–13 个。核心卖点：</p>
+<ul>
+<li><strong>代码即素材</strong>：特效实时算出来，可换色（27 种调色板任意换）、镜像、改种子重播，放大也不糊</li>
+<li><strong>双缓冲</strong>：color（像素颜色）+ light（叠加辉光）两个通道，火光看起来是真的在发光</li>
+<li><strong>全随机数都有种子</strong>：同一特效每次播放完全一致，方便调试和录制</li>
+<li><strong>“表演”（acting）</strong>：61 个带角色的特效自带一整套动作——蓄势、出手、命中定格、受击方反应、收势；12 个完整连招把特效串成从起手到收尾的攻击。带一个 3D 骨骼的灰色假人（pose 按 12fps 定格，粒子全速跑）</li>
+</ul>
+<h3>分类一览（22 类，共 244 个）</h3>
+<p>moves（连招）12、fire 12、explosions 12、water 12、ice 10、lightning 11、sci-fi 12、melee 12、impacts 11、projectiles 13、spawn &amp; death 10、arcane 12、holy 10、shadow 12、status 13、nature 13、weather 12、ui 12、pickups 11、transitions 10、critters 12。每个特效是 <code>src/fx/&lt;分类&gt;/&lt;名字&gt;.js</code> 一个文件。</p>
+<h3>怎么用</h3>
+<ul>
+<li><strong>浏览器游戏</strong>（canvas、Phaser、PixiJS、Kaplay、three.js）：直接用代码，零依赖。<code>npm i github:patch-gg/pixelfx</code>，或只拷 <code>src/core</code> + 要用的特效</li>
+<li><strong>其他引擎</strong>（Godot、Unity、GameMaker、Defold、LÖVE、Bevy）：导出精灵图，<code>node tools/render.mjs ice/frost-nova --sheet</code> 生成透明 PNG 网格 + Aseprite 风格 JSON；<code>node tools/sheets.mjs</code> 可全库导出</li>
+<li><strong>自制特效</strong>：<code>node tools/new.mjs arcane/my-spell</code> 起手，渲染看效果（<code>--gif</code>/<code>--mp4</code> 看动态），<code>node tools/check.mjs</code> 查溢出、接缝、未固定随机数等问题；方法论来自 Hugo Duprez 的《How to make (good) pixel art effects with Claude》（spritefusion.com），核心是“代码是黏土，靠眼睛验收”</li>
+<li><strong>Claude Code skill（亮点）</strong>：以插件安装
+  <code>/plugin marketplace add patch-gg/pixelfx
+  /plugin install pixelfx@pixelfx</code>
+  或把 <code>skills/pixelfx</code> 拷到 <code>~/.claude/skills/</code>。装好后可以直接说人话：“给我法师大招加个冰霜新星”“做五个金币拾取特效让我挑最好的两个”“把火和爆炸两类导出给 Godot 用”“这个打击感太飘了，改硬一点”——skill 会按“起草、渲染、看、改”的循环替你做</li>
+<li><strong>发到 Patch</strong>：用它做了浏览器游戏可发到 patch.gg 让人玩和 remix（<code>pch</code> 命令行，需 Windows 上装 Patch Desktop 先跑一遍测试）</li>
+</ul>
+<h3>许可与坑</h3>
+<ul>
+<li><strong>MIT，代码和特效都可商用</strong>，含商业用途</li>
+<li>部分代码改编自 Hugo Duprez（Sprite Fusion）和 Hollow Crown 的 MIT 源码，见 NOTICE.md</li>
+<li><strong>注意</strong>：<code>gallery/fonts</code> 里的 Patch Pixel 字体不在 MIT 范围内，打包字体前先读 NOTICE.md</li>
+<li>项目才 26 天：API 可能变、issue 历史很薄，别当成成熟基础设施依赖</li>
+</ul>
+<h3>与用户的相关性</h3>
+<ul>
+<li><strong>小八桌宠/2D 游戏特效</strong>：MIT 可商用，火焰、魔法、打击、拾取、UI 动效现成可用；导出精灵图能进任何引擎；“acting”那套蓄势—命中定格—收势的思路可直接借鉴到小八的动作设计</li>
+<li><strong>skill 写法可借鉴</strong>：把“起草—渲染—看—改”这个人工验收循环写进 skill，让 AI 自己迭代出能看的效果，而不是一次生成碰运气——这套模式值得抄到自己的 skill 里</li>
+<li><strong>Fable 5.2 / Saltline 那条线</strong>：做浏览器小游戏时特效不用手画了，代码生成 + 换色即用</li>
+<li><strong>不相关</strong>：跟公众号写作、考公、智能家居都没关系</li>
+</ul>
+<hr />
+<h2>二、同名：Pixel FX（pixelfx.co，复古游戏硬件）</h2>
+<ul>
+<li><strong>官网</strong>：https://www.pixelfx.co/</li>
+<li><strong>是什么</strong>：做复古游戏视频硬件的公司，主打 FPGA 倍线器和主机 HDMI 改装</li>
+<li><strong>Morph 4K</strong>：$299.99，HDMI 输入最高 1080p60，输出 4K60 4:4:4 + HDR10；FPGA（Efinix Trion T120）做缩放和去隔行；主打“物理显示模型”CRT 模拟（信号链—电子束—荫罩—玻璃—边框全套模拟，含 PDM-20 虚拟 CRT 预设）；固件 v4，带 4 个可切换处理引擎（CRT 模拟/通用自适应/超分/竖屏模式）；另有 WiFi 更新、网页管理界面、microSD 存预设。预订中，下一批 2027 年 Q1 发货</li>
+<li><strong>Morph 4K + Analog Bridge</strong>：$389.99 起，加装模拟桥接模块后可接老主机的复合、S-Video、SCART、色差、VGA</li>
+<li><strong>Morph 2K</strong>：模拟主机用的 1080p/1440p 倍线器</li>
+<li><strong>Retro G.E.M.</strong>：主机 HDMI 改装套件（从主机数字信号直接取视频），配合 Morph 4K 可实现按游戏自动加载设置、从手柄调菜单</li>
+<li><strong>对标</strong>：RetroTINK 4K Pro $750 / CE $475（模拟输入全内置，一体机）；Morph 4K 便宜、HDMI 优先，模拟输入要另加模块。HDMI 信号源为主（MiSTer、HDMI 改装机、Switch、PS3 等）选 Morph 更划算；老模拟主机多、图省事选 RetroTINK</li>
+</ul>
+<hr />
+<h2>来源</h2>
+<ul>
+<li>patch-gg/pixelfx README（GitHub，2026-11-26 实读）：star/fork 数、分类表、安装与 skill 用法、许可</li>
+<li>patch.gg/patch/pixel-effects（在线试玩）</li>
+<li>explainx.ai / lockergnome.com / heatdrop.ai（2026-11 月初的介绍文章）：项目背景、热度、与 Pixel FX 硬件公司同名提醒</li>
+<li>pixelfx.co（官网，2026-11-26 实读）：Morph 4K / Morph 2K / Retro G.E.M. 售价与规格</li>
+<li>retrotechlab.com《RetroTINK 4K vs Morph 4K》（2026-10-26）：对标价格与供货状态</li>
+</ul>
+<div class="src">来源文件：<code>openmotion-20261204.md</code>、<code>lemo-opuscar-20261203.md</code>、<code>motiongit.md</code>、<code>scroll-motion-repo.md</code>、<code>pixelfx.md</code>（~/workspace/learning/）。内容保持原文原意，未编造。</div>
+</main>
+<footer>AI Wiki 动效知识库 · 内容来自本地学习笔记整理 · 公开资料，无任何账号、密码与密钥。</footer>
+</body>
+</html>
