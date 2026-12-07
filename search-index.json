@@ -410,6 +410,61 @@
   "text": "patch-gg/pixelfx README（GitHub，2026-11-26 实读）：star/fork 数、分类表、安装与 skill 用法、许可 patch.gg/patch/pixel-effects（在线试玩） explainx.ai / lockergnome.com / heatdrop.ai（2026-11 月初的介绍文章）：项目背景、热度、与 Pixel FX 硬件公司同名提醒 pixelfx.co（官网，2026-11-26 实读）：Morph 4K / Morph 2K / Retro G.E.M. 售价与规格 retrotechlab.com《RetroTINK 4K vs Morph 4K》（2026-10-26）：对标价格与供货状态"
  },
  {
+  "title": "HyperFrames：HTML→MP4 渲染框架",
+  "url": "hyperframes.html",
+  "text": "Hyperframes Open-source programmatic video framework from HeyGen. Create videos from HTML/CSS/JS — no React, no proprietary DSL. Ships agent skills for coding agents. Capabilities Integration Available Notes API - Library, not a hosted service MCP - - CLI Yes npx hyperframes render SDK Yes @hyperframes/producer for rendering from code; the hyperframes package itself is CLI-only Why Hyperframes Plain HTML : compositions are HTML/CSS/JS files, so any agent that writes HTML can write one Deterministic : same input, same output (good for automation) Open source : see the license Install npx hyperf"
+ },
+ {
+  "title": "HyperFrames：HTML→MP4 渲染框架 / Capabilities",
+  "url": "hyperframes.html",
+  "text": "Integration Available Notes API - Library, not a hosted service MCP - - CLI Yes npx hyperframes render SDK Yes @hyperframes/producer for rendering from code; the hyperframes package itself is CLI-only"
+ },
+ {
+  "title": "HyperFrames：HTML→MP4 渲染框架 / Why Hyperframes",
+  "url": "hyperframes.html",
+  "text": "Plain HTML : compositions are HTML/CSS/JS files, so any agent that writes HTML can write one Deterministic : same input, same output (good for automation) Open source : see the license"
+ },
+ {
+  "title": "HyperFrames：HTML→MP4 渲染框架 / Install",
+  "url": "hyperframes.html",
+  "text": "npx hyperframes <command> # or: npm install -g hyperframes Requires Node.js 22+ and FFmpeg. The hyperframes package is a CLI only ; it has no importable API. For rendering from your own code, use @hyperframes/producer (below). Checked against v0.8.205, Oct 2026."
+ },
+ {
+  "title": "HyperFrames：HTML→MP4 渲染框架 / Quick Start (CLI)",
+  "url": "hyperframes.html",
+  "text": "npx hyperframes init my-video # scaffold a project from a template cd my-video npx hyperframes preview # live preview in the Studio (localhost:3002) npx hyperframes render -o output.mp4 # render the project's index.html npx hyperframes render -c ./promo.html -o promo.mp4 # render a specific composition npx hyperframes lint . # catch composition errors before rendering"
+ },
+ {
+  "title": "HyperFrames：HTML→MP4 渲染框架 / How a Composition Works",
+  "url": "hyperframes.html",
+  "text": "A composition is an HTML file. The root element declares the canvas and total length, each visible element is a clip with its own start, duration, and track, and animation runs on a paused GSAP timeline that Hyperframes drives frame by frame. This is the shape of the package’s own blank template: <script src=\"https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js\"></script> <div id=\"root\" data-"
+ },
+ {
+  "title": "HyperFrames：HTML→MP4 渲染框架 / Rendering from Code",
+  "url": "hyperframes.html",
+  "text": "import { createRenderJob, executeRenderJob } from \"@hyperframes/producer\"; const job = createRenderJob({ fps: 30, quality: \"standard\" }); await executeRenderJob(job, \"./my-video\", \"./output.mp4\"); createRenderJob takes the render settings ( fps and quality are required; entryFile , format , variables , and others are optional). executeRenderJob takes the job, the project directory, and the output "
+ },
+ {
+  "title": "HyperFrames：HTML→MP4 渲染框架 / Data-Driven Videos",
+  "url": "hyperframes.html",
+  "text": "For batch or personalized videos, generate one composition per row (a changelog entry, a customer, a metric), then render each: Keep one hand-built composition as the template. For each row, write a copy with the row’s text, numbers, and images filled in, and the clip timings adjusted if the content length changes. Lint, then render each file with npx hyperframes render -c <file> -o <name>.mp4 or "
+ },
+ {
+  "title": "HyperFrames：HTML→MP4 渲染框架 / Aspect Ratios",
+  "url": "hyperframes.html",
+  "text": "Platform Width Height Ratio TikTok/Reels/Shorts 1080 1920 9:16 YouTube 1920 1080 16:9 Instagram Feed 1080 1080 1:1 Instagram Feed 1080 1350 4:5"
+ },
+ {
+  "title": "HyperFrames：HTML→MP4 渲染框架 / Hyperframes vs. Remotion",
+  "url": "hyperframes.html",
+  "text": "The difference is the authoring model: Hyperframes compositions are HTML files, Remotion compositions are React components. Use Hyperframes when your source material is already HTML, CSS, or a browser animation; use Remotion when you already have a React codebase. For rendering options, licensing, and current features, check the Hyperframes docs and Remotion docs rather than a comparison table tha"
+ },
+ {
+  "title": "HyperFrames：HTML→MP4 渲染框架 / Relevant Skills",
+  "url": "hyperframes.html",
+  "text": "video social ad-creative"
+ },
+ {
   "title": "六词调研",
   "url": "six-terms.html",
   "text": "待更新到 aiwiki（小七学习站）的记录 来源：2026-12-01 23:17 用户经 QQ（message_id -139540383）：“记录一下，后续更新到 aiwiki 里面去” 所指：紧邻其前的六词调研汇总（QQ message_id -949116207，2026-12-01 21:09 已发 QQ）。 状态：待 aiwiki 接口接通后写入。接口现状：apiToken 已存 [本地凭据文件]，但动作端点完整 URL 未给（已收件箱 seq 31 问小七要），artifact 在小七那边。 拟写入方式（接通后执行） 首选：学习内容区新增 1 条 summary，分类 summary，标题见下，tags：设计、动效、工具。 备选：若小七建议拆成知识库条目，再按 6 个工具各建 1 条 KbEntry（模块待定）。 正文（summary 草稿） 标题：设计/动效工具六则：papercraft、mgstyles、lottie、rembg、unslop、hallmark papercraft（纸艺风） 不是某个单一工具，是一种视觉风格：哑光纸面、剪切边缘、层叠拼贴，像拍出来的立体纸模型。最接近的是一个 agent skill：xikhar/papercraft（npx skills add xikhar/papercraft），另有 CapCut 旗下 Dreamina 的"
