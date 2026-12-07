@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HyperFrames：HTML→MP4 渲染框架 - AI Wiki 动效知识库</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><h1><a href="index.html">AI Wiki · 动效知识库</a></h1>
+<p>Motion / 动效资料整理 · aiwiki.ldddd.eu.org</p></header>
+<nav class="main"><a href="index.html">首页</a><a href="prompts-basic.html">16 种基础提示词</a><a href="prompts-advanced.html">8 种高级提示词</a><a href="micro-interactions.html">36 微交互</a><a href="names.html">44 个动效名字</a><a href="motion-120.html">Motion Prompt 120</a><a href="tools.html">工具目录</a><a href="frameworks.html">视频与渲染框架</a><a href="hyperframes.html" class="active">HyperFrames</a><a href="six-terms.html">六词调研</a><a href="qq-motion.html">QQ 动效截图</a><a href="summary.html">学习总结</a></nav>
+<main>
+<h1>HyperFrames：HTML→MP4 渲染框架</h1>
+<p style="color:#475569">HeyGen 开源的程序化视频框架：HTML/CSS/JS 写成片，CLI 与 @hyperframes/producer 两种用法，是 OpenMotion 的渲染底座。</p>
+<h1>Hyperframes</h1>
+<p>Open-source programmatic video framework from HeyGen. Create videos from HTML/CSS/JS — no React, no proprietary DSL. Ships agent skills for coding agents.</p>
+<h2>Capabilities</h2>
+<table>
+<thead>
+<tr>
+<th>Integration</th>
+<th>Available</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>API</td>
+<td>-</td>
+<td>Library, not a hosted service</td>
+</tr>
+<tr>
+<td>MCP</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td>CLI</td>
+<td>Yes</td>
+<td><code>npx hyperframes render</code></td>
+</tr>
+<tr>
+<td>SDK</td>
+<td>Yes</td>
+<td><code>@hyperframes/producer</code> for rendering from code; the <code>hyperframes</code> package itself is CLI-only</td>
+</tr>
+</tbody>
+</table>
+<h2>Why Hyperframes</h2>
+<ul>
+<li><strong>Plain HTML</strong>: compositions are HTML/CSS/JS files, so any agent that writes HTML can write one</li>
+<li><strong>Deterministic</strong>: same input, same output (good for automation)</li>
+<li><strong>Open source</strong>: see the <a href="https://github.com/heygen-com/hyperframes/blob/main/LICENSE">license</a></li>
+</ul>
+<h2>Install</h2>
+<pre><code class="language-bash">npx hyperframes &lt;command&gt;          # or: npm install -g hyperframes
+</code></pre>
+<p>Requires Node.js 22+ and FFmpeg. The <code>hyperframes</code> package is a <strong>CLI only</strong>; it has no importable API. For rendering from your own code, use <code>@hyperframes/producer</code> (below). Checked against v0.8.205, Oct 2026.</p>
+<h2>Quick Start (CLI)</h2>
+<pre><code class="language-bash">npx hyperframes init my-video        # scaffold a project from a template
+cd my-video
+npx hyperframes preview              # live preview in the Studio (localhost:3002)
+npx hyperframes render -o output.mp4 # render the project's index.html
+npx hyperframes render -c ./promo.html -o promo.mp4   # render a specific composition
+npx hyperframes lint .               # catch composition errors before rendering
+</code></pre>
+<h2>How a Composition Works</h2>
+<p>A composition is an HTML file. The root element declares the canvas and total length, each visible element is a <strong>clip</strong> with its own start, duration, and track, and animation runs on a paused GSAP timeline that Hyperframes drives frame by frame. This is the shape of the package&rsquo;s own <code>blank</code> template:</p>
+<pre><code class="language-html">&lt;script src=&quot;https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js&quot;&gt;&lt;/script&gt;
+
+&lt;div id=&quot;root&quot; data-composition-id=&quot;main&quot;
+     data-start=&quot;0&quot; data-duration=&quot;8&quot; data-width=&quot;1080&quot; data-height=&quot;1920&quot;&gt;
+  &lt;h1 id=&quot;title&quot; class=&quot;clip&quot; data-start=&quot;0&quot; data-duration=&quot;4&quot; data-track-index=&quot;0&quot;&gt;Welcome to Acme&lt;/h1&gt;
+  &lt;p id=&quot;cta&quot; class=&quot;clip&quot; data-start=&quot;4&quot; data-duration=&quot;4&quot; data-track-index=&quot;0&quot;&gt;Try it free&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(&quot;#title&quot;, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.6 }, 0);
+  tl.fromTo(&quot;#cta&quot;, { opacity: 0 }, { opacity: 1, duration: 0.4 }, 4);
+  window.__timelines[&quot;main&quot;] = tl;
+  tl.seek(0);
+&lt;/script&gt;
+</code></pre>
+<ul>
+<li><strong>Timing</strong> lives in <code>data-start</code> and <code>data-duration</code> (seconds). <code>data-track-index</code> layers clips that overlap.</li>
+<li><strong>Size</strong> comes from <code>data-width</code> and <code>data-height</code> on the root; set the page&rsquo;s <code>html, body</code> to the same size in CSS.</li>
+<li><strong>Animation</strong> goes on the GSAP timeline, keyed to the same start times. Register it under the composition&rsquo;s id.</li>
+<li>Run <code>npx hyperframes lint</code> after editing; it catches missing attributes and timing mistakes.</li>
+</ul>
+<h2>Rendering from Code</h2>
+<pre><code class="language-typescript">import { createRenderJob, executeRenderJob } from &quot;@hyperframes/producer&quot;;
+
+const job = createRenderJob({ fps: 30, quality: &quot;standard&quot; });
+await executeRenderJob(job, &quot;./my-video&quot;, &quot;./output.mp4&quot;);
+</code></pre>
+<p><code>createRenderJob</code> takes the render settings (<code>fps</code> and <code>quality</code> are required; <code>entryFile</code>, <code>format</code>, <code>variables</code>, and others are optional). <code>executeRenderJob</code> takes the job, the project directory, and the output path.</p>
+<h2>Data-Driven Videos</h2>
+<p>For batch or personalized videos, generate one composition per row (a changelog entry, a customer, a metric), then render each:</p>
+<ol>
+<li>Keep one hand-built composition as the template.</li>
+<li>For each row, write a copy with the row&rsquo;s text, numbers, and images filled in, and the clip timings adjusted if the content length changes.</li>
+<li>Lint, then render each file with <code>npx hyperframes render -c &lt;file&gt; -o &lt;name&gt;.mp4</code> or <code>executeRenderJob</code> in a loop.</li>
+</ol>
+<p>Product announcements, changelog videos, testimonial cards, and stat reveals all fit this pattern: a short sequence of clips with text, an image or two, and one or two GSAP moves each.</p>
+<h2>Aspect Ratios</h2>
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>Width</th>
+<th>Height</th>
+<th>Ratio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TikTok/Reels/Shorts</td>
+<td>1080</td>
+<td>1920</td>
+<td>9:16</td>
+</tr>
+<tr>
+<td>YouTube</td>
+<td>1920</td>
+<td>1080</td>
+<td>16:9</td>
+</tr>
+<tr>
+<td>Instagram Feed</td>
+<td>1080</td>
+<td>1080</td>
+<td>1:1</td>
+</tr>
+<tr>
+<td>Instagram Feed</td>
+<td>1080</td>
+<td>1350</td>
+<td>4:5</td>
+</tr>
+</tbody>
+</table>
+<h2>Hyperframes vs. Remotion</h2>
+<p>The difference is the authoring model: Hyperframes compositions are HTML files, Remotion compositions are React components. Use Hyperframes when your source material is already HTML, CSS, or a browser animation; use Remotion when you already have a React codebase. For rendering options, licensing, and current features, check the <a href="https://hyperframes.heygen.com/introduction">Hyperframes docs</a> and <a href="https://www.remotion.dev/docs">Remotion docs</a> rather than a comparison table that goes stale.</p>
+<h2>Relevant Skills</h2>
+<ul>
+<li>video</li>
+<li>social</li>
+<li>ad-creative</li>
+</ul>
+<div class="src">来源文件：<code>marketingskills/tools/integrations/hyperframes.md</code>（~/workspace/learning/）。内容保持原文原意，未编造。</div>
+</main>
+<footer>AI Wiki 动效知识库 · 内容来自本地学习笔记整理 · 公开资料，无任何账号、密码与密钥。</footer>
+</body>
+</html>
