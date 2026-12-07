@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>16 种基础提示词 - AI Wiki 动效知识库</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><h1><a href="index.html">AI Wiki · 动效知识库</a></h1>
+<p>Motion / 动效资料整理 · aiwiki.ldddd.eu.org</p></header>
+<nav class="main"><a href="index.html">首页</a><a href="prompts-basic.html" class="active">16 种基础提示词</a><a href="prompts-advanced.html">8 种高级提示词</a><a href="micro-interactions.html">36 微交互</a><a href="names.html">44 个动效名字</a><a href="motion-120.html">Motion Prompt 120</a><a href="tools.html">工具目录</a><a href="frameworks.html">视频与渲染框架</a><a href="six-terms.html">六词调研</a><a href="qq-motion.html">QQ 动效截图</a><a href="summary.html">学习总结</a></nav>
+<main>
+<h1>16 种基础提示词</h1>
+<p style="color:#475569">UI 动效基础提示词 16 种：每种含效果说明与可直接用的提示词。</p>
+<h1>16 种 UI 动效 · 可直接复制给 AI 的提示词</h1>
+<p>整理时间：2026-11-27。来源：motion-prompt 中文版（120 个编号动效，MIT，演示站 https://motion-prompt.2077tech.com/#编号）+ 通用 CSS/JS 做法（搜索核实）。</p>
+<p><strong>怎么用</strong>：每节一条提示词，复制整段发给 AI（Cursor / Claude Code / v0 等），把其中方括号里的内容换成你自己的元素和数值即可。提示词里出现的 CSS 属性、JS API（如 <code>IntersectionObserver</code>、<code>getBoundingClientRect()</code>、<code>requestAnimationFrame</code>、<code>@property</code>、<code>conic-gradient</code>）都是真实存在的标准写法，没有编造的库名和 API。</p>
+<p><strong>编号说明</strong>：16 种里 12 种能在 motion-prompt 库里找到对应编号，演示链接格式为 <code>https://motion-prompt.2077tech.com/#编号</code>；4 种（鼠标聚光灯、边缘流光、3D倾斜、文字解码）库里没有，标注为「库外通用做法」，并注明了最接近的库内编号供参考。</p>
+<p><strong>通用提醒（写进每个提示词里的）</strong>：尊重 <code>prefers-reduced-motion</code>（用户要求减少动效时直接显示最终状态）；只在有鼠标的设备（<code>pointer: fine</code>）上启用跟随鼠标的效果；动效只改 <code>transform</code> / <code>opacity</code> 这类不触发重排的属性，性能最好。</p>
+<hr />
+<h2>1. 鼠标聚光灯</h2>
+<p><strong>效果说明</strong>：鼠标移到卡片上时，一圈柔和的光晕跟随光标在卡片表面移动，离开后消失；深色卡片上效果最明显，常配合边框提亮。motion-prompt 库里没有同名编号，最接近的是 <strong>#083 光标跟随</strong>（一个圆圈滞后跟随光标，每帧移动剩余距离的 12%）；聚光灯是它的径向渐变版本。</p>
+<p><strong>关键参数</strong>：光晕半径 220px；<code>pointermove</code> 监听 + <code>getBoundingClientRect()</code> 算光标在卡片内的相对坐标，写入 CSS 变量 <code>--x</code> / <code>--y</code>；<code>::before</code> 伪元素画 <code>radial-gradient</code>；默认 <code>opacity: 0</code>，悬停时 0.3 秒淡入。</p>
+<p><strong>适用场景</strong>：特性卡片墙、产品功能区、定价卡片。</p>
+<pre><code class="language-text">请给特性卡片区加上鼠标聚光灯效果：鼠标移到卡片上时，卡片表面出现一圈跟随光标移动的柔和光晕。实现方式：监听 pointermove，用 getBoundingClientRect() 计算光标在卡片内的相对坐标，写入 CSS 变量 --x、--y；卡片用 ::before 伪元素画 radial-gradient（半径 220px，中心在 var(--x) var(--y)，颜色 rgba(255,255,255,0.12)，70% 处过渡到透明），默认 opacity: 0，悬停时用 0.3 秒淡入，移开后淡出；光晕层 pointer-events: none，不挡点击；只在 pointer: fine 的设备上启用，触屏设备保持静态卡片；prefers-reduced-motion 时不做过渡。光晕颜色用低饱和的中性色，不要太艳。
+</code></pre>
+<hr />
+<h2>2. 滚动显现</h2>
+<p><strong>效果说明</strong>：元素进入视口时从下方浮起并淡入到位，是长页面的标准入场方式。对应 motion-prompt <strong>#074 滚动淡入</strong>（演示：https://motion-prompt.2077tech.com/#074）。</p>
+<p><strong>关键参数</strong>：触发线在视口高度的 85%；触发后 0.7 秒完成，<code>opacity</code> 0→1，同时从下方 28px 上移到原位，用三次缓出（<code>cubic-bezier(0.22, 1, 0.36, 1)</code>）；滚出视口后重置，下次进入重新播放。</p>
+<p><strong>适用场景</strong>：长落地页、文章段落、特性卡片区。</p>
+<pre><code class="language-text">请给长页面的标题、卡片和正文段落加上滚动显现效果：元素进入视口时从下方 28px 处上移并淡入，0.7 秒完成，用 cubic-bezier(0.22, 1, 0.36, 1) 缓出；用 IntersectionObserver 触发，触发线设在视口高度的 85%，元素顶边越过该线时开始动画；同一排的卡片同时出现，不同段落按进入顺序依次出现；元素滚出视口后重置为隐藏状态，下次进入时重新播放；prefers-reduced-motion 时直接显示，不做动画。
+</code></pre>
+<hr />
+<h2>3. 边缘流光</h2>
+<p><strong>效果说明</strong>：卡片边缘有一段彩色光带沿着边框缓慢流动，常用来标记主推套餐、进行中的状态或主按钮。motion-prompt 库里没有对应编号，属于库外通用做法（标准 CSS：<code>@property</code> + <code>conic-gradient</code>）。</p>
+<p><strong>关键参数</strong>：用 <code>@property</code> 注册角度变量 <code>--angle</code>（<code>syntax: '&lt;angle&gt;'</code>，初始 <code>0deg</code>）；卡片设 2px 透明边框、圆角 16px；两层背景——内层纯色 <code>linear-gradient(...) padding-box</code>，外层 <code>conic-gradient(from var(--angle), #fb9f3d, #7c5cff, #2dd4bf, #fb9f3d) border-box</code>；4 秒 linear 无限循环。</p>
+<p><strong>适用场景</strong>：主推套餐卡、限时活动入口、主行动按钮（CTA）。</p>
+<pre><code class="language-text">请给主推套餐卡片加一条边缘流光：卡片边缘有一段彩色光带沿着边框缓慢流动。实现方式：用 @property 注册一个角度变量 --angle（syntax: '&lt;angle&gt;'，初始 0deg）；卡片设 2px 透明边框、圆角 16px，用两层背景——内层纯色 linear-gradient(...) padding-box，外层 conic-gradient(from var(--angle), #fb9f3d, #7c5cff, #2dd4bf, #fb9f3d) border-box；@keyframes 让 --angle 在 4 秒内从 0deg 转到 360deg，linear 无限循环；只在卡片悬停或获得焦点时启动，离开后停在原地；不支持 @property 的旧浏览器退化为静态渐变边框；prefers-reduced-motion 时不转动。
+</code></pre>
+<hr />
+<h2>4. 磁吸按钮</h2>
+<p><strong>效果说明</strong>：光标靠近时按钮朝光标方向跟随移动，离开后弹性弹回原位。对应 motion-prompt <strong>#084 磁吸按钮</strong>（演示：https://motion-prompt.2077tech.com/#084）。</p>
+<p><strong>关键参数</strong>：吸引范围以按钮中心为圆心、半径 110px；范围内目标偏移 =（光标位置 − 按钮中心）× 0.35，每帧向目标靠近剩余距离的 18%（60fps）；离开后 1.1 秒弹回，缓动 <code>elastic.out(1, 0.3)</code>，带轻微回摆。</p>
+<p><strong>适用场景</strong>：注册、联系、购买等最希望用户点击的核心按钮。</p>
+<pre><code class="language-text">请把页面的主按钮（注册/联系）做成磁吸按钮：光标进入以按钮中心为圆心、半径 110px 的范围时，按钮朝光标方向跟随移动，偏移量为（光标位置 − 按钮中心）× 0.35，用 requestAnimationFrame 每帧向目标靠近剩余距离的 18%；光标离开范围后，按钮用 1.1 秒弹回原位，缓动用 elastic.out(1, 0.3)（带轻微回摆）；按钮本身不动文字，只移动整体；触屏设备上不启用。
+</code></pre>
+<hr />
+<h2>5. 滚动叙事</h2>
+<p><strong>效果说明</strong>：一个区块滚动到视口顶部后固定住，继续滚动时在同一屏内依次讲完第 1、2、3 步，再恢复页面滚动（讲故事式长页的核心手法）。对应 motion-prompt <strong>#076 滚动固定</strong>（演示：https://motion-prompt.2077tech.com/#076；标签里就写着 storytelling，类似 GSAP ScrollTrigger 的 pin）。</p>
+<p><strong>关键参数</strong>：区块到达顶部后固定，300px 滚动行程内走完 3 步；进度 p =（滚动距离 − 固定起点）/ 300，驱动步骤切换和左侧竖线的填充；步骤切换用三次缓入缓出。</p>
+<p><strong>适用场景</strong>：产品功能讲解、操作步骤、时间线、数据故事。</p>
+<pre><code class="language-text">请把产品介绍区做成滚动叙事：一个深色区块滚动到视口顶部后固定住（类似 GSAP ScrollTrigger 的 pin），接下来的 300px 滚动行程内依次展示第 1、2、3 步内容，左侧有一条竖线随进度填充颜色；每步切换时编号上滚、配图上移，用三次缓入缓出过渡；300px 行程走完后解除固定，页面恢复正常滚动；移动端窄屏时取消固定，改成三步上下排列直接展示；prefers-reduced-motion 时直接显示全部三步。
+</code></pre>
+<hr />
+<h2>6. 3D倾斜</h2>
+<p><strong>效果说明</strong>：鼠标在卡片上移动时，卡片朝光标方向倾斜，像拿在手里的实体卡，配合分层浮起和反光更有质感。motion-prompt 库里没有同名编号，属于库外通用做法；最接近的是 <strong>#021 翻转</strong>（卡片绕垂直轴翻面，机制不同，仅供参考）。</p>
+<p><strong>关键参数</strong>：父容器 <code>perspective: 1000px</code>（800–1200px 都自然）；<code>pointermove</code> 归一化坐标到 −1 到 1，映射为 <code>rotateX</code> / <code>rotateY</code>，最大 ±15°（Y 轴注意取反）；<code>transition: transform 0.15s ease-out</code>；卡片内标题、按钮用 <code>translateZ(30px–50px)</code> 分层浮起。</p>
+<p><strong>适用场景</strong>：产品卡片、作品集、会员卡、商品详情图。</p>
+<pre><code class="language-text">请给产品卡片加 3D 倾斜效果：鼠标在卡片上移动时，卡片朝光标方向倾斜，像拿在手里的实体卡。实现方式：父容器设 perspective: 1000px，卡片设 transform-style: preserve-3d；监听 pointermove，用 getBoundingClientRect() 把光标位置归一化到 -1 到 1，映射为 rotateX（最大 ±15°，注意 Y 轴取反）和 rotateY（最大 ±15°）；transition: transform 0.15s ease-out；鼠标离开时平滑回正；卡片内的标题和按钮用 translateZ(30px–50px) 分层浮起，增强纵深；再加一层跟随光标的 radial-gradient 高光模拟反光；触屏设备不启用。
+</code></pre>
+<hr />
+<h2>7. 文字解码</h2>
+<p><strong>效果说明</strong>：标题出现时先显示一串随机字符，然后从左到右逐字“解码”还原成真实文案，常见于极客风、AI 产品、终端风格的标题。motion-prompt 库里没有同名编号，属于库外通用做法；最接近的是 <strong>#023 故障效果</strong>（文字切片错位、颜色分离，机制不同，仅供参考）。</p>
+<p><strong>关键参数</strong>：随机字符池 <code>A–Z、0–9、# % &amp; * + = ?</code>；每 50–70ms 换一个随机字符；总时长 800–1200ms；等宽字体（每字同宽，行不抖动）；真实文本保留在 DOM 中（动画层加 <code>aria-hidden</code>），无脚本或 <code>prefers-reduced-motion</code> 时直接显示最终文案。</p>
+<p><strong>适用场景</strong>：主标题、口号、数据看板标题、AI 产品页。</p>
+<pre><code class="language-text">请给主标题加文字解码效果：标题出现时先显示一串随机字符，然后从左到右逐字“解码”还原成真实文案。实现方式：用等宽字体；每个字符位置先显示随机字符（字符池用 A–Z、0–9、# % &amp; * + = ?），每 50–70ms 换一个随机字符；按从左到右的顺序依次锁定真实字符，总时长 800–1200ms；真实文本保留在 DOM 中（动画层加 aria-hidden），无脚本或 prefers-reduced-motion 时直接显示最终文案；触发方式为进入视口时播放一次。
+</code></pre>
+<hr />
+<h2>8. 流光扫过</h2>
+<p><strong>效果说明</strong>：一条倾斜的光带从左到右扫过徽章或按钮表面，瞬间提升质感。对应 motion-prompt <strong>#022 扫光</strong>（演示：https://motion-prompt.2077tech.com/#022）。</p>
+<p><strong>关键参数</strong>：每 2.35 秒扫一次；光带由宽 116px、中间不透明度 0.72 的主带和相距 78px、宽 12px、不透明度 0.5 的细带组成，整体倾斜约 24°；0.45–1.5 秒内从徽章左侧外 130px 移到右侧外 130px，用二次缓入缓出；光带只在徽章裁剪区域内可见。</p>
+<p><strong>适用场景</strong>：品牌徽章、主按钮、会员标识、获奖角标。</p>
+<pre><code class="language-text">请给品牌徽章/主按钮加一道流光扫过：每 2.35 秒，一条倾斜约 24° 的白色光带从左到右扫过徽章表面。光带由一条宽 116px、中间不透明度 0.72、边缘渐隐的主带，和一条相距 78px、宽 12px、不透明度 0.5 的细带组成；光带只在徽章的裁剪区域内可见，0.45–1.5 秒内从徽章左侧外 130px 移到右侧外 130px，用二次缓入缓出；扫到右上角时闪一下四角星；徽章本身保持静止；prefers-reduced-motion 时不扫光。
+</code></pre>
+<hr />
+<h2>9. 视差滚动</h2>
+<p><strong>效果说明</strong>：页面滚动时，不同图层以不同速度移动，远的慢、近的快，营造纵深感。对应 motion-prompt <strong>#073 视差滚动</strong>（演示：https://motion-prompt.2077tech.com/#073；另有 #016 视差是横向风景版）。</p>
+<p><strong>关键参数</strong>：图层移动量 = 滚动距离 × 系数：天空和太阳 0.15，远山 0.4，近山 0.7，标题、按钮和下一区块按 1.0 正常滚动；用 <code>transform: translateY</code> 实现（不要改 <code>top</code> / <code>left</code>），配合 <code>will-change: transform</code>。</p>
+<p><strong>适用场景</strong>：首屏大图、章节头图、故事性长页。</p>
+<pre><code class="language-text">请给首屏大图区加视差滚动：页面向下滚动时，不同图层以不同速度上移，营造纵深感。图层移动量 = 滚动距离 × 系数：天空和太阳 0.15，远山 0.4，近山 0.7，标题、按钮和下一区块按 1.0 正常滚动；用 transform: translateY 实现（不要改 top/left），配合 will-change: transform；移动端窄屏时把系数差距缩小或关闭视差，只保留正常滚动；prefers-reduced-motion 时所有图层按 1.0 滚动。
+</code></pre>
+<hr />
+<h2>10. 数字递增</h2>
+<p><strong>效果说明</strong>：数字从 0 快速增长到目标值，停稳时轻微弹跳一下，常用来展示营收、用户数、完成率。对应 motion-prompt <strong>#007 数字递增</strong>（演示：https://motion-prompt.2077tech.com/#007）。</p>
+<p><strong>关键参数</strong>：0.45–2.9 秒从 0 增至目标值，数值 = <code>Math.round(目标 × (1 − (1 − p)^4))</code>（p 为 0 到 1 的进度），先快后慢；用千位分隔符、等宽数字、右对齐，避免数字横向跳动；到达目标时缩放 1 → 1.07 → 1 轻微弹跳并变色；下方进度条填充比例 = 当前数值 ÷ 目标值。</p>
+<p><strong>适用场景</strong>：数据看板、营收/用户数统计、完成率、倒计时目标。</p>
+<pre><code class="language-text">请给数据指标区加数字递增效果：数字进入视口时从 0 快速增长到目标值，2.45 秒完成，先快后慢，数值 = Math.round(目标 × (1 − (1 − p)^4))，p 为 0 到 1 的进度；用千位分隔符、等宽数字、右对齐，避免数字横向跳动；到达目标时数字轻微弹跳一下（缩放 1 → 1.07 → 1）并变色强调；下方配一条进度条，填充比例 = 当前数值 ÷ 目标值；只在进入视口时播放一次，prefers-reduced-motion 时直接显示最终数字。
+</code></pre>
+<hr />
+<h2>11. 悬停上浮</h2>
+<p><strong>效果说明</strong>：鼠标悬停时卡片微微抬起、阴影扩散，移开后复原，是最常用的“可点击”暗示。对应 motion-prompt <strong>#081 悬停抬升</strong>（演示：https://motion-prompt.2077tech.com/#081）。</p>
+<p><strong>关键参数</strong>：悬停时 0.3 秒上移 10px，移开 0.3 秒复原，均用三次缓出；阴影同步变化：模糊 6px → 22px，纵向偏移 2px → 12px，不透明度 0.08 → 0.22。</p>
+<p><strong>适用场景</strong>：卡片、按钮、列表项、商品图。</p>
+<pre><code class="language-text">请给卡片加悬停上浮效果：鼠标悬停时，卡片用 0.3 秒上移 10px，阴影同步变大变深（模糊 6px → 22px，纵向偏移 2px → 12px，不透明度 0.08 → 0.22），移开时 0.3 秒复原；过渡用 cubic-bezier(0.22, 1, 0.36, 1)；只动 transform 和 box-shadow，不要改布局属性；触屏设备上不启用。
+</code></pre>
+<hr />
+<h2>12. 打字机效果</h2>
+<p><strong>效果说明</strong>：文字像被逐字敲出来一样出现，末尾跟一个闪烁的光标，输完后发送按钮点亮并被按下。对应 motion-prompt <strong>#006 打字机效果</strong>（演示：https://motion-prompt.2077tech.com/#006）。</p>
+<p><strong>关键参数</strong>：每 0.24 秒出现一个字符；每个新字符从 1.35 倍缩放到 1 倍（按 <code>1 + 0.35·e^(−16t)</code> 回落）；光标 5px 宽、44px 高，输入时常亮，完成后以 0.94 秒为周期闪烁（亮 0.5 秒）。</p>
+<p><strong>适用场景</strong>：搜索框、聊天输入、提示词演示、AI 对话气泡。</p>
+<pre><code class="language-text">请给搜索框/聊天输入框加打字机效果：文字逐字出现，每 0.24 秒出一个字符；每个新字符出现时从 1.35 倍缩放到 1 倍（按 1 + 0.35·e^(−16t) 回落）；末尾跟一个 5px 宽、44px 高的珊瑚色光标，输入时常亮，输入完成后以 0.94 秒为周期闪烁（亮 0.5 秒）；文字输完后发送按钮从灰色弹出变蓝，0.25 秒内按半正弦曲线缩小 20% 再回弹，模拟一次点击；prefers-reduced-motion 时直接显示完整文字。
+</code></pre>
+<hr />
+<h2>13. 错峰动画</h2>
+<p><strong>效果说明</strong>：同一组元素入场时依次出现、一个接一个，像波浪一样排开，引导视线移动。对应 motion-prompt <strong>#002 交错入场</strong>（演示：https://motion-prompt.2077tech.com/#002）。</p>
+<p><strong>关键参数</strong>：第 i 个元素（从 0 编号）延迟 <code>0.15 + 0.12·i</code> 秒开始；每个用 0.5 秒、<code>backOut(s=2.6)</code> 缓动入场，越过目标后轻微回落；一组不超过 7 个，总时长控制在 1.5 秒内。</p>
+<p><strong>适用场景</strong>：列表、图表、卡片组、菜单项、功能点。</p>
+<pre><code class="language-text">请给列表/图表/卡片组加错峰动画：同一组元素入场时从左到右（或从上到下）依次出现，相邻元素延迟 0.12 秒；每个元素用 0.5 秒、backOut(s=2.6) 缓动从 0 长到完整尺寸（或从下方 20px 上移淡入），越过目标后轻微回落；每组不超过 7 个元素，总时长控制在 1.5 秒内；退场时按同样顺序、0.26 秒依次收缩；prefers-reduced-motion 时全部同时直接显示。
+</code></pre>
+<hr />
+<h2>14. 跑马灯</h2>
+<p><strong>效果说明</strong>：一组文字/标志在横条里持续向左移动、首尾无缝循环，充满动感。对应 motion-prompt <strong>#094 跑马灯</strong>（演示：https://motion-prompt.2077tech.com/#094）。</p>
+<p><strong>关键参数</strong>：横条高 58px，白色 30px 粗体字，词与词之间用半径 6px 的橙色圆点分隔、间距 64px；每 4.8 秒向左匀速移动正好一组内容的宽度（先实测组宽，示例约 881px），循环偏移；同一组内容复制多份直至填满视口宽度。</p>
+<p><strong>适用场景</strong>：服务名称、客户标志墙、标语横条、页脚。</p>
+<pre><code class="language-text">请在页面顶部或页脚加一条跑马灯：深色横条高 58px，白色 30px 粗体服务名称（WEB DESIGN、BRANDING、MOTION、UI/UX）之间用半径 6px 的橙色圆点分隔，整组内容持续向左匀速移动；先实测一组内容的实际宽度，每 4.8 秒移动正好一组宽度后循环，首尾无缝衔接；把同一组内容复制多份直至填满视口宽度；鼠标悬停时暂停滚动，移开后继续；prefers-reduced-motion 时静止显示。
+</code></pre>
+<hr />
+<h2>15. 弹性动画</h2>
+<p><strong>效果说明</strong>：小元素入场时像被弹出来一样，先冲过目标尺寸再回落，轻巧活泼。对应 motion-prompt <strong>#001 弹性入场</strong>（演示：https://motion-prompt.2077tech.com/#001；相关：#010 过冲、#011 挤压与拉伸）。</p>
+<p><strong>关键参数</strong>：缩放按弹簧曲线 <code>1 − e^(−6.5t)·cos(15t)</code> 从 0 增至 1，最大冲到约 1.26 倍；同时从 −20° 旋转回正（弹簧 <code>1 − e^(−6t)·cos(11t)</code>）；角标晚 0.34 秒、从图标右上方弹出；整个入场约 0.6–0.8 秒。</p>
+<p><strong>适用场景</strong>：图标、按钮、通知角标、弹窗、点赞反馈。</p>
+<pre><code class="language-text">请给图标、按钮、角标等小元素的入场加弹性动画：元素从 0 缩放弹出，按弹簧曲线 1 − e^(−6.5t)·cos(15t) 增至 1，最大冲到约 1.26 倍再回落，同时从 −20° 旋转回正（弹簧 1 − e^(−6t)·cos(11t)）；角标晚 0.34 秒、从图标右上方弹出；整个入场约 0.6–0.8 秒完成；不要用在大幅面元素上，只用在小元素入场和状态变化；prefers-reduced-motion 时直接显示最终状态。
+</code></pre>
+<hr />
+<h2>16. 缓动效果</h2>
+<p><strong>效果说明</strong>：不是某一个动画，而是所有动画共用的“速度曲线”：起步慢、中段快、结束慢，让运动看起来自然。对应 motion-prompt <strong>#009 缓动</strong>（演示：https://motion-prompt.2077tech.com/#009）。</p>
+<p><strong>关键参数</strong>：统一用 <code>cubic-bezier(0.86, 0, 0.14, 1)</code>；直线匀速只用在跑马灯这类循环滚动上；快速移动的元素可加横向拉伸（最多 1.5 倍、纵向压到 0.8 倍）表现速度感，停下时恢复原形；入场 0.3–0.7 秒、页面转场 0.5–0.8 秒。</p>
+<p><strong>适用场景</strong>：全站动效规范；位移、缩放、旋转类动画。</p>
+<pre><code class="language-text">请统一页面的缓动曲线：所有位移、缩放和旋转动画都用同一条缓动曲线 cubic-bezier(0.86, 0, 0.14, 1)（起步慢、中段快、结束慢），不要混用多种缓动；直线匀速只用在跑马灯这类循环滚动上；快速移动的元素可加横向拉伸（速度越快拉得越长，最多 1.5 倍、纵向压到 0.8 倍）表现速度感，停下时恢复原形；给每个动画写清时长（入场 0.3–0.7 秒、页面转场 0.5–0.8 秒），不要用默认的 ease。
+</code></pre>
+<hr />
+<h2>对照表</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>名称</th>
+<th>motion-prompt 编号</th>
+<th>一句话</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>鼠标聚光灯</td>
+<td>库外（近似 #083 光标跟随）</td>
+<td>光晕跟随光标在卡片上移动</td>
+</tr>
+<tr>
+<td>2</td>
+<td>滚动显现</td>
+<td>#074 滚动淡入</td>
+<td>进入视口时上移 28px 淡入</td>
+</tr>
+<tr>
+<td>3</td>
+<td>边缘流光</td>
+<td>库外通用做法</td>
+<td>彩色光带沿边框流动</td>
+</tr>
+<tr>
+<td>4</td>
+<td>磁吸按钮</td>
+<td>#084 磁吸按钮</td>
+<td>按钮被光标吸过去、离开弹回</td>
+</tr>
+<tr>
+<td>5</td>
+<td>滚动叙事</td>
+<td>#076 滚动固定</td>
+<td>区块固定住，滚动中讲完 3 步</td>
+</tr>
+<tr>
+<td>6</td>
+<td>3D倾斜</td>
+<td>库外通用做法</td>
+<td>卡片朝光标方向立体倾斜</td>
+</tr>
+<tr>
+<td>7</td>
+<td>文字解码</td>
+<td>库外通用做法</td>
+<td>随机字符逐字还原成文案</td>
+</tr>
+<tr>
+<td>8</td>
+<td>流光扫过</td>
+<td>#022 扫光</td>
+<td>倾斜光带 2.35 秒扫过徽章</td>
+</tr>
+<tr>
+<td>9</td>
+<td>视差滚动</td>
+<td>#073 视差滚动</td>
+<td>图层按 0.15 / 0.4 / 0.7 / 1.0 差速移动</td>
+</tr>
+<tr>
+<td>10</td>
+<td>数字递增</td>
+<td>#007 数字递增</td>
+<td>数字从 0 先快后慢涨到目标值</td>
+</tr>
+<tr>
+<td>11</td>
+<td>悬停上浮</td>
+<td>#081 悬停抬升</td>
+<td>悬停上移 10px、阴影扩散</td>
+</tr>
+<tr>
+<td>12</td>
+<td>打字机效果</td>
+<td>#006 打字机效果</td>
+<td>逐字敲出文字、光标闪烁</td>
+</tr>
+<tr>
+<td>13</td>
+<td>错峰动画</td>
+<td>#002 交错入场</td>
+<td>一组元素依次延迟 0.12 秒入场</td>
+</tr>
+<tr>
+<td>14</td>
+<td>跑马灯</td>
+<td>#094 跑马灯</td>
+<td>文字组无缝向左循环滚动</td>
+</tr>
+<tr>
+<td>15</td>
+<td>弹性动画</td>
+<td>#001 弹性入场</td>
+<td>小元素弹簧弹出、冲过目标再回落</td>
+</tr>
+<tr>
+<td>16</td>
+<td>缓动效果</td>
+<td>#009 缓动</td>
+<td>全站统一 cubic-bezier(.86, 0, .14, 1)</td>
+</tr>
+</tbody>
+</table>
+<h2>来源</h2>
+<ul>
+<li>motion-prompt 中文版（liunnn1994/motion-prompt，MIT；上游 showheyohtaki/motion-prompt）：编号、名称、动画规格、演示链接均以本次运行 CLI（<code>list</code> / <code>get</code>）返回的为准。</li>
+<li>库外 4 种（鼠标聚光灯、边缘流光、3D倾斜、文字解码）：做法经网页搜索核实，为标准 CSS/JS 写法（<code>@property</code> + <code>conic-gradient</code>、<code>perspective</code> + <code>rotateX</code>/<code>rotateY</code>、随机字符池逐字锁定、<code>radial-gradient</code> 跟随光标），未编造库名和 API。</li>
+<li>Designeer（https://designeer.xyz）与 LeiBox（https://leibox.pantoria.cn）的学习笔记（<code>~/workspace/learning/designeer.md</code>、<code>~/workspace/learning/leibox-pantoria.md</code>）是工具目录级总览，未含这 16 种效果的逐条参数，本次未从中取数。</li>
+</ul>
+<div class="src">来源文件：<code>ui-motion-prompts-16.md</code>（~/workspace/learning/）。内容保持原文原意，未编造。</div>
+</main>
+<footer>AI Wiki 动效知识库 · 内容来自本地学习笔记整理 · 公开资料，无任何账号、密码与密钥。</footer>
+</body>
+</html>
