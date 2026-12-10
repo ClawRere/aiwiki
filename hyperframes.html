@@ -6,13 +6,14 @@
 <title>HyperFrames：HTML→MP4 渲染框架 - AI Wiki 动效知识库</title>
 <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
-<header class="site"><h1><a href="index.html">AI Wiki · 动效知识库</a></h1>
-<p>Motion / 动效资料整理 · aiwiki.ldddd.eu.org</p></header>
-<nav class="main"><a href="index.html">首页</a><a href="prompts-basic.html">16 种基础提示词</a><a href="prompts-advanced.html">8 种高级提示词</a><a href="micro-interactions.html">36 微交互</a><a href="names.html">44 个动效名字</a><a href="motion-120.html">Motion Prompt 120</a><a href="tools.html">工具目录</a><a href="frameworks.html">视频与渲染框架</a><a href="hyperframes.html" class="active">HyperFrames</a><a href="six-terms.html">六词调研</a><a href="qq-motion.html">QQ 动效截图</a><a href="summary.html">学习总结</a></nav>
+<body style="--accent:#ea580c;--accent2:#f59e0b">
+<header class="site"><div class="wrap"><h1><a href="index.html">AI Wiki · 动效知识库</a></h1>
+<p>Motion / 动效资料整理 · aiwiki.ldddd.eu.org</p>
+<span class="pill">可视化学习站 · 卡片 + 现场动效演示</span></div></header>
+<nav class="main"><div class="wrap"><a href="index.html">首页</a><a href="prompts-basic.html">16 种基础提示词</a><a href="prompts-advanced.html">8 种高级提示词</a><a href="micro-interactions.html">36 微交互</a><a href="names.html">44 个动效名字</a><a href="motion-120.html">Motion Prompt 120</a><a href="tools.html">工具目录</a><a href="frameworks.html">视频与渲染框架</a><a href="hyperframes.html" class="active">HyperFrames</a><a href="six-terms.html">六词调研</a><a href="qq-motion.html">QQ 动效截图</a><a href="summary.html">学习总结</a></div></nav>
 <main>
-<h1>HyperFrames：HTML→MP4 渲染框架</h1>
-<p style="color:#475569">HeyGen 开源的程序化视频框架：HTML/CSS/JS 写成片，CLI 与 @hyperframes/producer 两种用法，是 OpenMotion 的渲染底座。</p>
+<div class="hero"><h1>HyperFrames：HTML→MP4 渲染框架</h1><p>HeyGen 开源的程序化视频框架：HTML/CSS/JS 写成片，CLI 与 @hyperframes/producer 两种用法，是 OpenMotion 的渲染底座。</p><span class="stat"><b>1</b> 渲染框架</span></div>
+<div class="demos"><div class="demo"><div class="stage"><div class="ring"></div></div><p>加载旋转 · 自动播放</p></div><div class="demo"><div class="stage"><div class="bar stagger-bar" style="height:16px"></div><div class="bar stagger-bar" style="height:26px"></div><div class="bar stagger-bar" style="height:20px"></div><div class="bar stagger-bar" style="height:30px"></div></div><p>交错入场 · 自动播放</p></div><div class="demo"><div class="stage"><div class="box anim-float"></div></div><p>漂浮 · 自动播放</p></div></div><p style="color:#64748b;font-size:13px;margin:-8px 0 4px">上面是本页动效的真实现场演示（纯 CSS，无需点开视频），悬停即可播放。</p>
 <h1>Hyperframes</h1>
 <p>Open-source programmatic video framework from HeyGen. Create videos from HTML/CSS/JS — no React, no proprietary DSL. Ships agent skills for coding agents.</p>
 <h2>Capabilities</h2>
