@@ -6,13 +6,14 @@
 <title>16 种基础提示词 - AI Wiki 动效知识库</title>
 <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
-<header class="site"><h1><a href="index.html">AI Wiki · 动效知识库</a></h1>
-<p>Motion / 动效资料整理 · aiwiki.ldddd.eu.org</p></header>
-<nav class="main"><a href="index.html">首页</a><a href="prompts-basic.html" class="active">16 种基础提示词</a><a href="prompts-advanced.html">8 种高级提示词</a><a href="micro-interactions.html">36 微交互</a><a href="names.html">44 个动效名字</a><a href="motion-120.html">Motion Prompt 120</a><a href="tools.html">工具目录</a><a href="frameworks.html">视频与渲染框架</a><a href="hyperframes.html">HyperFrames</a><a href="six-terms.html">六词调研</a><a href="qq-motion.html">QQ 动效截图</a><a href="summary.html">学习总结</a></nav>
+<body style="--accent:#4f46e5;--accent2:#06b6d4">
+<header class="site"><div class="wrap"><h1><a href="index.html">AI Wiki · 动效知识库</a></h1>
+<p>Motion / 动效资料整理 · aiwiki.ldddd.eu.org</p>
+<span class="pill">可视化学习站 · 卡片 + 现场动效演示</span></div></header>
+<nav class="main"><div class="wrap"><a href="index.html">首页</a><a href="prompts-basic.html" class="active">16 种基础提示词</a><a href="prompts-advanced.html">8 种高级提示词</a><a href="micro-interactions.html">36 微交互</a><a href="names.html">44 个动效名字</a><a href="motion-120.html">Motion Prompt 120</a><a href="tools.html">工具目录</a><a href="frameworks.html">视频与渲染框架</a><a href="hyperframes.html">HyperFrames</a><a href="six-terms.html">六词调研</a><a href="qq-motion.html">QQ 动效截图</a><a href="summary.html">学习总结</a></div></nav>
 <main>
-<h1>16 种基础提示词</h1>
-<p style="color:#475569">UI 动效基础提示词 16 种：每种含效果说明与可直接用的提示词。</p>
+<div class="hero"><h1>16 种基础提示词</h1><p>UI 动效基础提示词 16 种：每种含效果说明与可直接用的提示词。</p><span class="stat"><b>16</b> 提示词</span></div>
+<div class="demos"><div class="demo"><div class="stage"><div class="box anim-fade"></div></div><p>淡入上浮 · 悬停播放</p></div><div class="demo"><div class="stage"><div class="bar stagger-bar" style="height:16px"></div><div class="bar stagger-bar" style="height:26px"></div><div class="bar stagger-bar" style="height:20px"></div><div class="bar stagger-bar" style="height:30px"></div></div><p>交错入场 · 自动播放</p></div><div class="demo"><div class="stage"><span class="btn">磁吸按钮</span></div><p>磁吸按钮 · 悬停放大</p></div><div class="demo"><div class="stage"><div class="box anim-tilt"></div></div><p>卡片倾斜 · 悬停播放</p></div></div><p style="color:#64748b;font-size:13px;margin:-8px 0 4px">上面是本页动效的真实现场演示（纯 CSS，无需点开视频），悬停即可播放。</p>
 <h1>16 种 UI 动效 · 可直接复制给 AI 的提示词</h1>
 <p>整理时间：2026-11-27。来源：motion-prompt 中文版（120 个编号动效，MIT，演示站 https://motion-prompt.2077tech.com/#编号）+ 通用 CSS/JS 做法（搜索核实）。</p>
 <p><strong>怎么用</strong>：每节一条提示词，复制整段发给 AI（Cursor / Claude Code / v0 等），把其中方括号里的内容换成你自己的元素和数值即可。提示词里出现的 CSS 属性、JS API（如 <code>IntersectionObserver</code>、<code>getBoundingClientRect()</code>、<code>requestAnimationFrame</code>、<code>@property</code>、<code>conic-gradient</code>）都是真实存在的标准写法，没有编造的库名和 API。</p>
