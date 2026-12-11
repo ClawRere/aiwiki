@@ -2,11 +2,14 @@
 
 https://aiwiki.ldddd.eu.org
 
-本站收录本地学习笔记里的全部 motion / 动效资料：16 种基础提示词、8 种高级提示词、
-36 微交互、44 个动效名字、Motion Prompt 120 编号动效、工具目录（Designeer / LeiBox /
-DesignBookmark）、视频与渲染框架调研（openmotion / lemo-opuscar / MotionGit /
-scroll-motion / PixelFX）、HyperFrames 单页（HTML→MP4 渲染框架）、六词调研（papercraft / mg-styles-15 / lottie / rembg /
-unslop / hallmark）、QQ 动效截图、动效学习总结。
+看样式挑效果的站：按大类/小类整理，共 277 条（重复已合并），
+每条只有实际样式演示 + 标题 + 一句话说明，无代码块、无长文。
 
-可视化版（2026-12-10）：卡片布局、每页专属配色、现场 CSS 动效演示（悬停播放）、站内搜索、移动端适配。
-内容保持原文原意（来源文件见各页页脚）。公开资料，不含任何账号、密码与密钥。
+- 动效：网页动效 / 动效组件 / 微交互 / PPT动效
+- 图片：影调与光线 / 图片风格与处理
+- 视频：镜头与转场 / 视频生成与渲染
+- 方法：设计方法 / 工具目录
+
+代码与提示词细节不在本站，存私有仓库 aiwiki-motion-lib，
+经 local-aiwiki-motion skill 按大类→小类→条目取用。
+构建：~/workspace/aiwiki/build.py（同时生成站点与仓库内容）。
