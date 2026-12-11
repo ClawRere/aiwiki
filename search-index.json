@@ -1,532 +1,1387 @@
 [
  {
-  "title": "16 种基础提示词",
-  "url": "prompts-basic.html",
-  "text": "16 种 UI 动效 · 可直接复制给 AI 的提示词 整理时间：2026-11-27。来源：motion-prompt 中文版（120 个编号动效，MIT，演示站 https://motion-prompt.2077tech.com/#编号）+ 通用 CSS/JS 做法（搜索核实）。 怎么用 ：每节一条提示词，复制整段发给 AI（Cursor / Claude Code / v0 等），把其中方括号里的内容换成你自己的元素和数值即可。提示词里出现的 CSS 属性、JS API（如 IntersectionObserver 、 getBoundingClientRect() 、 requestAnimationFrame 、 @property 、 conic-gradient ）都是真实存在的标准写法，没有编造的库名和 API。 编号说明 ：16 种里 12 种能在 motion-prompt 库里找到对应编号，演示链接格式为 https://motion-prompt.2077tech.com/#编号 ；4 种（鼠标聚光灯、边缘流光、3D倾斜、文字解码）库里没有，标注为「库外通用做法」，并注明了最接近的库内编号供参考。 通用提醒（写进每个提示词里的） ：尊重 prefers-reduced-motion （用户要求减少动效时直接显示最终状态）；只在有鼠标的设备（ pointer"
+  "title": "动效 / 网页动效 / 鼠标聚光灯",
+  "url": "motion.html#i0",
+  "text": "鼠标移到卡片上时，一圈柔和的光晕跟随光标在卡片表面移动，离开后消失；深色卡片上效果最明显，常配合边框提亮"
  },
  {
-  "title": "16 种基础提示词 / 1. 鼠标聚光灯",
-  "url": "prompts-basic.html",
-  "text": "效果说明 ：鼠标移到卡片上时，一圈柔和的光晕跟随光标在卡片表面移动，离开后消失；深色卡片上效果最明显，常配合边框提亮。motion-prompt 库里没有同名编号，最接近的是 #083 光标跟随 （一个圆圈滞后跟随光标，每帧移动剩余距离的 12%）；聚光灯是它的径向渐变版本。 关键参数 ：光晕半径 220px； pointermove 监听 + getBoundingClientRect() 算光标在卡片内的相对坐标，写入 CSS 变量 --x / --y ； ::before 伪元素画 radial-gradient ；默认 opacity: 0 ，悬停时 0.3 秒淡入。 适用场景 ：特性卡片墙、产品功能区、定价卡片。 请给特性卡片区加上鼠标聚光灯效果：鼠标移到卡片上时，卡片表面出现一圈跟随光标移动的柔和光晕。实现方式：监听 pointermove，用 getBoundingClien"
+  "title": "动效 / 网页动效 / 滚动显现",
+  "url": "motion.html#i1",
+  "text": "元素进入视口时从下方浮起并淡入到位，是长页面的标准入场方式"
  },
  {
-  "title": "16 种基础提示词 / 2. 滚动显现",
-  "url": "prompts-basic.html",
-  "text": "效果说明 ：元素进入视口时从下方浮起并淡入到位，是长页面的标准入场方式。对应 motion-prompt #074 滚动淡入 （演示：https://motion-prompt.2077tech.com/#074）。 关键参数 ：触发线在视口高度的 85%；触发后 0.7 秒完成， opacity 0→1，同时从下方 28px 上移到原位，用三次缓出（ cubic-bezier(0.22, 1, 0.36, 1) ）；滚出视口后重置，下次进入重新播放。 适用场景 ：长落地页、文章段落、特性卡片区。 请给长页面的标题、卡片和正文段落加上滚动显现效果：元素进入视口时从下方 28px 处上移并淡入，0.7 秒完成，用 cubic-bezier(0.22, 1, 0.36, 1) 缓出；用 IntersectionObserver 触发，触发线设在视口高度的 85%，元素顶边越过该线时开始动画；同"
+  "title": "动效 / 网页动效 / 边缘流光",
+  "url": "motion.html#i2",
+  "text": "卡片边缘有一段彩色光带沿着边框缓慢流动，常用来标记主推套餐、进行中的状态或主按钮"
  },
  {
-  "title": "16 种基础提示词 / 3. 边缘流光",
-  "url": "prompts-basic.html",
-  "text": "效果说明 ：卡片边缘有一段彩色光带沿着边框缓慢流动，常用来标记主推套餐、进行中的状态或主按钮。motion-prompt 库里没有对应编号，属于库外通用做法（标准 CSS： @property + conic-gradient ）。 关键参数 ：用 @property 注册角度变量 --angle （ syntax: '<angle>' ，初始 0deg ）；卡片设 2px 透明边框、圆角 16px；两层背景——内层纯色 linear-gradient(...) padding-box ，外层 conic-gradient(from var(--angle), #fb9f3d, #7c5cff, #2dd4bf, #fb9f3d) border-box ；4 秒 linear 无限循环。 适用场景 ：主推套餐卡、限时活动入口、主行动按钮（CTA）。 请给主推套餐卡片加一条边缘流光：卡片边缘"
+  "title": "动效 / 网页动效 / 磁吸按钮",
+  "url": "motion.html#i3",
+  "text": "光标靠近时按钮朝光标方向跟随移动，离开后弹性弹回原位"
  },
  {
-  "title": "16 种基础提示词 / 4. 磁吸按钮",
-  "url": "prompts-basic.html",
-  "text": "效果说明 ：光标靠近时按钮朝光标方向跟随移动，离开后弹性弹回原位。对应 motion-prompt #084 磁吸按钮 （演示：https://motion-prompt.2077tech.com/#084）。 关键参数 ：吸引范围以按钮中心为圆心、半径 110px；范围内目标偏移 =（光标位置 − 按钮中心）× 0.35，每帧向目标靠近剩余距离的 18%（60fps）；离开后 1.1 秒弹回，缓动 elastic.out(1, 0.3) ，带轻微回摆。 适用场景 ：注册、联系、购买等最希望用户点击的核心按钮。 请把页面的主按钮（注册/联系）做成磁吸按钮：光标进入以按钮中心为圆心、半径 110px 的范围时，按钮朝光标方向跟随移动，偏移量为（光标位置 − 按钮中心）× 0.35，用 requestAnimationFrame 每帧向目标靠近剩余距离的 18%；光标离开范围后，按钮用 1.1"
+  "title": "动效 / 网页动效 / 滚动叙事",
+  "url": "motion.html#i4",
+  "text": "一个区块滚动到视口顶部后固定住，继续滚动时在同一屏内依次讲完第 1、2、3 步，再恢复页面滚动（讲故事式长页的核心手法）"
  },
  {
-  "title": "16 种基础提示词 / 5. 滚动叙事",
-  "url": "prompts-basic.html",
-  "text": "效果说明 ：一个区块滚动到视口顶部后固定住，继续滚动时在同一屏内依次讲完第 1、2、3 步，再恢复页面滚动（讲故事式长页的核心手法）。对应 motion-prompt #076 滚动固定 （演示：https://motion-prompt.2077tech.com/#076；标签里就写着 storytelling，类似 GSAP ScrollTrigger 的 pin）。 关键参数 ：区块到达顶部后固定，300px 滚动行程内走完 3 步；进度 p =（滚动距离 − 固定起点）/ 300，驱动步骤切换和左侧竖线的填充；步骤切换用三次缓入缓出。 适用场景 ：产品功能讲解、操作步骤、时间线、数据故事。 请把产品介绍区做成滚动叙事：一个深色区块滚动到视口顶部后固定住（类似 GSAP ScrollTrigger 的 pin），接下来的 300px 滚动行程内依次展示第 1、2、3 步内容，左侧有一"
+  "title": "动效 / 网页动效 / 3D倾斜",
+  "url": "motion.html#i5",
+  "text": "鼠标在卡片上移动时，卡片朝光标方向倾斜，像拿在手里的实体卡，配合分层浮起和反光更有质感"
  },
  {
-  "title": "16 种基础提示词 / 6. 3D倾斜",
-  "url": "prompts-basic.html",
-  "text": "效果说明 ：鼠标在卡片上移动时，卡片朝光标方向倾斜，像拿在手里的实体卡，配合分层浮起和反光更有质感。motion-prompt 库里没有同名编号，属于库外通用做法；最接近的是 #021 翻转 （卡片绕垂直轴翻面，机制不同，仅供参考）。 关键参数 ：父容器 perspective: 1000px （800–1200px 都自然）； pointermove 归一化坐标到 −1 到 1，映射为 rotateX / rotateY ，最大 ±15°（Y 轴注意取反）； transition: transform 0.15s ease-out ；卡片内标题、按钮用 translateZ(30px–50px) 分层浮起。 适用场景 ：产品卡片、作品集、会员卡、商品详情图。 请给产品卡片加 3D 倾斜效果：鼠标在卡片上移动时，卡片朝光标方向倾斜，像拿在手里的实体卡。实现方式：父容器设 perspecti"
+  "title": "动效 / 网页动效 / 文字解码",
+  "url": "motion.html#i6",
+  "text": "标题出现时先显示一串随机字符，然后从左到右逐字“解码”还原成真实文案，常见于极客风、AI 产品、终端风格的标题"
  },
  {
-  "title": "16 种基础提示词 / 7. 文字解码",
-  "url": "prompts-basic.html",
-  "text": "效果说明 ：标题出现时先显示一串随机字符，然后从左到右逐字“解码”还原成真实文案，常见于极客风、AI 产品、终端风格的标题。motion-prompt 库里没有同名编号，属于库外通用做法；最接近的是 #023 故障效果 （文字切片错位、颜色分离，机制不同，仅供参考）。 关键参数 ：随机字符池 A–Z、0–9、# % & * + = ? ；每 50–70ms 换一个随机字符；总时长 800–1200ms；等宽字体（每字同宽，行不抖动）；真实文本保留在 DOM 中（动画层加 aria-hidden ），无脚本或 prefers-reduced-motion 时直接显示最终文案。 适用场景 ：主标题、口号、数据看板标题、AI 产品页。 请给主标题加文字解码效果：标题出现时先显示一串随机字符，然后从左到右逐字“解码”还原成真实文案。实现方式：用等宽字体；每个字符位置先显示随机字符（字符池用 A–Z"
+  "title": "动效 / 网页动效 / 流光扫过",
+  "url": "motion.html#i7",
+  "text": "一条倾斜的光带从左到右扫过徽章或按钮表面，瞬间提升质感"
  },
  {
-  "title": "16 种基础提示词 / 8. 流光扫过",
-  "url": "prompts-basic.html",
-  "text": "效果说明 ：一条倾斜的光带从左到右扫过徽章或按钮表面，瞬间提升质感。对应 motion-prompt #022 扫光 （演示：https://motion-prompt.2077tech.com/#022）。 关键参数 ：每 2.35 秒扫一次；光带由宽 116px、中间不透明度 0.72 的主带和相距 78px、宽 12px、不透明度 0.5 的细带组成，整体倾斜约 24°；0.45–1.5 秒内从徽章左侧外 130px 移到右侧外 130px，用二次缓入缓出；光带只在徽章裁剪区域内可见。 适用场景 ：品牌徽章、主按钮、会员标识、获奖角标。 请给品牌徽章/主按钮加一道流光扫过：每 2.35 秒，一条倾斜约 24° 的白色光带从左到右扫过徽章表面。光带由一条宽 116px、中间不透明度 0.72、边缘渐隐的主带，和一条相距 78px、宽 12px、不透明度 0.5 的细带组成；光带只在徽章"
+  "title": "动效 / 网页动效 / 视差滚动",
+  "url": "motion.html#i8",
+  "text": "页面滚动时，不同图层以不同速度移动，远的慢、近的快，营造纵深感"
  },
  {
-  "title": "16 种基础提示词 / 9. 视差滚动",
-  "url": "prompts-basic.html",
-  "text": "效果说明 ：页面滚动时，不同图层以不同速度移动，远的慢、近的快，营造纵深感。对应 motion-prompt #073 视差滚动 （演示：https://motion-prompt.2077tech.com/#073；另有 #016 视差是横向风景版）。 关键参数 ：图层移动量 = 滚动距离 × 系数：天空和太阳 0.15，远山 0.4，近山 0.7，标题、按钮和下一区块按 1.0 正常滚动；用 transform: translateY 实现（不要改 top / left ），配合 will-change: transform 。 适用场景 ：首屏大图、章节头图、故事性长页。 请给首屏大图区加视差滚动：页面向下滚动时，不同图层以不同速度上移，营造纵深感。图层移动量 = 滚动距离 × 系数：天空和太阳 0.15，远山 0.4，近山 0.7，标题、按钮和下一区块按 1.0 正常滚动；用 tr"
+  "title": "动效 / 网页动效 / 数字递增",
+  "url": "motion.html#i9",
+  "text": "数字从 0 快速增长到目标值，停稳时轻微弹跳一下，常用来展示营收、用户数、完成率"
  },
  {
-  "title": "16 种基础提示词 / 10. 数字递增",
-  "url": "prompts-basic.html",
-  "text": "效果说明 ：数字从 0 快速增长到目标值，停稳时轻微弹跳一下，常用来展示营收、用户数、完成率。对应 motion-prompt #007 数字递增 （演示：https://motion-prompt.2077tech.com/#007）。 关键参数 ：0.45–2.9 秒从 0 增至目标值，数值 = Math.round(目标 × (1 − (1 − p)^4)) （p 为 0 到 1 的进度），先快后慢；用千位分隔符、等宽数字、右对齐，避免数字横向跳动；到达目标时缩放 1 → 1.07 → 1 轻微弹跳并变色；下方进度条填充比例 = 当前数值 ÷ 目标值。 适用场景 ：数据看板、营收/用户数统计、完成率、倒计时目标。 请给数据指标区加数字递增效果：数字进入视口时从 0 快速增长到目标值，2.45 秒完成，先快后慢，数值 = Math.round(目标 × (1 − (1 − p)^4))"
+  "title": "动效 / 网页动效 / 悬停上浮",
+  "url": "motion.html#i10",
+  "text": "鼠标悬停时卡片微微抬起、阴影扩散，移开后复原，是最常用的“可点击”暗示"
  },
  {
-  "title": "16 种基础提示词 / 11. 悬停上浮",
-  "url": "prompts-basic.html",
-  "text": "效果说明 ：鼠标悬停时卡片微微抬起、阴影扩散，移开后复原，是最常用的“可点击”暗示。对应 motion-prompt #081 悬停抬升 （演示：https://motion-prompt.2077tech.com/#081）。 关键参数 ：悬停时 0.3 秒上移 10px，移开 0.3 秒复原，均用三次缓出；阴影同步变化：模糊 6px → 22px，纵向偏移 2px → 12px，不透明度 0.08 → 0.22。 适用场景 ：卡片、按钮、列表项、商品图。 请给卡片加悬停上浮效果：鼠标悬停时，卡片用 0.3 秒上移 10px，阴影同步变大变深（模糊 6px → 22px，纵向偏移 2px → 12px，不透明度 0.08 → 0.22），移开时 0.3 秒复原；过渡用 cubic-bezier(0.22, 1, 0.36, 1)；只动 transform 和 box-shadow，不要改"
+  "title": "动效 / 网页动效 / 打字机效果",
+  "url": "motion.html#i11",
+  "text": "文字像被逐字敲出来一样出现，末尾跟一个闪烁的光标，输完后发送按钮点亮并被按下"
  },
  {
-  "title": "16 种基础提示词 / 12. 打字机效果",
-  "url": "prompts-basic.html",
-  "text": "效果说明 ：文字像被逐字敲出来一样出现，末尾跟一个闪烁的光标，输完后发送按钮点亮并被按下。对应 motion-prompt #006 打字机效果 （演示：https://motion-prompt.2077tech.com/#006）。 关键参数 ：每 0.24 秒出现一个字符；每个新字符从 1.35 倍缩放到 1 倍（按 1 + 0.35·e^(−16t) 回落）；光标 5px 宽、44px 高，输入时常亮，完成后以 0.94 秒为周期闪烁（亮 0.5 秒）。 适用场景 ：搜索框、聊天输入、提示词演示、AI 对话气泡。 请给搜索框/聊天输入框加打字机效果：文字逐字出现，每 0.24 秒出一个字符；每个新字符出现时从 1.35 倍缩放到 1 倍（按 1 + 0.35·e^(−16t) 回落）；末尾跟一个 5px 宽、44px 高的珊瑚色光标，输入时常亮，输入完成后以 0.94 秒为周期闪烁"
+  "title": "动效 / 网页动效 / 错峰动画",
+  "url": "motion.html#i12",
+  "text": "同一组元素入场时依次出现、一个接一个，像波浪一样排开，引导视线移动"
  },
  {
-  "title": "16 种基础提示词 / 13. 错峰动画",
-  "url": "prompts-basic.html",
-  "text": "效果说明 ：同一组元素入场时依次出现、一个接一个，像波浪一样排开，引导视线移动。对应 motion-prompt #002 交错入场 （演示：https://motion-prompt.2077tech.com/#002）。 关键参数 ：第 i 个元素（从 0 编号）延迟 0.15 + 0.12·i 秒开始；每个用 0.5 秒、 backOut(s=2.6) 缓动入场，越过目标后轻微回落；一组不超过 7 个，总时长控制在 1.5 秒内。 适用场景 ：列表、图表、卡片组、菜单项、功能点。 请给列表/图表/卡片组加错峰动画：同一组元素入场时从左到右（或从上到下）依次出现，相邻元素延迟 0.12 秒；每个元素用 0.5 秒、backOut(s=2.6) 缓动从 0 长到完整尺寸（或从下方 20px 上移淡入），越过目标后轻微回落；每组不超过 7 个元素，总时长控制在 1.5 秒内；退场时按同样顺"
+  "title": "动效 / 网页动效 / 跑马灯",
+  "url": "motion.html#i13",
+  "text": "一组文字/标志在横条里持续向左移动、首尾无缝循环，充满动感"
  },
  {
-  "title": "16 种基础提示词 / 14. 跑马灯",
-  "url": "prompts-basic.html",
-  "text": "效果说明 ：一组文字/标志在横条里持续向左移动、首尾无缝循环，充满动感。对应 motion-prompt #094 跑马灯 （演示：https://motion-prompt.2077tech.com/#094）。 关键参数 ：横条高 58px，白色 30px 粗体字，词与词之间用半径 6px 的橙色圆点分隔、间距 64px；每 4.8 秒向左匀速移动正好一组内容的宽度（先实测组宽，示例约 881px），循环偏移；同一组内容复制多份直至填满视口宽度。 适用场景 ：服务名称、客户标志墙、标语横条、页脚。 请在页面顶部或页脚加一条跑马灯：深色横条高 58px，白色 30px 粗体服务名称（WEB DESIGN、BRANDING、MOTION、UI/UX）之间用半径 6px 的橙色圆点分隔，整组内容持续向左匀速移动；先实测一组内容的实际宽度，每 4.8 秒移动正好一组宽度后循环，首尾无缝衔接；把"
+  "title": "动效 / 网页动效 / 弹性动画",
+  "url": "motion.html#i14",
+  "text": "小元素入场时像被弹出来一样，先冲过目标尺寸再回落，轻巧活泼"
  },
  {
-  "title": "16 种基础提示词 / 15. 弹性动画",
-  "url": "prompts-basic.html",
-  "text": "效果说明 ：小元素入场时像被弹出来一样，先冲过目标尺寸再回落，轻巧活泼。对应 motion-prompt #001 弹性入场 （演示：https://motion-prompt.2077tech.com/#001；相关：#010 过冲、#011 挤压与拉伸）。 关键参数 ：缩放按弹簧曲线 1 − e^(−6.5t)·cos(15t) 从 0 增至 1，最大冲到约 1.26 倍；同时从 −20° 旋转回正（弹簧 1 − e^(−6t)·cos(11t) ）；角标晚 0.34 秒、从图标右上方弹出；整个入场约 0.6–0.8 秒。 适用场景 ：图标、按钮、通知角标、弹窗、点赞反馈。 请给图标、按钮、角标等小元素的入场加弹性动画：元素从 0 缩放弹出，按弹簧曲线 1 − e^(−6.5t)·cos(15t) 增至 1，最大冲到约 1.26 倍再回落，同时从 −20° 旋转回正（弹簧 1 − e^"
+  "title": "动效 / 网页动效 / 缓动效果",
+  "url": "motion.html#i15",
+  "text": "不是某一个动画，而是所有动画共用的“速度曲线”：起步慢、中段快、结束慢，让运动看起来自然"
  },
  {
-  "title": "16 种基础提示词 / 16. 缓动效果",
-  "url": "prompts-basic.html",
-  "text": "效果说明 ：不是某一个动画，而是所有动画共用的“速度曲线”：起步慢、中段快、结束慢，让运动看起来自然。对应 motion-prompt #009 缓动 （演示：https://motion-prompt.2077tech.com/#009）。 关键参数 ：统一用 cubic-bezier(0.86, 0, 0.14, 1) ；直线匀速只用在跑马灯这类循环滚动上；快速移动的元素可加横向拉伸（最多 1.5 倍、纵向压到 0.8 倍）表现速度感，停下时恢复原形；入场 0.3–0.7 秒、页面转场 0.5–0.8 秒。 适用场景 ：全站动效规范；位移、缩放、旋转类动画。 请统一页面的缓动曲线：所有位移、缩放和旋转动画都用同一条缓动曲线 cubic-bezier(0.86, 0, 0.14, 1)（起步慢、中段快、结束慢），不要混用多种缓动；直线匀速只用在跑马灯这类循环滚动上；快速移动的元素可加横向"
+  "title": "动效 / 网页动效 / 3D倾斜光影面板",
+  "url": "motion.html#i16",
+  "text": "鼠标在面板上移动时，面板朝光标方向立体倾斜，同时一层高光跟随光标在表面移动、阴影向反方向偏移，像拿在手里的一块实体玻璃板"
  },
  {
-  "title": "16 种基础提示词 / 对照表",
-  "url": "prompts-basic.html",
-  "text": "# 名称 motion-prompt 编号 一句话 1 鼠标聚光灯 库外（近似 #083 光标跟随） 光晕跟随光标在卡片上移动 2 滚动显现 #074 滚动淡入 进入视口时上移 28px 淡入 3 边缘流光 库外通用做法 彩色光带沿边框流动 4 磁吸按钮 #084 磁吸按钮 按钮被光标吸过去、离开弹回 5 滚动叙事 #076 滚动固定 区块固定住，滚动中讲完 3 步 6 3D倾斜 库外通用做法 卡片朝光标方向立体倾斜 7 文字解码 库外通用做法 随机字符逐字还原成文案 8 流光扫过 #022 扫光 倾斜光带 2.35 秒扫过徽章 9 视差滚动 #073 视差滚动 图层按 0.15 / 0.4 / 0.7 / 1.0 差速移动 10 数字递增 #007 数字递增 数字从 0 先快后慢涨到目标值 11 悬停上浮 #081 悬停抬升 悬停上移 10px、阴影扩散 12 打字机效果 #006 打字"
+  "title": "动效 / 网页动效 / 流体胶囊形变按钮",
+  "url": "motion.html#i17",
+  "text": "胶囊形按钮（两端全圆角）平时是规整的药丸形状，悬停或点击时边缘像液体一样冒出小气泡、拉伸变形再融合回去，整颗按钮像一滴会呼吸的液体"
  },
  {
-  "title": "16 种基础提示词 / 来源",
-  "url": "prompts-basic.html",
-  "text": "motion-prompt 中文版（liunnn1994/motion-prompt，MIT；上游 showheyohtaki/motion-prompt）：编号、名称、动画规格、演示链接均以本次运行 CLI（ list / get ）返回的为准。 库外 4 种（鼠标聚光灯、边缘流光、3D倾斜、文字解码）：做法经网页搜索核实，为标准 CSS/JS 写法（ @property + conic-gradient 、 perspective + rotateX / rotateY 、随机字符池逐字锁定、 radial-gradient 跟随光标），未编造库名和 API。 Designeer（https://designeer.xyz）与 LeiBox（https://leibox.pantoria.cn）的学习笔记（ ~/workspace/learning/designeer.md 、 ~/w"
+  "title": "动效 / 网页动效 / 共享元素无缝展开",
+  "url": "motion.html#i18",
+  "text": "点击列表里的一张小卡片，它里面的图片（或标题）像长了翅膀一样飞起来、放大，落到详情页的对应位置，整个过程没有闪烁和跳变，感觉像是同一个元素从一处“长”到了另一处"
  },
  {
-  "title": "8 种高级提示词",
-  "url": "prompts-advanced.html",
-  "text": "8 个高级交互动效 · 可直接复制给 AI 的提示词 整理时间：2026-11-28。来源：motion-prompt 中文版（120 个编号动效，MIT，演示站 https://motion-prompt.2077tech.com/#编号）+ 通用 CSS/JS 做法（搜索核实）。 怎么用 ：每节一条提示词，复制整段发给 AI（Cursor / Claude Code / v0 等），把其中方括号里的内容换成你自己的元素和数值即可。提示词里出现的 CSS 属性、JS API（如 perspective 、 @property 、 conic-gradient 、 document.startViewTransition 、 navigator.vibrate 、 requestAnimationFrame ）都是真实存在的标准写法，没有编造的库名和 API。 编号说明 ：8 种里 3 种能在 motion-prompt 库里找到直接对应编号（磁吸游标与滚动码表、阻尼弹性抽屉、物理弹簧交错流）；5 种（3D倾斜光影面板、流体胶囊形变按钮、共享元素无缝展开、动态弥散光晕边框、弹性微缩触觉反馈按钮）库里没有，标注为「库外通用做法」，并注明了最接近的库内编号供参考。 通用提醒（写进每个提示词里的） ：尊重 prefers-reduced-motion （用户要求减少动效时直接显示最终状态"
+  "title": "动效 / 网页动效 / 磁吸游标与滚动码表",
+  "url": "motion.html#i19",
+  "text": "①磁吸游标：一个小圆点（或圆环）始终滞后跟随光标移动，靠近可点击元素时被“吸”过去并放大，像被磁铁吸住；②滚动码表：数字像汽车里程表一样，每一位在自己的窗口里竖向滚动到目标值，个位转十圈才带…"
  },
  {
-  "title": "8 种高级提示词 / 1. 3D倾斜光影面板",
-  "url": "prompts-advanced.html",
-  "text": "效果说明 ：鼠标在面板上移动时，面板朝光标方向立体倾斜，同时一层高光跟随光标在表面移动、阴影向反方向偏移，像拿在手里的一块实体玻璃板。motion-prompt 库里没有同名编号，属于库外通用做法；最接近的是 #021 翻转 （卡片绕垂直轴翻面，机制不同，仅供参考）、 #022 扫光 （倾斜光带扫过表面）与 #081 悬停抬升 （悬停抬起 + 阴影扩散）。 关键参数 ：父容器 perspective: 800–1000px ； pointermove + getBoundingClientRect() 把光标位置归一化到 −0.5 到 0.5，映射为 rotateX / rotateY ，最大 ±12–16°（Y 轴注意取反）； requestAnimationFrame 每帧向目标靠近剩余距离的 12% 做平滑插值（防抖动），或用 transition: transform 0.15s "
+  "title": "动效 / 网页动效 / 阻尼弹性抽屉",
+  "url": "motion.html#i20",
+  "text": "点击菜单后，一块面板从屏幕边缘滑入，滑到位时不是生硬刹住，而是像被弹簧拉住一样轻微过冲再回落、稳稳停住；关闭时同样带一点弹性回缩"
  },
  {
-  "title": "8 种高级提示词 / 2. 流体胶囊形变按钮",
-  "url": "prompts-advanced.html",
-  "text": "效果说明 ：胶囊形按钮（两端全圆角）平时是规整的药丸形状，悬停或点击时边缘像液体一样冒出小气泡、拉伸变形再融合回去，整颗按钮像一滴会呼吸的液体。motion-prompt 库里没有同名编号，属于库外通用做法；最接近的是 #012 形状变形 （4 种形状之间 0.58 秒平滑变形，240 点插值，backOut s=1.6）与 #013 液态动效 （液团拉伸、分裂再融合，SVG gooey 滤镜：白色圆形 → 模糊 9px → alpha 阈值 112–144）。 关键参数 ：按钮 border-radius: 999px （胶囊）；液态融合用 SVG 滤镜： <feGaussianBlur stdDeviation=\"5–12\"> + <feColorMatrix> alpha 行 0 0 0 20 -9 （或 18 -7 ）+ <feComposite operator=\"atop\"> "
+  "title": "动效 / 网页动效 / 动态弥散光晕边框",
+  "url": "motion.html#i21",
+  "text": "卡片边缘有一圈 2px 的彩色光边，颜色沿边框缓慢流动，同时一圈柔和的光晕从边框向外弥散开来，像霓虹灯管蒙了一层雾"
  },
  {
-  "title": "8 种高级提示词 / 3. 共享元素无缝展开",
-  "url": "prompts-advanced.html",
-  "text": "效果说明 ：点击列表里的一张小卡片，它里面的图片（或标题）像长了翅膀一样飞起来、放大，落到详情页的对应位置，整个过程没有闪烁和跳变，感觉像是同一个元素从一处“长”到了另一处。motion-prompt 库里没有同名编号，属于库外通用做法；最接近的是 #092 页面转场 （点击卡片后橙色面板 0.4 秒滑入覆盖、URL 切换、0.45 秒滑出，三次缓入缓出）与 #017 蒙版转场 （形状窗口 1.15 秒展开露出下一场景，边缘 7px 白描边）。 关键参数 ：首选浏览器原生 View Transitions API： document.startViewTransition(() => 更新 DOM) ，共享元素两端用同一个 view-transition-name 命名（同一时刻页面内必须唯一，否则过渡静默失效）；默认旧态淡出、新态淡入，共享元素组做位置与尺寸的 FLIP 动画；用 ::v"
+  "title": "动效 / 网页动效 / 物理弹簧交错流",
+  "url": "motion.html#i22",
+  "text": "一组卡片/列表项入场时不是同时出现，而是像多米诺骨牌一样一个接一个弹出来，每个都带弹簧过冲，先冲过目标尺寸再回落，整组像水流一样依次涌入"
  },
  {
-  "title": "8 种高级提示词 / 4. 磁吸游标与滚动码表",
-  "url": "prompts-advanced.html",
-  "text": "歧义说明 ：用户原文为“磁吸油标”，疑为“磁吸游标”之误——“油标”在动效术语中无对应概念，“游标”（cursor）才有。本节按“磁吸游标”理解，分两部分写。 效果说明 ：①磁吸游标：一个小圆点（或圆环）始终滞后跟随光标移动，靠近可点击元素时被“吸”过去并放大，像被磁铁吸住；②滚动码表：数字像汽车里程表一样，每一位在自己的窗口里竖向滚动到目标值，个位转十圈才带动十位转一圈。两部分在库内都有直接对应编号：游标对应 #083 光标跟随 （演示：https://motion-prompt.2077tech.com/#083）与 #084 磁吸按钮 （演示：https://motion-prompt.2077tech.com/#084）；码表对应 #007 数字递增 （演示：https://motion-prompt.2077tech.com/#007，标签里就写着 odometer）。 关键参数"
+  "title": "动效 / 网页动效 / 弹性微缩触觉反馈按钮",
+  "url": "motion.html#i23",
+  "text": "手指按下按钮的瞬间，按钮微微缩小、像被按进屏幕里，同时手机轻轻震一下；松开后按钮弹簧般弹回原尺寸，震感与回弹同时发生，按下去的感觉真实可感"
  },
  {
-  "title": "8 种高级提示词 / 5. 阻尼弹性抽屉",
-  "url": "prompts-advanced.html",
-  "text": "效果说明 ：点击菜单后，一块面板从屏幕边缘滑入，滑到位时不是生硬刹住，而是像被弹簧拉住一样轻微过冲再回落、稳稳停住；关闭时同样带一点弹性回缩。对应 motion-prompt #050 抽屉面板 （演示：https://motion-prompt.2077tech.com/#050），阻尼/弹簧部分借 #010 过冲 的弹簧公式。 关键参数 ：抽屉宽 210px、白色、从左侧滑入；展开进度 a：0.38 秒内从 0 增至 1，抽屉 x = −210 + 210·a ；全屏遮罩 rgba(18, 20, 28) ，不透明度 0.36·a ；抽屉阴影模糊 22、alpha 0.25；关闭：点击外部后 0.35 秒滑回，a 乘以 (1 − easeInOutCubic) 。阻尼升级：把展开的 easeOutCubic 换成弹簧曲线 1 − e^(−4.6t)·cos(10.5t) （#010 过"
+  "title": "动效 / 网页动效 / 流体高亮",
+  "url": "motion.html#i24",
+  "text": "分类导航圆角底色从当前项滑到目标项，前缘先走、尾部拉长、到位回弹，快速切换可从当前位置接续"
  },
  {
-  "title": "8 种高级提示词 / 6. 动态弥散光晕边框",
-  "url": "prompts-advanced.html",
-  "text": "效果说明 ：卡片边缘有一圈 2px 的彩色光边，颜色沿边框缓慢流动，同时一圈柔和的光晕从边框向外弥散开来，像霓虹灯管蒙了一层雾。motion-prompt 库里没有同名编号，属于库外通用做法；最接近的是 #095 动态渐变 （4 层径向渐变、每 4.8 秒沿椭圆漂移融合）与上次的边缘流光（ @property + conic-gradient ，4 秒一圈）。 关键参数 ：用 @property 注册角度变量 --angle （ syntax: '<angle>' ， inherits: true ，初始 0deg ）；卡片设 2px 透明边框、圆角 16px；两层背景——内层纯色 linear-gradient(...) padding-box ，外层 conic-gradient(from var(--angle), #fb9f3d, #7c5cff, #2dd4bf, #fb9f3d"
+  "title": "动效 / 网页动效 / 卡片追光",
+  "url": "motion.html#i25",
+  "text": "按指针位置在卡片内生成柔和高光，最近边线最亮；键盘聚焦用静态描边"
  },
  {
-  "title": "8 种高级提示词 / 7. 物理弹簧交错流",
-  "url": "prompts-advanced.html",
-  "text": "效果说明 ：一组卡片/列表项入场时不是同时出现，而是像多米诺骨牌一样一个接一个弹出来，每个都带弹簧过冲，先冲过目标尺寸再回落，整组像水流一样依次涌入。对应 motion-prompt #001 弹性入场 与 #002 交错入场 的组合（演示：https://motion-prompt.2077tech.com/#001、https://motion-prompt.2077tech.com/#002）。 关键参数 ：第 i 个元素（从 0 编号）延迟 0.15 + 0.12·i 秒开始；每个用弹簧公式 1 − e^(−6.5t)·cos(15t) 从 0 缩放到 1，最大冲到约 1.26 倍再回落，同时从 −20° 旋转回正（弹簧 1 − e^(−6t)·cos(11t) ）；元素顶部的圆点/角标晚 0.34 秒、按 1 − e^(−7t)·cos(16t) 弹出；一组不超过 7 个，总时长"
+  "title": "动效 / 网页动效 / 错落浮现",
+  "url": "motion.html#i26",
+  "text": "滚入时标题先浮现，条目每隔约 80ms 依次上移淡入；左侧进度标记顺视线走过各项"
  },
  {
-  "title": "8 种高级提示词 / 8. 弹性微缩触觉反馈按钮",
-  "url": "prompts-advanced.html",
-  "text": "效果说明 ：手指按下按钮的瞬间，按钮微微缩小、像被按进屏幕里，同时手机轻轻震一下；松开后按钮弹簧般弹回原尺寸，震感与回弹同时发生，按下去的感觉真实可感。motion-prompt 库里没有同名编号，属于库外通用做法；最接近的是 #085 波纹效果 （点击后白色圆圈 0.6 秒内从点击点扩散到最远角，不透明度 0.4，0.3–0.8 秒淡出，裁剪在按钮内）与 #006 打字机效果 里的按钮按下（0.25 秒内按半正弦曲线缩小 20% 再回弹）。 关键参数 ：按下时（ :active ） transform: scale(0.95–0.97) ， transition: transform 0.08–0.1s （按压反馈必须在 100ms 内出现，否则感觉迟钝）；松开后用弹簧回弹： cubic-bezier(0.05, 0.7, 0.1, 1) ，或 Web Animations API 关键"
+  "title": "动效 / 网页动效 / 原位展开",
+  "url": "motion.html#i27",
+  "text": "卡片从原位置连续扩大为详情，封面/标题/圆角跟随同一过渡；关闭沿原路径返回，恢复滚动位置与焦点，支持 Esc"
  },
  {
-  "title": "8 种高级提示词 / 对照表",
-  "url": "prompts-advanced.html",
-  "text": "# 名称 motion-prompt 编号 一句话 1 3D倾斜光影面板 库外（近似 #021 翻转 + #022 扫光） 面板朝光标倾斜，高光与阴影联动 2 流体胶囊形变按钮 库外（近似 #012 形状变形 + #013 液态动效） 胶囊按钮边缘冒泡、液态融合再缩回 3 共享元素无缝展开 库外（近似 #092 页面转场 + #017 蒙版转场） 卡片图片飞起来放大落到详情页 4 磁吸游标与滚动码表 #083 光标跟随 + #084 磁吸按钮 / #007 数字递增 游标被按钮吸住；数字像里程表一样滚动 5 阻尼弹性抽屉 #050 抽屉面板（+ #010 过冲弹簧） 抽屉滑入时过冲 25% 再回落停稳 6 动态弥散光晕边框 库外（近似 #095 动态渐变） 彩色光边流动，模糊光晕向外弥散 7 物理弹簧交错流 #001 弹性入场 + #002 交错入场 一组元素依次弹簧弹出、冲过再回落 8 "
+  "title": "动效 / 网页动效 / 一键总览",
+  "url": "motion.html#i28",
+  "text": "四张项目页叠放露边缘，点击总览缩放成两列网格；点缩略页从其位置连续放大至内容区"
  },
  {
-  "title": "8 种高级提示词 / 来源",
-  "url": "prompts-advanced.html",
-  "text": "motion-prompt 中文版（liunnn1994/motion-prompt，MIT；上游 showheyohtaki/motion-prompt）：编号、名称、动画规格、演示链接均以本次运行 CLI（ list / search / get ）返回的为准。 库外 5 种（3D倾斜光影面板、流体胶囊形变按钮、共享元素无缝展开、动态弥散光晕边框、弹性微缩触觉反馈按钮）：做法经网页搜索核实，为标准 CSS/JS 写法（ perspective + rotateX / rotateY + radial-gradient 高光；SVG gooey 滤镜 feGaussianBlur + feColorMatrix ；View Transitions API document.startViewTransition + view-transition-name / 手写 FLIP； @pro"
+  "title": "动效 / 网页动效 / 透视轮播",
+  "url": "motion.html#i29",
+  "text": "可拖动封面轮播，中间正对、两侧缩小绕纵轴侧转；松手吸附最近一张；选中后黑胶滑出少许，背景随主色换色"
  },
  {
-  "title": "36 微交互图鉴",
-  "url": "micro-interactions.html",
-  "text": "微交互图鉴：36 个动效学习笔记（2026-11-28） 来源：用户 QQ 截图一张（1170x2532，手机录屏截图，17:34），作者 @p.p，UI / MOTION STUDIES。标题“微交互图鉴 · 36 Animations · 6×6”。底部提示“下滑松手锁定 2 倍速”为录屏播放器的手势提示，非动效本身。 诚实说明：图是静帧，只能认出 36 个动效的名字与形态、以及各自的标准实现做法；每段动效具体的时长、缓动曲线、逐帧细节看不出来。如需精确还原，得看原视频或逐个做 demo 验。 全表（按图中编号） # 名称 一句话 实现要点 01 明暗条 三条竖条依次点亮/变暗 分段填充，stagger 延迟依次切换 opacity/高度 02 花瓣开关 花瓣依次绽开/收起的开关 花瓣 rotate+scale 交错展开，弹簧缓动 03 磁吸网格 九宫格子被指针吸住偏移 指针距离计算 + 弹簧回位（见 #084） 04 扇形卡片 卡片扇形展开 rotate 扇形排布 + perspective 05 黏性导航 胶囊导航跟手滑动 sticky pill + 选中指示器滑动 06 方块呼吸 四方块依次明暗呼吸 骨牌式 stagger 的 opacity/scale 循环 07 弹性开关 开关钮弹性滑过 弹簧物理（stiffness/damping）+ overshoot 08 液滴"
+  "title": "动效 / 网页动效 / 玻璃停靠栏",
+  "url": "motion.html#i30",
+  "text": "底部半透明玻璃工具栏，按鼠标与图标中心距离连续计算放大与抬升，相邻逐级回落；指针停稳显示名称"
  },
  {
-  "title": "36 微交互图鉴 / 全表（按图中编号）",
-  "url": "micro-interactions.html",
-  "text": "# 名称 一句话 实现要点 01 明暗条 三条竖条依次点亮/变暗 分段填充，stagger 延迟依次切换 opacity/高度 02 花瓣开关 花瓣依次绽开/收起的开关 花瓣 rotate+scale 交错展开，弹簧缓动 03 磁吸网格 九宫格子被指针吸住偏移 指针距离计算 + 弹簧回位（见 #084） 04 扇形卡片 卡片扇形展开 rotate 扇形排布 + perspective 05 黏性导航 胶囊导航跟手滑动 sticky pill + 选中指示器滑动 06 方块呼吸 四方块依次明暗呼吸 骨牌式 stagger 的 opacity/scale 循环 07 弹性开关 开关钮弹性滑过 弹簧物理（stiffness/damping）+ overshoot 08 液滴融合 两滴液体靠近融成一滴 SVG gooey 滤镜（feGaussianBlur + feColorMatrix） 09 "
+  "title": "动效 / 网页动效 / 玻璃导航展开",
+  "url": "motion.html#i31",
+  "text": "导航从触发按钮下方舒展开，半透明底色+细亮边+适度模糊，菜单与正文大标题错开"
  },
  {
-  "title": "36 微交互图鉴 / 对上 motion-prompt 编号的（库内）",
-  "url": "micro-interactions.html",
-  "text": "059 切换开关 → 07 弹性开关 / 24 墨滴开关 / 25 翘板开关 063 数字步进器 → 29 数字滚轮 065 汉堡菜单 → 17 菜单变形 071 角标 → 23 消息铃铛 070 加载指示器 → 21 下载圆环 / 31 半影弧 057 选项卡 / #060 分段选择器 → 22 图表页签 064 分页 → 20 游动页码 084 磁吸按钮（lp 包）→ 03 磁吸网格 / 32 磁场点阵 003 放射迸发 → 19 触点涟漪 001 弹性入场 → 06 方块呼吸 / 11 骨牌传动（交错类） 其余 20 多个为库外通用做法，按上表“实现要点”做即可，不用硬套编号。"
+  "title": "动效 / 网页动效 / 拖动排序",
+  "url": "motion.html#i32",
+  "text": "把手拖动列表项，抓起轻微抬升、其他项平滑让位；支持键盘上下移动"
  },
  {
-  "title": "36 微交互图鉴 / 分组速览（挑着用）",
-  "url": "micro-interactions.html",
-  "text": "开关切换类 （02、07、17、24、25）：最常用，适合 App 设置页、控制面板。 进度加载类 （21、30、31）：下载、上传、水位、加载态。 磁吸类 （03、32）：指针互动强，适合桌面端/大屏演示。 反馈确认类 （08、09、12、14、19、23、33）：发送成功、评分、确认、通知。 装饰趣味类 （04、06、11、13、18、34、35、36）：卡片、菜单、彩蛋。"
+  "title": "动效 / 网页动效 / 定价卡选中",
+  "url": "motion.html#i33",
+  "text": "点击套餐卡片水平展开一小段显示权益，边缘扫光+勾选标记弹入；价格和按钮始终可见"
  },
  {
-  "title": "36 微交互图鉴 / 与之前学习的衔接",
-  "url": "micro-interactions.html",
-  "text": "2026-11-27 16 种基础动效、11-28 8 种高级动效已记；本图 36 个中有重叠的母题（磁吸、弹簧、涟漪），可对照那两份笔记。 2026-11-28 00:48“磁吸油标”疑为“磁吸游标”之误待用户纠正——本图 03“磁吸网格”、32“磁场点阵”同属磁吸母题，游标类实现见 #084 磁吸按钮。"
+  "title": "动效 / 网页动效 / 拖动对比",
+  "url": "motion.html#i34",
+  "text": "两版设计叠在同一视口，拖动把手揭开；抓手附近先走、上下两端延后约 0.1 秒，分界线自然弯曲"
  },
  {
-  "title": "44 个动效名字",
-  "url": "names.html",
-  "text": "动效名称整理（2026-11-29 00:52 用户 QQ 发来两张截图） 来源：同一视频的两张截图（23:58，视频播放器界面），图 A 302KB、图 B 994KB，原图： - ~/workspace/learning/qq-motion-20261129-a.png - ~/workspace/learning/qq-motion-20261129-b.png 图一：这期的 21 个网页动效（6 组，共 21 个） 01 手感（2） 缓动 Easing 弹簧 Spring 02 首屏入场（6） 基础款 Fade · Slide · Scale 按行显现 Line reveal 交错出现 Stagger 模糊显现 Blur reveal 揭示 Reveal 流光文字 Text shimmer 03 首屏文字（4） 按字符显现 Character reveal 乱码解码 Scramble text 文字变形 Text morphing 打字机 Typewriter 04 开始滚动（3） 平滑滚动 Smooth scroll 滚动触发 / 跟着滚动走 Scroll-triggered / Scroll-linked 视差 Parallax 05 做工（3） 固定式滚动叙事 Sticky scrollytelling 滚动缩放 Scroll zoom 图片序列 Image sequ"
+  "title": "动效 / 网页动效 / 九宫格追光联动",
+  "url": "motion.html#i35",
+  "text": "3×3 玻璃卡区，亮点走卡片上边缘和卡缝，到交会处相邻卡映出冷蓝与暖金细边；经过触发点先点亮该卡再触发动作"
  },
  {
-  "title": "44 个动效名字 / 图一：这期的 21 个网页动效（6 组，共 21 个）",
-  "url": "names.html",
-  "text": "01 手感（2） 缓动 Easing 弹簧 Spring 02 首屏入场（6） 基础款 Fade · Slide · Scale 按行显现 Line reveal 交错出现 Stagger 模糊显现 Blur reveal 揭示 Reveal 流光文字 Text shimmer 03 首屏文字（4） 按字符显现 Character reveal 乱码解码 Scramble text 文字变形 Text morphing 打字机 Typewriter 04 开始滚动（3） 平滑滚动 Smooth scroll 滚动触发 / 跟着滚动走 Scroll-triggered / Scroll-linked 视差 Parallax 05 做工（3） 固定式滚动叙事 Sticky scrollytelling 滚动缩放 Scroll zoom 图片序列 Image sequence 06 版本和评价（"
+  "title": "动效 / 网页动效 / 滚动收藏画廊",
+  "url": "motion.html#i36",
+  "text": "三列画廊滚动换组，暖白亮点沿卡缝扫过，评分星逐颗弹亮、消息横滑、购物袋角标加一，最后光引到收藏按钮"
  },
  {
-  "title": "44 个动效名字 / 图二：从打开 App 一路逛到付款，一共 8 步（23 个）",
-  "url": "names.html",
-  "text": "01 打开 App（5） 开屏动画、大标题折叠、橡皮筋回弹、下拉刷新 / 上拉加载、下拉二楼 02 首页晒单（3） 双击点赞、长按菜单、吸边悬浮球 03 商品详情（4） 导航栏渐变、吸顶、下拉放大头图、陀螺仪视差 04 看大图（2） 双指缩放、下滑关闭 05 加购和返回（3） 半屏弹层、飞入购物车、侧滑返回 06 挑配色和分类（2） 滑动卡片、分类联动 07 我的（1） 拖拽排序 08 购物袋到付款（3） 左滑操作、键盘顶起、动态提示胶囊 注：图二底部还有半句“把这些你天天在用”，截图截断了，看不全。"
+  "title": "动效 / 网页动效 / 路径描字",
+  "url": "motion.html#i37",
+  "text": "手写字标滚入视窗时沿真实笔画轨迹写出，先快后慢；减少动态直接呈现终态"
  },
  {
-  "title": "44 个动效名字 / 合计",
-  "url": "names.html",
-  "text": "图一 21 个 + 图二 23 个 = 44 个动效名称。已发 QQ。"
+  "title": "动效 / 网页动效 / 长按蓄力",
+  "url": "motion.html#i38",
+  "text": "按住从正上方沿圆周填满进度环，满一圈只触发一次\"已解锁\"；中途松开平滑清空"
  },
  {
-  "title": "工具目录：Designeer / LeiBox / DesignBookmark",
-  "url": "tools.html",
-  "text": "Designeer 学习整理（2026-11-03，用户 QQ 确认“加上”） 网址：https://designeer.xyz 定位：给设计师 / 前端开发者的精选目录站，不是工具本身，不是智能家居产品。 规模：422 个工具，17 个区，人工精选、不排名。组件库 109 个、Agents & MCP 35 个、Motion 11 个、Type 7 个、Color 5 个、Shaders 7 个、白板 4 个；另有 132 位设计工程师（每人一句话介绍）。 V2 新版：界面重做、独立创作者 / 工作室视觉作品、收藏夹 + 文件夹；月访问 10 万+，推广位 49 美元起。 Agent 友好入口（以后找工具先查它）：llms.txt、llms-full.txt（422 条一行一条）、skill.md、agent-permissions.json、WebMCP 只读工具（search_tools、list_sections、get_section）。WebMCP 仍是 W3C 草案、需浏览器 flag，今天不一定能直接调。 与现有学习线的关系： motion-prompt（120 个动效术语）：管“效果叫什么”。 designeer（422 个工具）：管“用什么工具做”。 合起来补：公众号排版、文本创作、小八界面。 与 AURA Grid 无关：AURA 是私有云智能家居中台，别混线"
+  "title": "动效 / 网页动效 / 圆形换肤",
+  "url": "motion.html#i39",
+  "text": "日夜切换从开关中心扩张圆形遮罩，半径覆盖最远角，再卸下旧主题"
  },
  {
-  "title": "工具目录：Designeer / LeiBox / DesignBookmark / 结论一句话",
-  "url": "tools.html",
-  "text": "LeiBox 是个人开发者“雷师傅”做的免费 UI 灵感与交互组件收藏站：58 个可交互动效组件，带真实演示和六框架源码包，还能装成 AI Skill 让 Claude Code / Codex 直接调用——本质上是一个前端动效素材库，不是产品、不是 SaaS、不用登录、没有付费项。"
+  "title": "动效 / 网页动效 / 贴纸揭角",
+  "url": "motion.html#i40",
+  "text": "拖右下角沿斜折线掀起贴纸，超一半揭开否则回位；点击也能揭开"
  },
  {
-  "title": "工具目录：Designeer / LeiBox / DesignBookmark / 网站是什么",
-  "url": "tools.html",
-  "text": "网址：https://leibox.pantoria.cn 定位（站内自述）：“个人收藏的 UI 灵感、交互实验与设计参考，供学习研究用”（meta description 原文：LeiBox is a personal collection of UI inspiration, interaction experiments and design references for learning and research.） 作者：雷师傅（GitHub 账号 leishifu666，2024-12-10 注册，18 个公开仓库） 技术：Next.js 站点（Geist 字体、_next 静态资源），中文字体用小米 MiSans VF 内容量：58 个组件，持续精选更新中；分类有画布交互（7）、面板形变（6）、拖拽与聚焦（5）、文字选区（2）、菜单交互（2）、页面模板（1）、动效交互等 组件"
+  "title": "动效 / 网页动效 / 像素消散",
+  "url": "motion.html#i41",
+  "text": "移除缩略图时按小方格从一侧沿指针方向逐列松散消失，其他内容随后补位"
  },
  {
-  "title": "工具目录：Designeer / LeiBox / DesignBookmark / AI 接入（LeiBox Skill / MCP）",
-  "url": "tools.html",
-  "text": "安装命令（站内给出）： npx skills add https://leibox.pantoria.cn --skill leibox 作用：安装一次后，AI（Claude Code、Codex，演示图里还有 Cursor）可按需求找组件、选框架、把完整源码拉进项目 站内另有 /docs/mcp 页面（MCP 接入文档，本次未细读） 这是该站与常见组件库最大的不同：整个目录同时服务人和 AI agent"
+  "title": "动效 / 网页动效 / 上传变形",
+  "url": "motion.html#i42",
+  "text": "上传按钮在原位变成进度胶囊，用真实上传事件更新百分比；成功收窄显示对勾，失败给重试"
  },
  {
-  "title": "工具目录：Designeer / LeiBox / DesignBookmark / 关键事实（已核实）",
-  "url": "tools.html",
-  "text": "项目 事实 来源 网站可访问 经代理 HTTPS 200，首页 175KB；直连超时（本机直连 20 秒无响应，走代理正常） 2026-11-11 实测 GitHub 仓库 https://github.com/leishifu666/LeiBox GitHub API 仓库创建时间 2026-10-22 GitHub API Star / Fork 224 / 27（2026-11-11 查询时） GitHub API 最近更新 2026-11-11（查询当天仍在更新） GitHub API 仓库描述 “为你的页面，挑一箱好玩的组件。可交互演示、组件文档与六框架代码包，支持 LeiBox Skill 按需检索和接入。仅供学习使用，复用请遵循来源与许可。” GitHub API 许可 仓库 license 为 Other / NOASSERTION（无标准开源协议）；站内 FAQ：“仅供学"
+  "title": "动效 / 网页动效 / 字形变宽",
+  "url": "motion.html#i43",
+  "text": "可变字体试样，滑块映射 wdth 轴，同一词从窄体舒展成宽体，字号/基线/中心点固定"
  },
  {
-  "title": "工具目录：Designeer / LeiBox / DesignBookmark / 可信度判断",
-  "url": "tools.html",
-  "text": "真实个人项目，可信度中等偏高 ：GitHub 仓库真实存在、持续更新（当天还在提交）、Star 224 不算高但与 2026-10-22 建站时间相符；作者身份只有网名“雷师傅”，无实名、公司或联系方式之外的信息。 无独立第三方报道 ：两次网页搜索（“leibox pantoria”“LeiBox 雷师傅 UI 组件库”）均未找到介绍该站的文章，只有同名无关产品（韩国法律科技 LBOX、LeadBoxer 等），说明这是个很新的小众个人站。 合规性未核实 ：页面页脚未见 ICP 备案号；母域名 pantoria.cn 根地址两次请求均无响应（000），无法确认主站情况。仅供学习参考，不建议在正式商用项目里直接照搬组件而不核对各条目的原始许可。 安全方面 ：站内无登录、无支付、无可疑下载项；复制代码前站内明确提示“核对来源与许可”“在自己的项目中验证实际渲染、交互与卸载清理”，态度谨慎，未见"
+  "title": "动效 / 网页动效 / 翻页时钟",
+  "url": "motion.html#i44",
+  "text": "机械字牌上下分片，仅翻动变化的那一位，旧字上半片落下、新字下半片接住"
  },
  {
-  "title": "工具目录：Designeer / LeiBox / DesignBookmark / 与用户的相关性",
-  "url": "tools.html",
-  "text": "相关，且正好落在用户已有的工具清单方向上： Designeer / motion-prompt 同类 ：用户 2026-11-03 已把 https://designeer.xyz 列为常用工具清单（“以后找界面/动效/组件工具先查它，与 motion-prompt 搭配用”）。LeiBox 就是同一类东西——界面/动效/组件工具，且自带 58 个可直接玩的真实演示，比纯目录更进一步。可考虑加入常用工具清单（需用户点头）。 AI Skill 接入方式与用户现有工作流同构 ：用户 2026-11-08/09 刚装了一批 skill（含 local-motion-prompt）；LeiBox Skill（ npx skills add … --skill leibox ）是同款用法，Claude Code / Codex 可直接调全站组件，适合以后做网页、artifact 页面或小八相关界面时"
+  "title": "动效 / 网页动效 / 翻面票券",
+  "url": "motion.html#i45",
+  "text": "票券绕纵轴翻转半圈，正面活动信息、背面座位/二维码；读屏只读当前一面"
  },
  {
-  "title": "工具目录：Designeer / LeiBox / DesignBookmark / 注意事项",
-  "url": "tools.html",
-  "text": "仅供学习使用：各组件条目遵循各自原始来源的许可，复制进商用项目前务必逐条核对许可；仓库本身没有标准开源协议（NOASSERTION）。 站点很新（2026-10-22 建库），内容量 58 个组件，未来可能增减；Star 224 属于小众项目，社区支持有限。 直连访问曾超时，走代理才通；用户在国内正常访问应无此问题（本次为本机网络环境所致，未核实国内访问情况）。 未核实项：母域名 pantoria.cn 的归属与用途（根地址无响应）；MCP 接入的具体配置（仅确认有 /docs/mcp 页面）；各组件原始来源与许可的逐条情况（站内称每条目保留来源与许可，本次未逐条核对）。 DesignBookmark Motion（designbookmark.com/motion）调研笔记 整理时间：2026-11-28。用户 2026-11-28 12:06 经 QQ：“学习：https://desi"
+  "title": "动效 / 网页动效 / 抽屉菜单",
+  "url": "motion.html#i46",
+  "text": "窄屏左侧抽屉导航，打开时焦点留在菜单内，关闭焦点回按钮、恢复滚动位置"
  },
  {
-  "title": "工具目录：Designeer / LeiBox / DesignBookmark / 站点是什么",
-  "url": "tools.html",
-  "text": "DesignBookmark（designbookmark.com）是一个设计资源导航站：面向设计师的 all-in-one 资源目录，收录 2200+ 资源，分 Motion、Development、Marketing & Growth 等类目，另有每周通讯 The weekly drop。首页多为赞助工具条目（Shutterstock、Bolt.new、Wix Studio 等）。 Motion 分区是 2026 年 11 月中旬新开的栏目（相关帖子 2026-11-12 至 11-16）。"
+  "title": "动效 / 网页动效 / 标签撕除",
+  "url": "motion.html#i47",
+  "text": "点关闭图标标签边角先翘起、沿拖离方向轻转缩小淡出，其他标签补位；可撤销"
  },
  {
-  "title": "工具目录：Designeer / LeiBox / DesignBookmark / Motion 分区内容",
-  "url": "tools.html",
-  "text": "口号：“Animated components, running live. Copy one for Claude or Codex, paste it into your project, and it builds it for you.” 76 个动效组件 （站方/多方口径；本次文本抓取列出 54 个标题，页面为 JS 动态加载，数量会变，以站内实时为准）。 每个卡片都是可交互的真实演示，点开能直接玩；卡片上有三个按钮：Copy for Claude、Copy for Codex、Copy code。 分类筛选：All、Buttons、Inputs、Navigation、Cards、AI、Text、Saved。 提示词指向组件的 HTML 文件、附近的 CSS/JS，以及共享文件 designbookmark.com/motion-src/shared/ （tokens.css、b"
+  "title": "动效 / 网页动效 / 轮廓变形",
+  "url": "motion.html#i48",
+  "text": "状态图标从圆角方框收成圆形、内部短线顺势变对勾；用可插值矢量路径"
  },
  {
-  "title": "工具目录：Designeer / LeiBox / DesignBookmark / 代表组件（本次抓取的 54 个标题，节选）",
-  "url": "tools.html",
-  "text": "按钮类：Magnetic button（磁吸按钮）、Command button、Hold to publish（长按发布）、Like burst、Copy button、Loading to success； 输入类：Springy input、Jelly slider（果冻滑块）、Tag input、OTP code、Password strength、Number stepper、Range slider、Toggle switch； 导航/容器：Spring dropdown、Morph island、Command palette、Tab pill、Bottom bar、Segmented control、Step progress、Swipe deck、Expand card、Fan cards； AI 类：Thinking sphere、Streaming reply、Gho"
+  "title": "动效 / 网页动效 / 下拉刷新",
+  "url": "motion.html#i49",
+  "text": "仅列表在顶部时跟随手势，拉过阈值显示\"松手刷新\"，到真实请求结束再收起"
  },
  {
-  "title": "工具目录：Designeer / LeiBox / DesignBookmark / 与已有沉淀的对照",
-  "url": "tools.html",
-  "text": "motion-prompt（120 个编号动效，MIT，已装 local-motion-prompt） ：给动效起准确名字 + 规格；DesignBookmark 是现成可玩组件 + 可复制提示词。互补：一个定名，一个给成品。 LeiBox（58 个可交互组件，六框架源码，可装 Skill，无标准协议仅供学习） ：精神最像（现场演示 + 代码）；区别是 DesignBookmark 提示词优先、直接喂 Claude/Codex，且含第三方组件；LeiBox 是代码优先、六框架直出。 Designeer ：同为精选目录；DesignBookmark 更广（全部设计资源），Designeer 偏设计师/前端工具。 MotionGit（.motion 视频模板） ：出视频；DesignBookmark 出网页 UI 组件，不是一条线。 16 种/8 种高级动效提示词清单（2026-11-27/2"
+  "title": "动效 / 网页动效 / 点阵加载",
+  "url": "motion.html#i50",
+  "text": "3×5 圆点从左上到右下依次放大亮起再回落；减少动态显示静态\"加载中\""
  },
  {
-  "title": "工具目录：Designeer / LeiBox / DesignBookmark / 注意点",
-  "url": "tools.html",
-  "text": "无明确协议 ：站内未声明复制片段的 license（theindependentai.com 2026-11-22 明确提醒）。学习、自用页面没问题；商用前须先确认授权。第三方卡片各有各的来源与协议。 组件数量与内容会变；复制前以卡片实时内容为准。"
+  "title": "动效 / 网页动效 / 折叠列表",
+  "url": "motion.html#i51",
+  "text": "手风琴问答，点击展开、箭头转向；快速切换从当前高度继续"
  },
  {
-  "title": "工具目录：Designeer / LeiBox / DesignBookmark / 结论（实际价值）",
-  "url": "tools.html",
-  "text": "对用户最直接可用的动效资源站：做网页、空间要加动效时，先上这站挑一个现成的，复制 Claude/Codex 提示词喂给 Muse（或 codex-home），比从零写提示词快；现场能试手感再决定。适合 Muse Dash、考公每日练页面、H5 小队页、图片视频学习站这类页面的动效升级。Skill 是否装（awesomeskills 有同名 skill），等用户一句话。"
+  "title": "动效 / 网页动效 / 色板展开",
+  "url": "motion.html#i52",
+  "text": "配色卡叠放露颜色边，点击绕同一角依次扇开；点某张复制色值并显示\"已复制\""
  },
  {
-  "title": "视频与渲染框架",
-  "url": "frameworks.html",
-  "text": "openmotion 调研（2026-12-04，用户经 QQ 让了解） 认定对象 nexu-io/openmotion ——同名仓库有三个，以用户上下文判定是这一个： - nexu-io/openmotion：Claude Motion / CapCut 开源平替，全栈 agent 视频工作室，~18.3k star（2026-12-02），Apache-2.0 - Hada45/Open-Motion：浏览器版 Alight Motion 平替，仍是原型，仅 18 star，MIT - Yuan-ManX/open-motion：AI 原生动效运行时 + MCP，255 star 一句话 开源全栈 agent 视频工作室：传一段参考视频或贴个社媒链接，agent 按你的品牌素材和文案重做成可编辑的动效视频，导出 MP4。 核心机制 视频即代码 ：场景、字幕、转场、时间轴写成 HTML/CSS/JS；实拍/生成片段、图片、音乐、旁白作为素材放进合成 Motion.md ：Markdown 格式，记分镜顺序、时间、转场与可替换素材；库里 300+ 份指南；可分享复用 Studio ：可视化编辑器里调时间轴、改文案、换素材，导出 MP4（YouTube / Shorts / Reels / TikTok） 多模态生成 ：Model Gateway 接 GPT Image 2.6、Se"
+  "title": "动效 / 网页动效 / 指纹描摹",
+  "url": "motion.html#i53",
+  "text": "指纹弧线从中心向外依次描出，完成后显示对勾；纯界面样例，不读取/存储生物识别数据"
  },
  {
-  "title": "视频与渲染框架 / 认定对象",
-  "url": "frameworks.html",
-  "text": "nexu-io/openmotion ——同名仓库有三个，以用户上下文判定是这一个： - nexu-io/openmotion：Claude Motion / CapCut 开源平替，全栈 agent 视频工作室，~18.3k star（2026-12-02），Apache-2.0 - Hada45/Open-Motion：浏览器版 Alight Motion 平替，仍是原型，仅 18 star，MIT - Yuan-ManX/open-motion：AI 原生动效运行时 + MCP，255 star"
+  "title": "动效 / 网页动效 / 文字擦亮",
+  "url": "motion.html#i54",
+  "text": "窄光束从左到右擦亮标题，底层保持可读；首次入视口播放一次"
  },
  {
-  "title": "视频与渲染框架 / 一句话",
-  "url": "frameworks.html",
-  "text": "开源全栈 agent 视频工作室：传一段参考视频或贴个社媒链接，agent 按你的品牌素材和文案重做成可编辑的动效视频，导出 MP4。"
+  "title": "动效 / 网页动效 / 雷达扫描",
+  "url": "motion.html#i55",
+  "text": "三圈刻度固定，扫描扇面旋转一圈，扫过目标点位亮起扩散短波纹"
  },
  {
-  "title": "视频与渲染框架 / 核心机制",
-  "url": "frameworks.html",
-  "text": "视频即代码 ：场景、字幕、转场、时间轴写成 HTML/CSS/JS；实拍/生成片段、图片、音乐、旁白作为素材放进合成 Motion.md ：Markdown 格式，记分镜顺序、时间、转场与可替换素材；库里 300+ 份指南；可分享复用 Studio ：可视化编辑器里调时间轴、改文案、换素材，导出 MP4（YouTube / Shorts / Reels / TikTok） 多模态生成 ：Model Gateway 接 GPT Image 2.6、Seedance 2.5、Suno、Eleven v4 等（fal.ai / Atlas Cloud） BYOA / BYOK ：自带 agent、自带 key；软件免费、无订阅、无按次渲染费，agent 与媒体商用量走自己的账单"
+  "title": "动效 / 网页动效 / 评分连亮",
+  "url": "motion.html#i56",
+  "text": "悬停预览，点击第 N 颗后 1 至 N 颗沿顺序弹亮，约 250ms 内停稳，同步显示分数"
  },
  {
-  "title": "视频与渲染框架 / 与用户现有线的关系",
-  "url": "frameworks.html",
-  "text": "就是 html-anything 改名后的仓库 ：nexu-io/html-anything → nexu-io/openmotion，老版在 legacy 分支；用户 2026-12-01/02 刚学过 html-anything（微信 juice 导出、skill 硬约束写法） HyperFrames 是其渲染底座 ：HyperFrames 工程 ZIP 可直接导入 OpenMotion 继续编辑（用户 2026-12-02 刚调研过 HyperFrames） 支持 DSH 与 WorkBuddy ：官方点名有安装说明的 agent：WorkBuddy、Codex、Claude Code、DeepSeek Harness；共支持 22 个本地 agent——家里 dsh 与 workbuddy 都在列 契合短视频/自媒体线：参考视频复刻 + 品牌 kit，竖屏导出"
+  "title": "动效 / 网页动效 / 滑动归档",
+  "url": "motion.html#i57",
+  "text": "消息左滑露出\"归档\"，轻滑停在可点击位置，归档后本行退出、其他行补位，显示可撤销提示"
  },
  {
-  "title": "视频与渲染框架 / 接入方式",
-  "url": "frameworks.html",
-  "text": "Skill（云端 MCP，推荐试水） ： npx skills add nexu-io/openmotion --skill openmotion ，再按 docs/install.md 走 OAuth 2.1 接云端 Streamable HTTP /mcp ，不用本地运行时 桌面端 ：OpenDesign 客户端，macOS/Windows 安装包（GitHub Releases desktop-v* ，已签名；Windows 有安装版与便携版） 本地源码 ：Node.js 26.11.1 + Chrome/Chromium + FFmpeg/FFprobe； npm ci → npm run build:studio → npm start ChatGPT Marketplace 一键安装也有"
+  "title": "动效 / 网页动效 / 心跳监测",
+  "url": "motion.html#i58",
+  "text": "心率图高亮轨迹从左向右推进，经过波峰短暂亮起、尾迹衰减；常驻清晰数值和单位"
  },
  {
-  "title": "视频与渲染框架 / 注意",
-  "url": "frameworks.html",
-  "text": "项目很新（2026-11 月才起来，last commit 2026-11-26，最新 release v0.2.1 2026-11-21），更新快；个别安全扫描对 openmotion 等条目标了 Snyk Warn，装前再核一遍 本地源码跑要 Node 26.11.1，本机是 Node 24.22.1——要本地跑得升级 Node，或走桌面端/云端 MCP 媒体生成费用自理；凭据留在自己的 workspace，不进视频工程"
+  "title": "动效 / 网页动效 / 购物袋加一",
+  "url": "motion.html#i59",
+  "text": "添加请求成功后右上角数量徽标抬起、切换新数字并回落；失败显示可再次操作的反馈"
  },
  {
-  "title": "视频与渲染框架 / 来源",
-  "url": "frameworks.html",
-  "text": "仓库：https://github.com/nexu-io/openmotion 安装文档：https://github.com/nexu-io/openmotion/blob/main/docs/install.md 指南：https://indieport.co/tool/openmotion-nexu-io、https://docs.corpusiq.io/docs/hermes/skills/catalog/nexu-io-openmotion-setup lemo-opuscar 调研（2026-12-03，用户经 QQ 让了解）"
+  "title": "动效 / 网页动效 / 对齐切换",
+  "url": "motion.html#i60",
+  "text": "左对齐与居中切换，选中底片滑到该项，预览各行文字同时移向新锚点"
  },
  {
-  "title": "视频与渲染框架 / 一句话",
-  "url": "frameworks.html",
-  "text": "开源 Claude Code 插件/技能，让 coding agent 不用视频生成模型、纯靠写代码拍短片。作者 Lemomo（LemoLab），仓库 github.com/lemomo-ai/lemo-opuscar，2026-09-26 建库，11 月底 2.2 万+ star（10 月 12 日才约 2000，涨得极快）。"
+  "title": "动效 / 网页动效 / 缓动 Easing",
+  "url": "motion.html#i97",
+  "text": "网页动效 · 手感：先认名，再找做法。"
  },
  {
-  "title": "视频与渲染框架 / 怎么做片",
-  "url": "frameworks.html",
-  "text": "画面：Canvas/WebGL 网页逐帧渲染（headless Chrome 抓帧） 配乐：免费采样库拼原声 + 合成 旁白：TTS（经语音识别校验） 合成：ffmpeg；时间线驱动画面、声音、字幕 不用任何视频生成模型、不用现成素材"
+  "title": "动效 / 网页动效 / 弹簧 Spring",
+  "url": "motion.html#i98",
+  "text": "网页动效 · 手感：先认名，再找做法。"
  },
  {
-  "title": "视频与渲染框架 / 规模",
-  "url": "frameworks.html",
-  "text": "v2.0（2026-11-12）：99 种影片风格，15 个分类（水彩、水墨、16-bit 像素 RPG、白板手绘、粉笔板等） 每种风格 = 一份风格提示词（styles/ /STYLE.md）+ 一部代码拍成的样片 代表作 OPUSCAR 98：6 分 31 秒，1927–2025 年 98 部奥斯卡最佳影片各用一种风格重画（77 部 2D、4 部 2.5D、17 部 3D），有 1080p 下载 早期版本：43 种（9 月底）→ 66 种（10 月底）→ 99 种（11 月 12 日）"
+  "title": "动效 / 网页动效 / 基础款 Fade · Slide · Scale",
+  "url": "motion.html#i99",
+  "text": "网页动效 · 首屏入场：先认名，再找做法。"
  },
  {
-  "title": "视频与渲染框架 / 安装与要求",
-  "url": "frameworks.html",
-  "text": "claude plugin marketplace add lemomo-ai/lemo-opuscar claude plugin install lemo-opuscar@lemolab 或 clone 仓库后在里面跑 claude ；也可把 plugin/skills/lemo-opuscar/ 拷进其他 agent 的 skills 目录。 - 要求：Node 20+、ffmpeg 7+、Python 3.11+（或 uv）；3D/着色器重的风格想要 GPU - 风格针对 Claude Opus 5.5 调校，README 两次警告：换别的模型可能复现不了 - 许可证：代码与文档 MIT；样片与静帧 CC BY 4.0（署名 LemoLab 即可商用） - 成本：软件免费，但一部片约 30–60 分钟 agent 时间 + 大量 token"
+  "title": "动效 / 网页动效 / 按行显现 Line reveal",
+  "url": "motion.html#i100",
+  "text": "网页动效 · 首屏入场：先认名，再找做法。"
  },
  {
-  "title": "视频与渲染框架 / 与用户现有线的关系",
-  "url": "frameworks.html",
-  "text": "与 2026-12-02 学的 HyperFrames 同路（代码出片），但 lemo-opuscar 是 agent 全流程导演 + 99 种风格库；HyperFrames 是 HTML→MP4 渲染框架 与 mg-styles-15、motion-prompt 同属动效/风格库线，可作短视频风格参考 限制：用户主力机跑的是 dsh（DeepSeek），不是 Claude Code/Opus 5.5，真要跑片效果可能打折；先借鉴风格库和做法更实际"
+  "title": "动效 / 网页动效 / 交错出现 Stagger",
+  "url": "motion.html#i101",
+  "text": "网页动效 · 首屏入场：先认名，再找做法。"
  },
  {
-  "title": "视频与渲染框架 / 来源",
-  "url": "frameworks.html",
-  "text": "仓库：https://github.com/lemomo-ai/lemo-opuscar 画廊：https://lemomo-ai.github.io/lemo-opuscar/ 指南：https://lemoopuscar.com/（非官方）、https://www.explainx.ai/blog/lemo-opuscar-claude-code-skill-short-films-no-video-model-43-styles-2026 MotionGit 学习笔记 研究日期：2026-11-13（北京时间 2026-11-12 深夜） 来源：motiongit.com 官网（首页 /use /spec /developers）、GitHub motiontemplates/all 模板合集（953 stars，2026-10-15 建库） 结论先行：MotionGit 不是动效灵"
+  "title": "动效 / 网页动效 / 模糊显现 Blur reveal",
+  "url": "motion.html#i102",
+  "text": "网页动效 · 首屏入场：先认名，再找做法。"
  },
  {
-  "title": "视频与渲染框架 / 一、是什么",
-  "url": "frameworks.html",
-  "text": "MotionGit（motiongit.com） 是一个视频模板平台 + 开放格式： .motion 格式 ：一个 ZIP 包，根目录一个 motion.json 清单，内含动画源码、参数、预设、素材、许可证。口号是“MP4 是结果，.motion 是可以继续创作的工程本身”。 使用流程只有三步 ：官网预览模板 → 下载 .motion → 交给 AI 助手（说一句“用这个模板做我的内容”）→ 助手按包内指南填内容、预览、导出视频。 定位 ：让 AI 编程助手（Claude Code、Codex、Cursor、Copilot、豆包、DeepSeek、Grok、WorkBuddy 等）能读懂并执行视频工程，而不是每次从零生成视频。 团队背景 ：官网自称由来自硅谷、伦敦、香港、新加坡的专业人士创立；格式规范为 Candidate（候选版，2026-10-16 更新），内容版本 0.1.0-dr"
+  "title": "动效 / 网页动效 / 揭示 Reveal",
+  "url": "motion.html#i103",
+  "text": "网页动效 · 首屏入场：先认名，再找做法。"
  },
  {
-  "title": "视频与渲染框架 / 二、核心机制",
-  "url": "frameworks.html",
-  "text": ".motion 包结构（规范 §3） motion.json # 清单：身份、runtime、参数引用、输出规格 README.md / SKILL.md # 给人 / 给 AI 的说明（不自动执行） guide.json # 用途、素材角色、时长与改编限制 params.schema.json # JSON Schema：可替换内容的字段、范围、必填项 motion.lock.json # 依赖版本与已测试环境 asset-manifest.json # 媒体/字体来源、哈希、许可 src/ / assets/ # 动画源码与可分发资源 presets/demo.json # 预设输入、风格变体 previews/ # 预览图/视频 licenses/ # 模板与第三方许可 integrity.json # 冻结成员与 SHA-256 渲染方式 主流 runtime 是 html-can"
+  "title": "动效 / 网页动效 / 流光文字 Text shimmer",
+  "url": "motion.html#i104",
+  "text": "网页动效 · 首屏入场：先认名，再找做法。"
  },
  {
-  "title": "视频与渲染框架 / 三、账号与费用",
-  "url": "frameworks.html",
-  "text": "模板本身免费 ：官网模板页与合集均写明 “Free template / Download free. Customize and create again.”，下载无需充值。 账号 Key ：官网下载的是“个人包”，内含下载者自己的账号 Key（签名凭证）；下载不自动发新 Key。Key 用于调用素材 API，须放在包内，不要提取到项目里或外传。 免费素材额度 ：现有图片/视频素材、贴纸、曲库音乐 0 credits ，每天 30 次素材请求 / 账号 （多 Key、多模板共用），北京时间午夜重置；超限返回 429，等重置即可，不要买 credits。 付费项 ：AI 生图、TTS 配音（TTS 2.0）等新生成类服务走“报价 → 确认 → 提交 → 回执 → 下载”流程， 按明确授权的 credit 预算扣费 ；零余额不影响免费素材使用。未找到公开的定价页，付费价格以调用时报价为准——"
+  "title": "动效 / 网页动效 / 按字符显现 Character reveal",
+  "url": "motion.html#i105",
+  "text": "网页动效 · 首屏文字：先认名，再找做法。"
  },
  {
-  "title": "视频与渲染框架 / 四、与现有工具的对比与衔接",
-  "url": "frameworks.html",
-  "text": "工具 解决什么 产出 motion-prompt（120 个编号动效） 动效的 名字 ：知道某个效果叫什么、怎么描述 提示词/效果名 Designeer / LeiBox 动效的 灵感 ：看别人做好的效果长什么样 参考、组件代码 MotionGit（.motion） 动效的 成品工程 ：下载后换文案、换图、换配音，直接导出视频 可发布的视频 自媒体内容工作流技能（已装） 选题、写作、复盘 图文 补位关系 ：现有工具链停在“知道做什么效果”这一步；MotionGit 把“效果”变成可复用的工程。特别是： 公众号推文 → 短视频 ：愿你/石间小亭的图文稿可以直接套口播模板（现代图文、纸面透视），文案换进去就是一条竖屏口播视频，适合视频号/抖音分发。 系列感 ：同一模板反复用 = 固定片头、固定版式，符合“系列内容保持风格一致”的打法。 Git 协作 ：模板是代码工程，可 fork、改版、做 P"
+  "title": "动效 / 网页动效 / 乱码解码 Scramble text",
+  "url": "motion.html#i106",
+  "text": "网页动效 · 首屏文字：先认名，再找做法。"
  },
  {
-  "title": "视频与渲染框架 / 五、是否值得试用 + 第一步",
-  "url": "frameworks.html",
-  "text": "值得试，零成本，但别指望一次跑通。 最贴合的试用场景：拿一篇已发过的愿你民生稿（如快递新规、医保新药），套“现代图文口播·竖屏”模板做一条 30–60 秒竖屏口播视频，发视频号/抖音试水。 第一步（只看不动手，约 15 分钟） 打开 https://motiongit.com ，浏览模板库，重点看口播讲解类（现代图文 / 纸面透视 / 深色立体）的横竖屏 Demo。 打开 GitHub 合集 https://github.com/motiontemplates/all ，读 CATALOG.md ，挑 1 个竖屏口播模板，点进它的独立仓库（如 motiontemplates/314486）看技术资料与 Demo 视频。 决定要试哪一个后告诉我，我再走下载 → 解包读 motion.json / guide.json → 在本地（或 codex-home 的 Windows 机）按包内指南跑"
+  "title": "动效 / 网页动效 / 文字变形 Text morphing",
+  "url": "motion.html#i107",
+  "text": "网页动效 · 首屏文字：先认名，再找做法。"
  },
  {
-  "title": "视频与渲染框架 / 附：关键链接",
-  "url": "frameworks.html",
-  "text": "官网：https://motiongit.com/ 格式规范：https://motiongit.com/spec 使用指南：https://motiongit.com/use 开发者/API：https://motiongit.com/developers 模板合集（GitHub）：https://github.com/motiontemplates/all 合集清单原文：https://raw.githubusercontent.com/motiontemplates/all/refs/heads/main/CATALOG.md 在线 Demo 总站：https://motiontemplates.github.io/ scroll motion 仓库学习笔记（2026-11-28） 用户 2026-11-28 18:12 经 QQ：“了解：scroll motion仓库”。未给链接/"
+  "title": "动效 / 网页动效 / 打字机 Typewriter",
+  "url": "motion.html#i108",
+  "text": "网页动效 · 首屏文字：先认名，再找做法。"
  },
  {
-  "title": "视频与渲染框架 / 先说结论：没有一个仓库就叫 scroll-motion",
-  "url": "frameworks.html",
-  "text": "GitHub 按名搜索 scroll-motion in:name 无完全匹配。最接近的两个如下，用户未确认是哪一个；按今天收集 agent skill 的上下文，1 号最可能。"
+  "title": "动效 / 网页动效 / 平滑滚动 Smooth scroll",
+  "url": "motion.html#i109",
+  "text": "网页动效 · 开始滚动：先认名，再找做法。"
  },
  {
-  "title": "视频与渲染框架 / 1 号（最可能）：greensock/gsap-skills",
-  "url": "frameworks.html",
-  "text": "仓库：https://github.com/greensock/gsap-skills 19,211 star，MIT，2026-11-28 当天刚更新（09:00 UTC）。 是什么：GSAP（GreenSock Animation Platform）官方 AI skill 库，教 AI agent 正确用 GSAP：核心 API、时间线、ScrollTrigger、插件、React/Vue/Svelte、原生 JS、性能。 含 8 个 skill：gsap-core、gsap-timeline、 gsap-scrolltrigger （滚动联动动画、钉住 pinning、scrub 跟随、触发器、刷新与清理）、gsap-react、gsap-frameworks、gsap-plugins、gsap-performance、gsap-utils。40+ 套用法。 README 原话：用户"
+  "title": "动效 / 网页动效 / 滚动触发 / 跟着滚动走 Scroll-triggered / Scroll-linked",
+  "url": "motion.html#i110",
+  "text": "网页动效 · 开始滚动：先认名，再找做法。"
  },
  {
-  "title": "视频与渲染框架 / 2 号（名字最像）：1000ship/react-scroll-motion",
-  "url": "frameworks.html",
-  "text": "仓库：https://github.com/1000ship/react-scroll-motion 441 star，MIT；口号 “Easy to make scroll animation with ReactJS”。 是什么：React 专用滚动动画组件库，不是 skill，是直接用的库。 用法： npm install react-scroll-motion ；组件 ScrollContainer + ScrollPage + Animator ，动画器有 batch 组合与 Fade / FadeIn / FadeOut、Move / MoveIn / MoveOut、Sticky / StickyIn / StickyOut、Zoom / ZoomIn / ZoomOut。 支持 React 18 与 19；在线示例：https://1000ship.github.io/re"
+  "title": "动效 / 网页动效 / 视差 Parallax",
+  "url": "motion.html#i111",
+  "text": "网页动效 · 开始滚动：先认名，再找做法。"
  },
  {
-  "title": "视频与渲染框架 / 其他沾边的（备查）",
-  "url": "frameworks.html",
-  "text": "github/awesome-copilot 里的 gsap-framer-scroll-animation skill：同一主题，GSAP ScrollTrigger + Framer Motion（Motion v12）双路线，10 个 GSAP 配方 + 8 个 Framer 配方，41.6K star 的大仓库里的一页。 dylantarre/animation-principles：含 scroll-animations skill 卡（约 1500 安装）。 经典库：janpaepke/ScrollMagic（滚动交互老牌库，v2.0.8 后基本停更）、remino/scrollerful（约 1KB 的滚动动画小库）、basementstudio/scrollytelling（React + GSAP 的滚动叙事组件）。"
+  "title": "动效 / 网页动效 / 固定式滚动叙事 Sticky scrollytelling",
+  "url": "motion.html#i112",
+  "text": "网页动效 · 做工：先认名，再找做法。"
  },
  {
-  "title": "视频与渲染框架 / 待用户确认",
-  "url": "frameworks.html",
-  "text": "到底是 1 号（gsap-skills）还是 2 号（react-scroll-motion），或另有链接。 是否安装：1 号装为本地 skill 的话，走 npx skills add https://github.com/greensock/gsap-skills 后转存 local-gsap-skills；用户说“装”再动手。 pixelfx 整理（2026-11-26）"
+  "title": "动效 / 网页动效 / 滚动缩放 Scroll zoom",
+  "url": "motion.html#i113",
+  "text": "网页动效 · 做工：先认名，再找做法。"
  },
  {
-  "title": "视频与渲染框架 / 先说结论",
-  "url": "frameworks.html",
-  "text": "“pixelfx”有两个同名项目，容易混淆： patch-gg/pixelfx（大概率是用户要了解的那个） ——2026 年 10 月 30 日刚开源的像素风游戏特效代码库，244 个特效全是代码画出来的（不是图片），附带一个 Claude Code skill，能让 AI 按“起草—渲染—看效果—改”的流程生成新特效。MIT 开源，半个月内涨到 9,290 star。 Pixel FX（pixelfx.co） ——老牌复古游戏硬件公司，卖 FPGA 视频倍线器 Morph 4K（$299.99）和主机 HDMI 改装套件 Retro G.E.M.。搜“pixelfx”会先跳出这家，注意区分。"
+  "title": "动效 / 网页动效 / 图片序列 Image sequence",
+  "url": "motion.html#i114",
+  "text": "网页动效 · 做工：先认名，再找做法。"
  },
  {
-  "title": "视频与渲染框架 / 一、patch-gg/pixelfx（像素特效代码库）",
-  "url": "frameworks.html",
-  "text": "仓库 ：https://github.com/patch-gg/pixelfx（公开，MIT） 作者 ：Patch（patch.gg，一个浏览器游戏/Mod 平台） 创建时间 ：2026-10-30；截至 2026-11-26： 9,290 star、1,213 fork ，10 次提交，0 release——项目非常新，热度高但还没经过时间检验 在线画廊 ：https://patch-gg.github.io/pixelfx/（可直接试玩全部特效） 是什么 244 个像素风游戏特效和动画， 每一个都是一小段 JavaScript 代码 ，不是 PNG 精灵图。火、爆炸、魔法、天气、UI、拾取物、小动物等 22 个分类，每类 10–13 个。核心卖点： 代码即素材 ：特效实时算出来，可换色（27 种调色板任意换）、镜像、改种子重播，放大也不糊 双缓冲 ：color（像素颜色）+ light"
+  "title": "动效 / 网页动效 / 横向滚动 Horizontal scroll",
+  "url": "motion.html#i115",
+  "text": "网页动效 · 版本和评价：先认名，再找做法。"
  },
  {
-  "title": "视频与渲染框架 / 二、同名：Pixel FX（pixelfx.co，复古游戏硬件）",
-  "url": "frameworks.html",
-  "text": "官网 ：https://www.pixelfx.co/ 是什么 ：做复古游戏视频硬件的公司，主打 FPGA 倍线器和主机 HDMI 改装 Morph 4K ：$299.99，HDMI 输入最高 1080p60，输出 4K60 4:4:4 + HDR10；FPGA（Efinix Trion T120）做缩放和去隔行；主打“物理显示模型”CRT 模拟（信号链—电子束—荫罩—玻璃—边框全套模拟，含 PDM-20 虚拟 CRT 预设）；固件 v4，带 4 个可切换处理引擎（CRT 模拟/通用自适应/超分/竖屏模式）；另有 WiFi 更新、网页管理界面、microSD 存预设。预订中，下一批 2027 年 Q1 发货 Morph 4K + Analog Bridge ：$389.99 起，加装模拟桥接模块后可接老主机的复合、S-Video、SCART、色差、VGA Morph 2K ：模拟主机用的 "
+  "title": "动效 / 网页动效 / 滚动吸附 Scroll snap",
+  "url": "motion.html#i116",
+  "text": "网页动效 · 版本和评价：先认名，再找做法。"
  },
  {
-  "title": "视频与渲染框架 / 来源",
-  "url": "frameworks.html",
-  "text": "patch-gg/pixelfx README（GitHub，2026-11-26 实读）：star/fork 数、分类表、安装与 skill 用法、许可 patch.gg/patch/pixel-effects（在线试玩） explainx.ai / lockergnome.com / heatdrop.ai（2026-11 月初的介绍文章）：项目背景、热度、与 Pixel FX 硬件公司同名提醒 pixelfx.co（官网，2026-11-26 实读）：Morph 4K / Morph 2K / Retro G.E.M. 售价与规格 retrotechlab.com《RetroTINK 4K vs Morph 4K》（2026-10-26）：对标价格与供货状态"
+  "title": "动效 / 网页动效 / 跑马灯 Marquee",
+  "url": "motion.html#i117",
+  "text": "网页动效 · 版本和评价：先认名，再找做法。"
  },
  {
-  "title": "HyperFrames：HTML→MP4 渲染框架",
-  "url": "hyperframes.html",
-  "text": "Hyperframes Open-source programmatic video framework from HeyGen. Create videos from HTML/CSS/JS — no React, no proprietary DSL. Ships agent skills for coding agents. Capabilities Integration Available Notes API - Library, not a hosted service MCP - - CLI Yes npx hyperframes render SDK Yes @hyperframes/producer for rendering from code; the hyperframes package itself is CLI-only Why Hyperframes Plain HTML : compositions are HTML/CSS/JS files, so any agent that writes HTML can write one Deterministic : same input, same output (good for automation) Open source : see the license Install npx hyperf"
+  "title": "动效 / 网页动效 / 滚动淡入 (Fade-in on scroll)",
+  "url": "motion.html#i209",
+  "text": "滚动时，标题、卡片和正文进入视口后依次上移、淡入到位。"
  },
  {
-  "title": "HyperFrames：HTML→MP4 渲染框架 / Capabilities",
-  "url": "hyperframes.html",
-  "text": "Integration Available Notes API - Library, not a hosted service MCP - - CLI Yes npx hyperframes render SDK Yes @hyperframes/producer for rendering from code; the hyperframes package itself is CLI-only"
+  "title": "动效 / 网页动效 / 吸顶导航 (Sticky header)",
+  "url": "motion.html#i210",
+  "text": "公告条滚出画面，下方导航停在顶端，正文在其下继续滚动。"
  },
  {
-  "title": "HyperFrames：HTML→MP4 渲染框架 / Why Hyperframes",
-  "url": "hyperframes.html",
-  "text": "Plain HTML : compositions are HTML/CSS/JS files, so any agent that writes HTML can write one Deterministic : same input, same output (good for automation) Open source : see the license"
+  "title": "动效 / 网页动效 / 滚动固定 (Pinning)",
+  "url": "motion.html#i211",
+  "text": "深蓝区块占满视口后固定，继续滚动依次展示 1→2→3，再恢复页面滚动。"
  },
  {
-  "title": "HyperFrames：HTML→MP4 渲染框架 / Install",
-  "url": "hyperframes.html",
-  "text": "npx hyperframes <command> # or: npm install -g hyperframes Requires Node.js 22+ and FFmpeg. The hyperframes package is a CLI only ; it has no importable API. For rendering from your own code, use @hyperframes/producer (below). Checked against v0.8.205, Oct 2026."
+  "title": "动效 / 网页动效 / 横向滚动 (Horizontal scroll)",
+  "url": "motion.html#i212",
+  "text": "页面向下滚动时区块保持固定，四张编号作品卡片向左移动。"
  },
  {
-  "title": "HyperFrames：HTML→MP4 渲染框架 / Quick Start (CLI)",
-  "url": "hyperframes.html",
-  "text": "npx hyperframes init my-video # scaffold a project from a template cd my-video npx hyperframes preview # live preview in the Studio (localhost:3002) npx hyperframes render -o output.mp4 # render the project's index.html npx hyperframes render -c ./promo.html -o promo.mp4 # render a specific composition npx hyperframes lint . # catch composition errors before rendering"
+  "title": "动效 / 网页动效 / 滚动吸附 (Scroll snap)",
+  "url": "motion.html#i213",
+  "text": "小幅滚动后页面自动补足距离，使下一节顶部对齐视口。"
  },
  {
-  "title": "HyperFrames：HTML→MP4 渲染框架 / How a Composition Works",
-  "url": "hyperframes.html",
-  "text": "A composition is an HTML file. The root element declares the canvas and total length, each visible element is a clip with its own start, duration, and track, and animation runs on a paused GSAP timeline that Hyperframes drives frame by frame. This is the shape of the package’s own blank template: <script src=\"https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js\"></script> <div id=\"root\" data-"
+  "title": "动效 / 网页动效 / 滚动进度条 (Scroll progress bar)",
+  "url": "motion.html#i214",
+  "text": "随着文章向下滚动，顶部线条从左向右延长，到页尾时填满。"
  },
  {
-  "title": "HyperFrames：HTML→MP4 渲染框架 / Rendering from Code",
-  "url": "hyperframes.html",
-  "text": "import { createRenderJob, executeRenderJob } from \"@hyperframes/producer\"; const job = createRenderJob({ fps: 30, quality: \"standard\" }); await executeRenderJob(job, \"./my-video\", \"./output.mp4\"); createRenderJob takes the render settings ( fps and quality are required; entryFile , format , variables , and others are optional). executeRenderJob takes the job, the project directory, and the output "
+  "title": "动效 / 网页动效 / 荧光笔动画 (Highlighter animation)",
+  "url": "motion.html#i215",
+  "text": "文案进入视口后，黄色笔画从左向右覆盖关键词下半部。"
  },
  {
-  "title": "HyperFrames：HTML→MP4 渲染框架 / Data-Driven Videos",
-  "url": "hyperframes.html",
-  "text": "For batch or personalized videos, generate one composition per row (a changelog entry, a customer, a metric), then render each: Keep one hand-built composition as the template. For each row, write a copy with the row’s text, numbers, and images filled in, and the clip timings adjusted if the content length changes. Lint, then render each file with npx hyperframes render -c <file> -o <name>.mp4 or "
+  "title": "动效 / 网页动效 / 悬停抬升 (Hover lift)",
+  "url": "motion.html#i216",
+  "text": "光标下的卡片微微抬起、阴影扩散，移开后复原。"
  },
  {
-  "title": "HyperFrames：HTML→MP4 渲染框架 / Aspect Ratios",
-  "url": "hyperframes.html",
-  "text": "Platform Width Height Ratio TikTok/Reels/Shorts 1080 1920 9:16 YouTube 1920 1080 16:9 Instagram Feed 1080 1080 1:1 Instagram Feed 1080 1350 4:5"
+  "title": "动效 / 网页动效 / 悬停图片缩放 (Image zoom on hover)",
+  "url": "motion.html#i217",
+  "text": "光标下的图片缓慢放大，边框不变，移开后缩回。"
  },
  {
-  "title": "HyperFrames：HTML→MP4 渲染框架 / Hyperframes vs. Remotion",
-  "url": "hyperframes.html",
-  "text": "The difference is the authoring model: Hyperframes compositions are HTML files, Remotion compositions are React components. Use Hyperframes when your source material is already HTML, CSS, or a browser animation; use Remotion when you already have a React codebase. For rendering options, licensing, and current features, check the Hyperframes docs and Remotion docs rather than a comparison table tha"
+  "title": "动效 / 网页动效 / 光标跟随 (Cursor follower)",
+  "url": "motion.html#i218",
+  "text": "光标移动时，橙色圆圈在后方跟随。"
  },
  {
-  "title": "HyperFrames：HTML→MP4 渲染框架 / Relevant Skills",
-  "url": "hyperframes.html",
-  "text": "video social ad-creative"
+  "title": "动效 / 网页动效 / 波纹效果 (Ripple effect)",
+  "url": "motion.html#i219",
+  "text": "每次点击后白色圆圈从点击点扩散并填满按钮，再逐渐消失。"
  },
  {
-  "title": "六词调研",
-  "url": "six-terms.html",
-  "text": "待更新到 aiwiki（小七学习站）的记录 来源：2026-12-01 23:17 用户经 QQ（message_id -139540383）：“记录一下，后续更新到 aiwiki 里面去” 所指：紧邻其前的六词调研汇总（QQ message_id -949116207，2026-12-01 21:09 已发 QQ）。 状态：待 aiwiki 接口接通后写入。接口现状：apiToken 已存 [本地凭据文件]，但动作端点完整 URL 未给（已收件箱 seq 31 问小七要），artifact 在小七那边。 拟写入方式（接通后执行） 首选：学习内容区新增 1 条 summary，分类 summary，标题见下，tags：设计、动效、工具。 备选：若小七建议拆成知识库条目，再按 6 个工具各建 1 条 KbEntry（模块待定）。 正文（summary 草稿） 标题：设计/动效工具六则：papercraft、mgstyles、lottie、rembg、unslop、hallmark papercraft（纸艺风） 不是某个单一工具，是一种视觉风格：哑光纸面、剪切边缘、层叠拼贴，像拍出来的立体纸模型。最接近的是一个 agent skill：xikhar/papercraft（npx skills add xikhar/papercraft），另有 CapCut 旗下 Dreamina 的"
+  "title": "动效 / 网页动效 / 下划线动画 (Underline animation)",
+  "url": "motion.html#i220",
+  "text": "光标下的链接出现橙色下划线，移开后向右缩短消失。"
  },
  {
-  "title": "六词调研 / 拟写入方式（接通后执行）",
-  "url": "six-terms.html",
-  "text": "首选：学习内容区新增 1 条 summary，分类 summary，标题见下，tags：设计、动效、工具。 备选：若小七建议拆成知识库条目，再按 6 个工具各建 1 条 KbEntry（模块待定）。"
+  "title": "动效 / 网页动效 / 前后对比滑块 (Before/after slider)",
+  "url": "motion.html#i221",
+  "text": "左右拖动分界线，改变灰色原图和彩色效果图的可见比例。"
  },
  {
-  "title": "六词调研 / 正文（summary 草稿）",
-  "url": "six-terms.html",
-  "text": "标题：设计/动效工具六则：papercraft、mgstyles、lottie、rembg、unslop、hallmark papercraft（纸艺风） 不是某个单一工具，是一种视觉风格：哑光纸面、剪切边缘、层叠拼贴，像拍出来的立体纸模型。最接近的是一个 agent skill：xikhar/papercraft（npx skills add xikhar/papercraft），另有 CapCut 旗下 Dreamina 的 AI 纸艺生成器（dreamina.capcut.com）。 用途：公众号封面、配图直接当风格词用（”papercraft style”），出片辨识度高。 建议：不用装，当生图提示词试一张封面就行。 mgstyles（MG 风格库） 指 GitHub 开源项目 mg-styles-15（Vincentwei1021/mg-styles-15，MIT，约 4200 "
+  "title": "动效 / 网页动效 / 离站提示弹窗 (Exit-intent popup)",
+  "url": "motion.html#i222",
+  "text": "光标向标签页或关闭按钮移动并越过页顶时，背景变暗，出现“稍等”弹窗，点击 × 关闭。"
  },
  {
-  "title": "动效学习总结（2026-11-30）",
-  "url": "summary.html",
-  "text": "motion 动效学习总结（2026-11-30） 用户 2026-11-30 11:41 经 QQ：“把motion动效学习结论做一个总结。”本文件为完整版，QQ 发精简版。 一、底库：motion-prompt（已装成本地 skill） 120 个编号动效，MIT，5 包各 24 个：motion（标题/文字）、camera（镜头）、ui（界面组件）、lp（网页效果）、photo（光影）。 每个有效果编号、名字、参数、演示链接（https://motion-prompt.2077tech.com/#编号）。 用法：按编号点名要效果（CLI list/get/search/pick），再取参数照做，不用从零描述。skill：~/workspace/custom-skills/local-motion-prompt/。 二、16 种基础 + 8 种高级（已写好、可直接复制给 AI 的提示词） 2026-11-27《16 种 UI 动效》（~/workspace/learning/ui-motion-prompts-16.md）：鼠标聚光灯、滚动显现、边缘流光、磁吸按钮、滚动叙事、3D倾斜、文字解码、流光扫过、视差滚动、数字递增、悬停上浮、打字机效果、错峰动画、跑马灯、弹性动画、缓动效果。12 种对上库内编号，4 种（聚光灯、边缘流光、3D倾斜、文字解码）库外通用做法。 2026-1"
+  "title": "动效 / 网页动效 / 预加载画面 (Preloader)",
+  "url": "motion.html#i223",
+  "text": "深蓝画面中的数字从 0% 增至 100%，随后画面升起，下方页面淡入。"
  },
  {
-  "title": "动效学习总结（2026-11-30） / 一、底库：motion-prompt（已装成本地 skill）",
-  "url": "summary.html",
-  "text": "120 个编号动效，MIT，5 包各 24 个：motion（标题/文字）、camera（镜头）、ui（界面组件）、lp（网页效果）、photo（光影）。 每个有效果编号、名字、参数、演示链接（https://motion-prompt.2077tech.com/#编号）。 用法：按编号点名要效果（CLI list/get/search/pick），再取参数照做，不用从零描述。skill：~/workspace/custom-skills/local-motion-prompt/。"
+  "title": "动效 / 网页动效 / 懒加载 (Lazy loading)",
+  "url": "motion.html#i224",
+  "text": "灰色占位进入视口后出现加载指示器，图片加载完成后淡入，首行从一开始就已加载。"
  },
  {
-  "title": "动效学习总结（2026-11-30） / 二、16 种基础 + 8 种高级（已写好、可直接复制给 AI 的提示词）",
-  "url": "summary.html",
-  "text": "2026-11-27《16 种 UI 动效》（~/workspace/learning/ui-motion-prompts-16.md）：鼠标聚光灯、滚动显现、边缘流光、磁吸按钮、滚动叙事、3D倾斜、文字解码、流光扫过、视差滚动、数字递增、悬停上浮、打字机效果、错峰动画、跑马灯、弹性动画、缓动效果。12 种对上库内编号，4 种（聚光灯、边缘流光、3D倾斜、文字解码）库外通用做法。 2026-11-28《8 种高级交互动效》（~/workspace/learning/ui-motion-prompts-8-advanced.md）：3D倾斜光影面板、流体胶囊形变按钮、共享元素无缝展开、磁吸游标与滚动码表、阻尼弹性抽屉、动态弥散光晕边框、物理弹簧交错流、弹性微缩触觉反馈按钮。3 种对上编号，5 种库外通用做法。 每种都给了可直接复制给 AI 的提示词 + 关键参数（时长、缓动、距离、半径等），"
+  "title": "动效 / 网页动效 / 无限滚动 (Infinite scroll)",
+  "url": "motion.html#i225",
+  "text": "滚动至列表末尾后出现加载指示器，再追加三条内容以继续阅读。"
  },
  {
-  "title": "动效学习总结（2026-11-30） / 三、44 个名字 + 36 个微交互（只有名字与做法，尚未做 demo）",
-  "url": "summary.html",
-  "text": "2026-11-29 两张截图《44 个动效名称》（~/workspace/learning/ui-motion-names-20261129.md）：图一 21 个网页动效（手感 2、首屏入场 6、首屏文字 4、开始滚动 3、做工 3、版本和评价 3）+ 图二 23 个 App 全流程动效（打开 App 5、首页晒单 3、商品详情 4、看大图 2、加购和返回 3、挑配色和分类 2、我的 1、购物袋到付款 3）。名字清单，无逐条参数。 2026-11-28《微交互图鉴 36 个》（~/workspace/learning/ui-motion-micro-interactions-36.md，作者 @p.p）：开关切换类、进度加载类、磁吸类、反馈确认类、装饰趣味类。10 个对上 motion-prompt 编号（#059 开关、#063 步进器、#065 汉堡菜单、#071 角标、#070 "
+  "title": "动效 / 网页动效 / 页面转场 (Page transition)",
+  "url": "motion.html#i226",
+  "text": "点击作品卡片后橙色面板从左侧扫入，URL 改变，面板从右侧退出并露出详情页，返回时同样过渡。"
  },
  {
-  "title": "动效学习总结（2026-11-30） / 四、工具站（找组件先查这里）",
-  "url": "summary.html",
-  "text": "DesignBookmark Motion （designbookmark.com/motion，2026-11-28）：76 个可交互动效组件，点开能玩，一键复制 Claude/Codex 提示词。做网页加动效最快。站内未声明 license，商用前须确认授权。同名 skill 装不装等用户一句话。 LeiBox （leibox.pantoria.cn）：58 个可交互组件，六框架源码，可装 Skill，无标准协议仅供学习。 Designeer （designeer.xyz）：设计师/前端精选工具目录。 boardui ：React 设计系统，90 组件源码化，新起仪表盘/AI 聊天类页面可用；Skill 装不装等用户一句话。 MotionGit ：.motion 视频模板格式，出视频；等用户挑竖屏口播模板。 scroll-motion 仓库 ：最可能是 greensock/gsap-s"
+  "title": "动效 / 网页动效 / 平滑滚动 (Smooth scroll)",
+  "url": "motion.html#i227",
+  "text": "点击“价格”后页面平滑下移至价格区，右下角箭头可平滑返回顶部。"
  },
  {
-  "title": "动效学习总结（2026-11-30） / 五、通用结论（所有动效都守的规矩）",
-  "url": "summary.html",
-  "text": "尊重 prefers-reduced-motion ，要减动效时直接显示最终状态。 跟随鼠标的效果只在有鼠标的设备（ pointer: fine ）上启用。 只改 transform / opacity 这类不触发重排的属性，性能最好。 全站统一一条缓动曲线 cubic-bezier(0.86, 0, 0.14, 1) （起步慢、中段快、结束慢）；直线匀速只留给跑马灯这类循环滚动。 弹簧曲线：弹性入场 1 − e^(−6.5t)·cos(15t) ，最大冲到约 1.26 倍再回落；抽屉过冲 1 − e^(−4.6t)·cos(10.5t) ，约 0.3 秒后超目标约 25%。 错峰：相邻元素延迟 0.12 秒，一组不超过 7 个，总时长控制在 1.5 秒内。 数字类用等宽数字（ font-variant-numeric: tabular-nums ）防横向抖动；码表式滚动每位独立窗口、 t"
+  "title": "动效 / 网页动效 / 动态渐变 (Animated gradient)",
+  "url": "motion.html#i228",
+  "text": "标题后方柔和的橙、浅橙、蓝、浅蓝色块绕圈漂移，相互融合。"
  },
  {
-  "title": "动效学习总结（2026-11-30） / 六、等用户定的事",
-  "url": "summary.html",
-  "text": "“磁吸油标”是不是“磁吸游标”写错了（2026-11-28 已提醒，待纠正）。 36 个微交互和 44 个名字里，挑哪些编号做 demo。 DesignBookmark、boardui 的 skill 装不装。 scroll-motion 用 gsap-skills 还是 react-scroll-motion，装不装。 MotionGit 挑哪个竖屏口播模板（愿你民生稿做视频分发用）。"
+  "title": "动效 / 网页动效 / 悬浮动画 (Floating animation)",
+  "url": "motion.html#i229",
+  "text": "标题旁的手机、爱心角标和评分标签轻轻浮动，手机下的阴影同步伸缩。"
  },
  {
-  "title": "动效学习总结（2026-11-30） / 来源文件",
-  "url": "summary.html",
-  "text": "~/workspace/learning/ui-motion-prompts-16.md（2026-11-27） ~/workspace/learning/ui-motion-prompts-8-advanced.md（2026-11-28） ~/workspace/learning/ui-motion-names-20261129.md（2026-11-29） ~/workspace/learning/ui-motion-micro-interactions-36.md（2026-11-28） ~/workspace/learning/designbookmark-motion.md（2026-11-28） ~/workspace/learning/designeer.md、~/workspace/learning/leibox-pantoria.md、~/workspace/learn"
+  "title": "动效 / 网页动效 / 节日光绘贺卡",
+  "url": "motion.html#i254",
+  "text": "Canvas 粒子光绘生成高清贺卡，10 种主题，离线单文件。"
  },
  {
-  "title": "Motion Prompt 120 编号动效清单",
-  "url": "motion-120.html",
-  "text": "弹性入场 (Pop-in) 应用图标弹跳着出现，通知角标稍后弹出。 交错入场 (Stagger) 柱状图从左到右依次升起，每根柱子略有延迟。 放射迸发 (Burst) 点赞爱心点亮的同时，周围的圆环、线条和粒子向外迸发。 描边动画 (Line draw) 图表曲线逐渐绘出，然后从起点开始擦除。 蒙版揭示 (Mask reveal) 标题从一条细线标记的不可见边缘后方滑出。 打字机效果 (Typewriter) 输入框中的文字逐字出现，随后发送按钮点亮并被按下。 数字递增 (Count-up) 数字不断递增，最终停在目标值。 动态文字 (Kinetic typography) 词语随含义而变化：拉伸、弹跳、旋转或重重落下。 缓动 (Easing) 两个方块在相同时间移动相同距离，上方匀速，下方使用缓动。 过冲 (Overshoot) 仪表指针越过目标位置，回摆后稳定下来。 挤压与拉伸 (Squash & stretch) 弹跳角色在落地时压扁，在起跳时拉长。 形状变形 (Shape morph) 形状在圆形、方形、星形和爱心之间平滑变化，颜色也随之改变。 液态动效 (Liquid motion) 液团拉伸、分裂成液滴，再重新融合。 运动拖尾 (Motion trail) 小球沿八字形移动，身后留下逐渐消失的残影。 粒子效果 (Particles) 粒子持续从发射器喷出，扩散后落下。 "
+  "title": "动效 / 网页动效 / 滚动动效仓库选型",
+  "url": "motion.html#i255",
+  "text": "没有一个仓库叫 scroll-motion：GSAP skills 与 react-scroll-motion 二选一。"
  },
  {
-  "title": "QQ 动效截图参考",
-  "url": "qq-motion.html",
-  "text": "QQ 动效截图 2026-11-28 2026-11-29 原图备查"
+  "title": "动效 / 动效组件 / 模态对话框 (Modal dialog)",
+  "url": "motion.html#i185",
+  "text": "点击“打开”后背景变暗，小窗口放大到中央；点击 × 关闭。"
+ },
+ {
+  "title": "动效 / 动效组件 / 抽屉面板 (Drawer (Off-canvas))",
+  "url": "motion.html#i186",
+  "text": "点击“菜单”后高面板从左侧滑入，点击外部后滑回。"
+ },
+ {
+  "title": "动效 / 动效组件 / 底部面板 (Bottom sheet)",
+  "url": "motion.html#i187",
+  "text": "手指点击“查看详情”，面板从底部升起，下拖手柄关闭。"
+ },
+ {
+  "title": "动效 / 动效组件 / 折叠面板 (Accordion)",
+  "url": "motion.html#i188",
+  "text": "点击第一个标题展开内容，下方条目被推开；再次点击收起。"
+ },
+ {
+  "title": "动效 / 动效组件 / 下拉选择框 (Dropdown (select))",
+  "url": "motion.html#i189",
+  "text": "点击字段后下方出现四个选项，选择“名古屋”后列表收起并填入字段。"
+ },
+ {
+  "title": "动效 / 动效组件 / 文字提示 (Tooltip)",
+  "url": "motion.html#i190",
+  "text": "悬停问号图标时，上方黑色气泡显示简短说明；移开后消失。"
+ },
+ {
+  "title": "动效 / 动效组件 / 气泡卡片 (Popover)",
+  "url": "motion.html#i191",
+  "text": "点击“详情”后右侧出现带指示角的白色面板，点击内部“确定”关闭。"
+ },
+ {
+  "title": "动效 / 动效组件 / 轻提示 (Toast notification)",
+  "url": "motion.html#i192",
+  "text": "点击“保存”后，黑色通知滑入右下角，稍后自行滑出。"
+ },
+ {
+  "title": "动效 / 动效组件 / 选项卡 (Tabs)",
+  "url": "motion.html#i193",
+  "text": "依次点击概览、价格、评价，蓝色下划线滑动，下方内容切换。"
+ },
+ {
+  "title": "动效 / 动效组件 / 轮播图 (Carousel)",
+  "url": "motion.html#i194",
+  "text": "每次点击右箭头，三张图片组成的横排向左移动一格，下方圆点同步切换。"
+ },
+ {
+  "title": "动效 / 动效组件 / 切换开关 (Toggle switch)",
+  "url": "motion.html#i195",
+  "text": "前三行设置中的前两个开关依次开启，再依次关闭。"
+ },
+ {
+  "title": "动效 / 动效组件 / 分段选择器 (Segmented control)",
+  "url": "motion.html#i196",
+  "text": "点击日、周、月，蓝色高亮滑动，下方柱状图高度变化。"
+ },
+ {
+  "title": "动效 / 动效组件 / 筛选标签 (Filter chips)",
+  "url": "motion.html#i197",
+  "text": "点击“新品”和“免费”标签后出现勾号并变蓝，不匹配的卡片淡出。"
+ },
+ {
+  "title": "动效 / 动效组件 / 范围滑块 (Range slider)",
+  "url": "motion.html#i198",
+  "text": "左右滑块向中间移动以缩小价格范围，然后回到原位。"
+ },
+ {
+  "title": "动效 / 动效组件 / 数字步进器 (Stepper (+/−))",
+  "url": "motion.html#i199",
+  "text": "点击加号三次，数字从 1 变为 4；点击减号三次，回到 1。"
+ },
+ {
+  "title": "动效 / 动效组件 / 分页 (Pagination)",
+  "url": "motion.html#i200",
+  "text": "依次点击第 2、3 页，蓝色圆圈移动，上方列表切换，最后回到第 1 页。"
+ },
+ {
+  "title": "动效 / 动效组件 / 汉堡菜单 (Hamburger menu)",
+  "url": "motion.html#i201",
+  "text": "点击页头三线图标后变为 ×，下方展开菜单；再次点击关闭。"
+ },
+ {
+  "title": "动效 / 动效组件 / 面包屑导航 (Breadcrumbs)",
+  "url": "motion.html#i202",
+  "text": "点击面包屑中的“课程”返回列表，再点击卡片进入详情。"
+ },
+ {
+  "title": "动效 / 动效组件 / 大型下拉菜单 (Mega menu)",
+  "url": "motion.html#i203",
+  "text": "悬停“产品”出现全宽分组面板，移开后关闭。"
+ },
+ {
+  "title": "动效 / 动效组件 / 步骤指示器 (Step indicator)",
+  "url": "motion.html#i204",
+  "text": "每次点击“下一步”，四个圆点中的下一个被选中，蓝色连接线延长。"
+ },
+ {
+  "title": "动效 / 动效组件 / 骨架屏 (Skeleton screen)",
+  "url": "motion.html#i205",
+  "text": "点击“重新加载”后列表变为同形状的灰块，扫光经过，加载结束后恢复内容。"
+ },
+ {
+  "title": "动效 / 动效组件 / 加载指示器 (Spinner)",
+  "url": "motion.html#i206",
+  "text": "点击“发送”后卡片蒙上白色，中央蓝色弧线旋转，完成后变为勾号并消失。"
+ },
+ {
+  "title": "动效 / 动效组件 / 角标 (Badge)",
+  "url": "motion.html#i207",
+  "text": "每次收到通知，铃铛上的蓝色角标依次显示 1、2、3，点击铃铛清除。"
+ },
+ {
+  "title": "动效 / 动效组件 / 空状态 (Empty state)",
+  "url": "motion.html#i208",
+  "text": "删除两条列表项后，显示空盒子插画、“暂无内容”和添加按钮。"
+ },
+ {
+  "title": "动效 / 动效组件 / Lottie 动效格式",
+  "url": "motion.html#i256",
+  "text": "AE 动画导出 JSON，各端原生渲染，又轻又能缩放。"
+ },
+ {
+  "title": "动效 / 微交互 / 明暗条",
+  "url": "motion.html#i61",
+  "text": "三条竖条依次点亮/变暗"
+ },
+ {
+  "title": "动效 / 微交互 / 花瓣开关",
+  "url": "motion.html#i62",
+  "text": "花瓣依次绽开/收起的开关"
+ },
+ {
+  "title": "动效 / 微交互 / 磁吸网格",
+  "url": "motion.html#i63",
+  "text": "九宫格子被指针吸住偏移"
+ },
+ {
+  "title": "动效 / 微交互 / 扇形卡片",
+  "url": "motion.html#i64",
+  "text": "卡片扇形展开"
+ },
+ {
+  "title": "动效 / 微交互 / 黏性导航",
+  "url": "motion.html#i65",
+  "text": "胶囊导航跟手滑动"
+ },
+ {
+  "title": "动效 / 微交互 / 方块呼吸",
+  "url": "motion.html#i66",
+  "text": "四方块依次明暗呼吸"
+ },
+ {
+  "title": "动效 / 微交互 / 弹性开关",
+  "url": "motion.html#i67",
+  "text": "开关钮弹性滑过"
+ },
+ {
+  "title": "动效 / 微交互 / 液滴融合",
+  "url": "motion.html#i68",
+  "text": "两滴液体靠近融成一滴"
+ },
+ {
+  "title": "动效 / 微交互 / 纸飞机发送",
+  "url": "motion.html#i69",
+  "text": "纸飞机沿弧线飞走"
+ },
+ {
+  "title": "动效 / 微交互 / 分档旋钮",
+  "url": "motion.html#i70",
+  "text": "旋钮带刻度感逐档转动"
+ },
+ {
+  "title": "动效 / 微交互 / 骨牌传动",
+  "url": "motion.html#i71",
+  "text": "斜条依次倒下传导"
+ },
+ {
+  "title": "动效 / 微交互 / 卵石评分",
+  "url": "motion.html#i72",
+  "text": "五颗圆点依次点亮评 5/5"
+ },
+ {
+  "title": "动效 / 微交互 / 软糖弹块",
+  "url": "motion.html#i73",
+  "text": "方块像软糖一样被压扁弹起"
+ },
+ {
+  "title": "动效 / 微交互 / 滑动确认",
+  "url": "motion.html#i74",
+  "text": "滑块滑到头确认"
+ },
+ {
+  "title": "动效 / 微交互 / 收藏书签",
+  "url": "motion.html#i75",
+  "text": "书签翻折落下"
+ },
+ {
+  "title": "动效 / 微交互 / 景深卡组",
+  "url": "motion.html#i76",
+  "text": "卡片前后错开带景深"
+ },
+ {
+  "title": "动效 / 微交互 / 菜单变形",
+  "url": "motion.html#i77",
+  "text": "三线变 ×，菜单展开"
+ },
+ {
+  "title": "动效 / 微交互 / 弹力弦",
+  "url": "motion.html#i78",
+  "text": "横线被拨动后震荡"
+ },
+ {
+  "title": "动效 / 微交互 / 触点涟漪",
+  "url": "motion.html#i79",
+  "text": "点击处涟漪扩散"
+ },
+ {
+  "title": "动效 / 微交互 / 游动页码",
+  "url": "motion.html#i80",
+  "text": "圆点指示器游动切换页码"
+ },
+ {
+  "title": "动效 / 微交互 / 下载圆环",
+  "url": "motion.html#i81",
+  "text": "圆环进度 + 完成变勾"
+ },
+ {
+  "title": "动效 / 微交互 / 图表页签",
+  "url": "motion.html#i82",
+  "text": "D/W/M/Y 切换柱状图升降"
+ },
+ {
+  "title": "动效 / 微交互 / 消息铃铛",
+  "url": "motion.html#i83",
+  "text": "铃铛摇摆、角标 1 弹出"
+ },
+ {
+  "title": "动效 / 微交互 / 墨滴开关",
+  "url": "motion.html#i84",
+  "text": "墨滴晕开切换状态"
+ },
+ {
+  "title": "动效 / 微交互 / 翘板开关",
+  "url": "motion.html#i85",
+  "text": "跷跷板式两端翘起"
+ },
+ {
+  "title": "动效 / 微交互 / 波形拖头",
+  "url": "motion.html#i86",
+  "text": "音频波形上拖动播放头"
+ },
+ {
+  "title": "动效 / 微交互 / 回弹播放",
+  "url": "motion.html#i87",
+  "text": "播放/暂停键弹性切换"
+ },
+ {
+  "title": "动效 / 微交互 / 弹性搜索",
+  "url": "motion.html#i88",
+  "text": "搜索框弹性展开"
+ },
+ {
+  "title": "动效 / 微交互 / 数字滚轮",
+  "url": "motion.html#i89",
+  "text": "数字滚动增减（19，−/+）"
+ },
+ {
+  "title": "动效 / 微交互 / 潮汐进度",
+  "url": "motion.html#i90",
+  "text": "圆形里水位涨到 18%"
+ },
+ {
+  "title": "动效 / 微交互 / 半影弧",
+  "url": "motion.html#i91",
+  "text": "半圆弧光扫过"
+ },
+ {
+  "title": "动效 / 微交互 / 磁场点阵",
+  "url": "motion.html#i92",
+  "text": "点阵被指针吸出波纹"
+ },
+ {
+  "title": "动效 / 微交互 / 勾选清单",
+  "url": "motion.html#i93",
+  "text": "三行清单逐项打勾"
+ },
+ {
+  "title": "动效 / 微交互 / 翻转硬币",
+  "url": "motion.html#i94",
+  "text": "硬币 3D 翻转"
+ },
+ {
+  "title": "动效 / 微交互 / 环形菜单",
+  "url": "motion.html#i95",
+  "text": "菜单项环形散开"
+ },
+ {
+  "title": "动效 / 微交互 / 轨道光点",
+  "url": "motion.html#i96",
+  "text": "光点沿轨道运行"
+ },
+ {
+  "title": "动效 / 微交互 / 开屏动画",
+  "url": "motion.html#i118",
+  "text": "App 微交互 · 打开 App：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / 微交互 / 大标题折叠",
+  "url": "motion.html#i119",
+  "text": "App 微交互 · 打开 App：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / 微交互 / 橡皮筋回弹",
+  "url": "motion.html#i120",
+  "text": "App 微交互 · 打开 App：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / 微交互 / 下拉刷新 / 上拉加载",
+  "url": "motion.html#i121",
+  "text": "App 微交互 · 打开 App：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / 微交互 / 下拉二楼",
+  "url": "motion.html#i122",
+  "text": "App 微交互 · 打开 App：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / 微交互 / 双击点赞",
+  "url": "motion.html#i123",
+  "text": "App 微交互 · 首页晒单：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / 微交互 / 长按菜单",
+  "url": "motion.html#i124",
+  "text": "App 微交互 · 首页晒单：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / 微交互 / 吸边悬浮球",
+  "url": "motion.html#i125",
+  "text": "App 微交互 · 首页晒单：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / 微交互 / 导航栏渐变",
+  "url": "motion.html#i126",
+  "text": "App 微交互 · 商品详情：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / 微交互 / 吸顶",
+  "url": "motion.html#i127",
+  "text": "App 微交互 · 商品详情：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / 微交互 / 下拉放大头图",
+  "url": "motion.html#i128",
+  "text": "App 微交互 · 商品详情：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / 微交互 / 陀螺仪视差",
+  "url": "motion.html#i129",
+  "text": "App 微交互 · 商品详情：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / 微交互 / 双指缩放",
+  "url": "motion.html#i130",
+  "text": "App 微交互 · 看大图：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / 微交互 / 下滑关闭",
+  "url": "motion.html#i131",
+  "text": "App 微交互 · 看大图：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / 微交互 / 半屏弹层",
+  "url": "motion.html#i132",
+  "text": "App 微交互 · 加购和返回：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / 微交互 / 飞入购物车",
+  "url": "motion.html#i133",
+  "text": "App 微交互 · 加购和返回：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / 微交互 / 侧滑返回",
+  "url": "motion.html#i134",
+  "text": "App 微交互 · 加购和返回：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / 微交互 / 滑动卡片",
+  "url": "motion.html#i135",
+  "text": "App 微交互 · 挑配色和分类：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / 微交互 / 分类联动",
+  "url": "motion.html#i136",
+  "text": "App 微交互 · 挑配色和分类：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / 微交互 / 拖拽排序",
+  "url": "motion.html#i137",
+  "text": "App 微交互 · 我的：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / 微交互 / 左滑操作",
+  "url": "motion.html#i138",
+  "text": "App 微交互 · 购物袋到付款：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / 微交互 / 键盘顶起",
+  "url": "motion.html#i139",
+  "text": "App 微交互 · 购物袋到付款：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / 微交互 / 动态提示胶囊",
+  "url": "motion.html#i140",
+  "text": "App 微交互 · 购物袋到付款：天天在用的小动作。"
+ },
+ {
+  "title": "动效 / PPT动效 / 弹性入场 (Pop-in)",
+  "url": "motion.html#i141",
+  "text": "应用图标弹跳着出现，通知角标稍后弹出。"
+ },
+ {
+  "title": "动效 / PPT动效 / 交错入场 (Stagger)",
+  "url": "motion.html#i142",
+  "text": "柱状图从左到右依次升起，每根柱子略有延迟。"
+ },
+ {
+  "title": "动效 / PPT动效 / 放射迸发 (Burst)",
+  "url": "motion.html#i143",
+  "text": "点赞爱心点亮的同时，周围的圆环、线条和粒子向外迸发。"
+ },
+ {
+  "title": "动效 / PPT动效 / 描边动画 (Line draw)",
+  "url": "motion.html#i144",
+  "text": "图表曲线逐渐绘出，然后从起点开始擦除。"
+ },
+ {
+  "title": "动效 / PPT动效 / 蒙版揭示 (Mask reveal)",
+  "url": "motion.html#i145",
+  "text": "标题从一条细线标记的不可见边缘后方滑出。"
+ },
+ {
+  "title": "动效 / PPT动效 / 动态文字 (Kinetic typography)",
+  "url": "motion.html#i146",
+  "text": "词语随含义而变化：拉伸、弹跳、旋转或重重落下。"
+ },
+ {
+  "title": "动效 / PPT动效 / 过冲 (Overshoot)",
+  "url": "motion.html#i147",
+  "text": "仪表指针越过目标位置，回摆后稳定下来。"
+ },
+ {
+  "title": "动效 / PPT动效 / 挤压与拉伸 (Squash & stretch)",
+  "url": "motion.html#i148",
+  "text": "弹跳角色在落地时压扁，在起跳时拉长。"
+ },
+ {
+  "title": "动效 / PPT动效 / 形状变形 (Shape morph)",
+  "url": "motion.html#i149",
+  "text": "形状在圆形、方形、星形和爱心之间平滑变化，颜色也随之改变。"
+ },
+ {
+  "title": "动效 / PPT动效 / 液态动效 (Liquid motion)",
+  "url": "motion.html#i150",
+  "text": "液团拉伸、分裂成液滴，再重新融合。"
+ },
+ {
+  "title": "动效 / PPT动效 / 运动拖尾 (Motion trail)",
+  "url": "motion.html#i151",
+  "text": "小球沿八字形移动，身后留下逐渐消失的残影。"
+ },
+ {
+  "title": "动效 / PPT动效 / 粒子效果 (Particles)",
+  "url": "motion.html#i152",
+  "text": "粒子持续从发射器喷出，扩散后落下。"
+ },
+ {
+  "title": "动效 / PPT动效 / 蒙版转场 (Mask transition)",
+  "url": "motion.html#i153",
+  "text": "圆形或星形窗口展开，露出其中的下一场景。"
+ },
+ {
+  "title": "动效 / PPT动效 / 图形转场 (Shape transition)",
+  "url": "motion.html#i154",
+  "text": "彩色色带扫过并覆盖画面，离开后露出下一场景。"
+ },
+ {
+  "title": "动效 / PPT动效 / 液态转场 (Liquid transition)",
+  "url": "motion.html#i155",
+  "text": "颜料般的液体从上方流下，覆盖画面后成为下一场景。"
+ },
+ {
+  "title": "动效 / PPT动效 / 穿越缩放 (Zoom through)",
+  "url": "motion.html#i156",
+  "text": "镜头推入字母 O 的孔洞，从另一侧进入下一场景。"
+ },
+ {
+  "title": "动效 / PPT动效 / 翻转 (Flip)",
+  "url": "motion.html#i157",
+  "text": "卡片绕垂直轴翻转，显示另一面。"
+ },
+ {
+  "title": "动效 / PPT动效 / 扫光 (Light sweep)",
+  "url": "motion.html#i158",
+  "text": "一条倾斜光带扫过标志徽章的表面。"
+ },
+ {
+  "title": "动效 / PPT动效 / 故障效果 (Glitch)",
+  "url": "motion.html#i159",
+  "text": "文字切片横向错位、颜色分离并出现短条纹，没有亮度闪烁。"
+ },
+ {
+  "title": "动效 / PPT动效 / 冲击震动 (Impact shake)",
+  "url": "motion.html#i160",
+  "text": "沉重的标题牌落下，整幅画面随撞击震动。"
+ },
+ {
+  "title": "动效 / PPT动效 / MG 风格库 mg-styles-15",
+  "url": "motion.html#i257",
+  "text": "15 种 MG 动效风格，每种 10 秒成片，提示词+源码公开。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 逆光 (Backlighting)",
+  "url": "image.html#i230",
+  "text": "太阳移到人物头后，轮廓边缘亮起，暖色薄雾覆盖画面，人物正面变暗。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 轮廓光 (Rim light)",
+  "url": "image.html#i231",
+  "text": "环境变暗，人物左右后方的灯照亮头肩边缘，右下角平面图显示灯位。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 剪影 (Silhouette)",
+  "url": "image.html#i232",
+  "text": "曝光以明亮暮色天空为准，人物、建筑、灯和树变为无细节的黑色轮廓。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 分割光 (Split lighting)",
+  "url": "image.html#i233",
+  "text": "灯从前侧 20° 移至正侧 90°，脸部阴影由月牙形变为半脸。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 伦勃朗光 (Rembrandt lighting)",
+  "url": "image.html#i234",
+  "text": "侧上方灯光亮起，脸部一侧进入阴影，仅暗侧脸颊保留倒三角亮区。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 蝴蝶光 (Butterfly lighting)",
+  "url": "image.html#i235",
+  "text": "正前高位灯亮起，脸部两侧照明均匀，下巴下方保留小而对称的阴影。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 黄金时刻 (Golden hour)",
+  "url": "image.html#i236",
+  "text": "太阳降至地平线上方，天地转暖橙，人物左侧被照亮，树和灯的影子向右延长。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 蓝调时刻 (Blue hour)",
+  "url": "image.html#i237",
+  "text": "太阳落山后天空渐变为深蓝，窗户和路灯亮起琥珀色，人物呈深蓝轮廓。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 散景 (Bokeh)",
+  "url": "image.html#i238",
+  "text": "光圈增大，人物保持清晰，建筑变柔，远处灯光化为浅色大光斑。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 移轴效果 (Tilt-shift)",
+  "url": "image.html#i239",
+  "text": "街景上下两端变模糊，仅中间道路、汽车和小人保持清晰，像模型世界。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 长曝光 (Long exposure)",
+  "url": "image.html#i240",
+  "text": "街道进入夜色，汽车几乎消失，车尾拖出红色光轨，对向车道出现白色和琥珀色光轨。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 追随拍摄 (Panning shot)",
+  "url": "image.html#i241",
+  "text": "相机跟随汽车，车身保持在中央且清晰，背景建筑、树木和灯光横向模糊。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 镜头光晕 (Lens flare)",
+  "url": "image.html#i242",
+  "text": "太阳从建筑后露出，周围出现光芒，光点、六边形和圆环穿过画面中心延伸到另一侧。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 鱼眼镜头 (Fisheye lens)",
+  "url": "image.html#i243",
+  "text": "街景中心凸起，建筑垂线和道路线条向外弯曲，边角位置不变。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 色差 (Chromatic aberration)",
+  "url": "image.html#i244",
+  "text": "街景拆为红绿蓝三层，以略有差异的尺寸重叠，主体边缘出现红青条纹，靠两侧更强。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 暗角 (Vignette)",
+  "url": "image.html#i245",
+  "text": "画面从四角渐渐变暗，中央人物和道路仍然明亮。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 高调摄影 (High-key)",
+  "url": "image.html#i246",
+  "text": "风景和人物变为接近白色的浅色调，阴影很弱，直方图峰值移向右侧。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 低调摄影 (Low-key)",
+  "url": "image.html#i247",
+  "text": "画面大部分变暗，太阳消失，半身像仅右侧边缘被照亮，直方图峰值移向左侧。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 黑白摄影 (Black and white)",
+  "url": "image.html#i248",
+  "text": "同一风景逐渐褪色，阳光和人物变为灰阶，形状仅通过亮度呈现。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 双色调 (Duotone)",
+  "url": "image.html#i249",
+  "text": "同一风景的颜色被替换为两种颜色，暗部靛蓝、亮部粉色。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 青橙色调 (Teal and orange)",
+  "url": "image.html#i250",
+  "text": "天空、山丘、地面和阴影人物变青，人物受光边缘与太阳变橙，形成互补对比。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 胶片颗粒 (Film grain)",
+  "url": "image.html#i251",
+  "text": "同一风景上出现细颗粒，色彩略向暖奶油色偏移。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 漏光 (Light leak)",
+  "url": "image.html#i252",
+  "text": "画面右边缘渗入缓慢晃动的光带，内部淡黄、边缘偏红。"
+ },
+ {
+  "title": "图片 / 影调与光线 / 双重曝光 (Double exposure)",
+  "url": "image.html#i253",
+  "text": "背景变白，缩小的山丘、房屋、树木和太阳风景出现在半身像轮廓内部。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / papercraft 纸艺风",
+  "url": "image.html#i258",
+  "text": "哑光纸面、剪切边缘、层叠拼贴的立体纸模型风格。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / rembg AI 抠图",
+  "url": "image.html#i259",
+  "text": "本地一行命令出透明底 PNG，封面抠主体、贴纸风配图。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / PixelFX 像素特效库",
+  "url": "image.html#i260",
+  "text": "22 类 244 个像素特效代码，复古游戏味。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / Pixel Search 像素素材",
+  "url": "image.html#i261",
+  "text": "可商用像素风素材搜索，与 PixelFX 搭配用。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / App 图标生成 skill",
+  "url": "image.html#i262",
+  "text": "一句话生成整套 App 图标的几种做法对照。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 微交互图鉴原图",
+  "url": "image.html#i274",
+  "text": "36 个微交互的原始截图，已逐条转录进微交互类。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 动效名字截图 A",
+  "url": "image.html#i275",
+  "text": "21 个网页动效名字的原始截图。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 动效名字截图 B",
+  "url": "image.html#i276",
+  "text": "App 流程 23 个动效名字的原始截图。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 水平摇镜 (Pan)",
+  "url": "video.html#i161",
+  "text": "相机原地水平转动，近景和远景的横向位移相同。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 垂直摇镜 (Tilt)",
+  "url": "video.html#i162",
+  "text": "相机原地向上转动，从地面人物一直看到塔顶。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 推镜头 (Dolly in)",
+  "url": "video.html#i163",
+  "text": "相机本身向人物靠近，近景迅速变大并移出画面，远山变化很小。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 变焦推近 (Zoom in)",
+  "url": "video.html#i164",
+  "text": "相机不动，焦距变长，整个画面按相同比例放大。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 跟拍 (Tracking shot)",
+  "url": "video.html#i165",
+  "text": "相机与行人同速横向移动，人物保持居中，近处柱子更快掠过。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 环绕镜头 (Orbit (Arc shot))",
+  "url": "video.html#i166",
+  "text": "相机绕人物移动，人物居中，背后的树木和建筑向侧面掠过。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 升镜头 (Crane up)",
+  "url": "video.html#i167",
+  "text": "相机升高的同时向下俯仰，最终俯视人物。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 滑动变焦 (Dolly zoom (Vertigo))",
+  "url": "video.html#i168",
+  "text": "相机后退并同步放大焦距，人物大小不变，背景逐渐拉近。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 移焦 (Rack focus)",
+  "url": "video.html#i169",
+  "text": "机位不变，焦点从前景花朵移向后方人物，两者交替清晰与模糊。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 手持拍摄 (Handheld)",
+  "url": "video.html#i170",
+  "text": "整幅画面出现轻微的不规则抖动，像手持相机拍摄。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / FPV 穿越机镜头 (FPV drone shot)",
+  "url": "video.html#i171",
+  "text": "第一人称视角在两排树木间快速低飞，左右倾斜转向。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 荷兰角 (Dutch angle)",
+  "url": "video.html#i172",
+  "text": "相机绕镜头轴旋转，让地平线保持倾斜。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 慢动作 (Slow motion)",
+  "url": "video.html#i173",
+  "text": "固定镜头中，跳跃者缓慢上升和落下，树叶也缓慢飘落。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 速度渐变 (Speed ramp)",
+  "url": "video.html#i174",
+  "text": "同一镜头的播放速度由快到慢平滑变化，左下角曲线显示速度。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 延时摄影 (Time-lapse)",
+  "url": "video.html#i175",
+  "text": "固定机位把 06:00 到 18:00 压缩为数秒，太阳、云、人和影子快速移动。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 定格 (Freeze frame)",
+  "url": "video.html#i176",
+  "text": "跳跃者到达最高点时画面暂停，1.4 秒后从同一帧继续。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 跳切 (Jump cut)",
+  "url": "video.html#i177",
+  "text": "机位和取景不变，人物位置与时钟跳变，略过同一场景中的时间。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 匹配剪辑 (Match cut)",
+  "url": "video.html#i178",
+  "text": "抛出的球在下一镜头变为同位置、同大小的太阳，用相似形状连接两个场景。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 甩镜转场 (Whip pan)",
+  "url": "video.html#i179",
+  "text": "相机快速横向转动，在条纹状运动模糊中切换场景。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 叠化 (Cross dissolve)",
+  "url": "video.html#i180",
+  "text": "下一画面叠加在当前画面上，不透明度逐渐增加，中途两幅画面同时可见。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 划像转场 (Wipe)",
+  "url": "video.html#i181",
+  "text": "垂直边界从左向右移动，经过的位置替换为下一画面。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 猛切 (Smash cut)",
+  "url": "video.html#i182",
+  "text": "熟睡的安静场景毫无预兆地切入紧张场景，音量表同时跃升。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / J 型剪辑 (J-cut)",
+  "url": "video.html#i183",
+  "text": "下一场景的音频先开始，随后画面切换；示例上方为画面，下方为音视频时间线。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / L 型剪辑 (L-cut)",
+  "url": "video.html#i184",
+  "text": "画面切换后，上一场景的音频继续播放一段时间；下方时间线展示音画关系。"
+ },
+ {
+  "title": "视频 / 视频生成与渲染 / HyperFrames",
+  "url": "video.html#i263",
+  "text": "HTML/CSS/JS 写成片渲染 MP4，OpenMotion 的渲染底座。"
+ },
+ {
+  "title": "视频 / 视频生成与渲染 / OpenMotion",
+  "url": "video.html#i264",
+  "text": "AI 生成动效视频的开源流水线调研。"
+ },
+ {
+  "title": "视频 / 视频生成与渲染 / lemo-opuscar",
+  "url": "video.html#i265",
+  "text": "开源 AI 做片工具调研（未过执行检查，不运行其代码）。"
+ },
+ {
+  "title": "视频 / 视频生成与渲染 / MotionGit",
+  "url": "video.html#i266",
+  "text": ".motion 包规范：动效模板打包给 AI 助手复用。"
+ },
+ {
+  "title": "方法 / 设计方法 / aesthetic-upgrade 审美外挂",
+  "url": "method.html#i267",
+  "text": "给海报网页装审美：去模板感、多风格、3D 跃出。"
+ },
+ {
+  "title": "方法 / 设计方法 / hallmark 去 AI 味设计",
+  "url": "method.html#i268",
+  "text": "57 条反 AI 味检查，专治一眼 AI 生成的页面。"
+ },
+ {
+  "title": "方法 / 设计方法 / unslop 去 AI 腔",
+  "url": "method.html#i269",
+  "text": "先诊断 AI 腔再按人话重写的写作 skill。"
+ },
+ {
+  "title": "方法 / 设计方法 / 动效学习总结",
+  "url": "method.html#i270",
+  "text": "底库、提示词、工具站的阶段结论与通用规矩。"
+ },
+ {
+  "title": "方法 / 工具目录 / Designeer",
+  "url": "method.html#i271",
+  "text": "设计师/前端精选目录，找界面动效工具先查它。"
+ },
+ {
+  "title": "方法 / 工具目录 / LeiBox",
+  "url": "method.html#i272",
+  "text": "58 个可交互动效组件收藏站，可装成 AI Skill。"
+ },
+ {
+  "title": "方法 / 工具目录 / DesignBookmark Motion",
+  "url": "method.html#i273",
+  "text": "动效组件书签站，代表组件标题已抓取对照。"
  }
 ]
