@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>方法 - AI Wiki 动效知识库</title>
+<link rel="stylesheet" href="assets/style.css"></head>
+<body style="--accent:#059669;--accent2:#84cc16">
+<header class="site"><div class="wrap"><h1><a href="index.html">AI Wiki · 动效知识库</a></h1>
+<p>看样式挑效果 · 代码细节在私有仓库，用 skill 按大类/小类取</p></div></header>
+<nav class="main"><div class="wrap"><a href="index.html">首页</a><a href="motion.html">动效</a><a href="image.html">图片</a><a href="video.html">视频</a><a href="method.html" class="active">方法</a></div></nav>
+<main><div class="hero"><h1>方法</h1><p>设计方法与工具目录：去 AI 味、审美外挂、找组件的站。</p></div>
+<input type="search" id="q" placeholder="在本页搜：如 磁吸、开关、镜头…">
+<div class="chips"><a href="#s-设计方法">设计方法</a><a href="#s-工具目录">工具目录</a></div>
+<h2 class="small" id="s-设计方法">设计方法（4）</h2>
+<p class="smalldesc">让页面不像 AI 做的办法 · 悬停看动效</p>
+<div class="cards"><div class="card" id="i267" data-search="aesthetic-upgrade 审美外挂 给海报网页装审美：去模板感、多风格、3D 跃出。 设计方法"><div class="stage"><div class="shape d-tilt"></div></div><div class="info"><h4>aesthetic-upgrade 审美外挂</h4><p>给海报网页装审美：去模板感、多风格、3D 跃出。</p><p class="meta"><span class="tag">设计方法</span></p></div></div><div class="card" id="i268" data-search="hallmark 去 AI 味设计 57 条反 AI 味检查，专治一眼 AI 生成的页面。 设计方法"><div class="stage"><div class="shape d-pop"></div></div><div class="info"><h4>hallmark 去 AI 味设计</h4><p>57 条反 AI 味检查，专治一眼 AI 生成的页面。</p><p class="meta"><span class="tag">设计方法</span> · <a href="https://github.com/Nutlope/hallmark">演示/官网</a></p></div></div><div class="card" id="i269" data-search="unslop 去 AI 腔 先诊断 AI 腔再按人话重写的写作 skill。 设计方法"><div class="stage"><div class="shape d-pop"></div></div><div class="info"><h4>unslop 去 AI 腔</h4><p>先诊断 AI 腔再按人话重写的写作 skill。</p><p class="meta"><span class="tag">设计方法</span></p></div></div><div class="card" id="i270" data-search="动效学习总结 底库、提示词、工具站的阶段结论与通用规矩。 设计方法"><div class="stage"><div class="shape d-pop"></div></div><div class="info"><h4>动效学习总结</h4><p>底库、提示词、工具站的阶段结论与通用规矩。</p><p class="meta"><span class="tag">设计方法</span></p></div></div></div>
+<h2 class="small" id="s-工具目录">工具目录（3）</h2>
+<p class="smalldesc">找界面、动效、组件先查的站 · 悬停看动效</p>
+<div class="cards"><div class="card" id="i271" data-search="Designeer 设计师/前端精选目录，找界面动效工具先查它。 工具目录"><div class="stage"><div class="shape d-pop"></div></div><div class="info"><h4>Designeer</h4><p>设计师/前端精选目录，找界面动效工具先查它。</p><p class="meta"><span class="tag">工具目录</span> · <a href="https://designeer.xyz">演示/官网</a></p></div></div><div class="card" id="i272" data-search="LeiBox 58 个可交互动效组件收藏站，可装成 AI Skill。 工具目录"><div class="stage"><div class="shape round d-burst"></div></div><div class="info"><h4>LeiBox</h4><p>58 个可交互动效组件收藏站，可装成 AI Skill。</p><p class="meta"><span class="tag">工具目录</span> · <a href="https://leibox.pantoria.cn">演示/官网</a></p></div></div><div class="card" id="i273" data-search="DesignBookmark Motion 动效组件书签站，代表组件标题已抓取对照。 工具目录"><div class="stage"><div class="shape txt d-fade">Aa 动</div></div><div class="info"><h4>DesignBookmark Motion</h4><p>动效组件书签站，代表组件标题已抓取对照。</p><p class="meta"><span class="tag">工具目录</span> · <a href="https://designbookmark.com/motion">演示/官网</a></p></div></div></div></main>
+<footer>AI Wiki · 只放样式与一句话说明；代码/提示词细节存私有仓库 aiwiki-motion-lib，经 local-aiwiki-motion skill 取用。</footer>
+<script>
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('mouseenter',()=>{
+  c.querySelectorAll('[class*="d-"]').forEach(el=>{el.style.animation='none';void el.offsetWidth;el.style.animation='';});
+}));
+const q=document.getElementById('q');
+if(q&&document.querySelector('.cards'))q.addEventListener('input',()=>{
+  const v=q.value.trim().toLowerCase();
+  document.querySelectorAll('.card').forEach(el=>{
+    el.style.display=!v||el.dataset.search.toLowerCase().includes(v)?'':'none';});
+  document.querySelectorAll('.cards').forEach(g=>{
+    const any=[...g.children].some(c=>c.style.display!=='none');
+    g.style.display=any||!v?'':'none';
+    let h=g.previousElementSibling;
+    while(h&&!h.classList.contains('small'))h=h.previousElementSibling;
+    if(h)h.style.display=any||!v?'':'none';
+    const d=g.previousElementSibling;
+    if(d&&d.classList.contains('smalldesc'))d.style.display=any||!v?'':'none';
+  });
+});
+</script></body></html>
