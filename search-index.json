@@ -2158,5 +2158,55 @@
   "title": "动效 / 拆解APP·顶部导航栏 / 拆解APP·顶部导航栏 · 顶栏取色",
   "url": "motion.html#i431",
   "text": "顶栏颜色取自封面（BAR TINT，LUM 0.38 / 0.52）。"
+ },
+ {
+  "title": "动效 / 动效组件 / Scrolltide 动画组件",
+  "url": "motion.html#i432",
+  "text": "154 个 React 动效组件 prompt，粘贴给 Claude/Cursor/v0 直接生成（付费）。"
+ },
+ {
+  "title": "动效 / 网页动效 / Scrolltide Shader 背景",
+  "url": "motion.html#i433",
+  "text": "277 个 WebGL 动态背景，MP4/图片/React 组件三种形式（付费）。"
+ },
+ {
+  "title": "动效 / 网页动效 / Recordmee 3D 滚动动画灵感",
+  "url": "motion.html#i434",
+  "text": "3D 网站与滚动动画灵感站（站点当前 402，内容未核实）。"
+ },
+ {
+  "title": "动效 / 动效组件 / affectUI",
+  "url": "motion.html#i435",
+  "text": "312 个 React 组件与动效，75 个免费 MIT，单文件无依赖。"
+ },
+ {
+  "title": "动效 / 微交互 / Bencho",
+  "url": "motion.html#i436",
+  "text": "203 个可在线调参的 React 交互组件与微交互。"
+ },
+ {
+  "title": "动效 / 微交互 / 60fps.design",
+  "url": "motion.html#i437",
+  "text": "2193 个真实 App 动效录屏参考，按 App 与动效类型查。"
+ },
+ {
+  "title": "动效 / 动效组件 / Originkit",
+  "url": "motion.html#i438",
+  "text": "873 个动画组件可预览，复制代码需登录（免费有日限）。"
+ },
+ {
+  "title": "动效 / 动效组件 / HorizonX",
+  "url": "motion.html#i439",
+  "text": "1000+ UI kits 与设计资产订阅库，含 shader 与交互工具。"
+ },
+ {
+  "title": "方法 / 工具目录 / BoardUI",
+  "url": "method.html#i440",
+  "text": "105 个 React 组件与 400+ design tokens，免费源码 MIT。"
+ },
+ {
+  "title": "方法 / 工具目录 / UI/UX 设计资源清单（Ethan 帖 + 用户清单）",
+  "url": "method.html#i441",
+  "text": "两份清单汇总：灵感库、组件站与字体查询入口。"
  }
 ]
