@@ -2238,5 +2238,730 @@
   "title": "方法 / 工具目录 / 社媒自动运营工具清单",
   "url": "method.html#i447",
   "text": "小红书/抖音/公众号/多平台分发 4 个开源工具，含封号与未验收风险。"
+ },
+ {
+  "title": "动效 / PPT动效 / 预备动作 (Anticipation)",
+  "url": "motion.html#i448",
+  "text": "运动前先向反方向稍稍蓄力。"
+ },
+ {
+  "title": "动效 / PPT动效 / 跟随动作 (Follow-through)",
+  "url": "motion.html#i449",
+  "text": "主体停下后，局部仍延迟摆动。"
+ },
+ {
+  "title": "动效 / PPT动效 / 弹跳 (Bounce)",
+  "url": "motion.html#i450",
+  "text": "落下后越弹越低直至停下。"
+ },
+ {
+  "title": "动效 / PPT动效 / 随机抖动 (Wiggle)",
+  "url": "motion.html#i451",
+  "text": "小幅、随机地持续晃动。"
+ },
+ {
+  "title": "动效 / PPT动效 / 脉冲动画 (Pulse)",
+  "url": "motion.html#i452",
+  "text": "像心跳一样有节奏地缩放。"
+ },
+ {
+  "title": "动效 / PPT动效 / 运动路径 (Motion path)",
+  "url": "motion.html#i453",
+  "text": "沿设定的曲线移动。"
+ },
+ {
+  "title": "动效 / PPT动效 / 往返循环 (Ping-pong loop)",
+  "url": "motion.html#i454",
+  "text": "正放后倒放，反复来回。"
+ },
+ {
+  "title": "动效 / PPT动效 / 定格动画风格 (Stop-motion style)",
+  "url": "motion.html#i455",
+  "text": "抽帧后动作一顿一顿。"
+ },
+ {
+  "title": "动效 / PPT动效 / 文字乱码效果 (Text scramble)",
+  "url": "motion.html#i456",
+  "text": "字符随机变换后定格为正确文字。"
+ },
+ {
+  "title": "动效 / PPT动效 / 波浪文字 (Wave text)",
+  "url": "motion.html#i457",
+  "text": "文字像波浪一样依次上下起伏。"
+ },
+ {
+  "title": "动效 / PPT动效 / 路径文字 (Text on a path)",
+  "url": "motion.html#i458",
+  "text": "文字沿线条或曲线流动。"
+ },
+ {
+  "title": "动效 / PPT动效 / 可变字体动画 (Variable font animation)",
+  "url": "motion.html#i459",
+  "text": "文字粗细平滑变化。"
+ },
+ {
+  "title": "动效 / PPT动效 / 文字遮罩 (Text mask)",
+  "url": "motion.html#i460",
+  "text": "镂空成文字形状，透出内部画面。"
+ },
+ {
+  "title": "动效 / PPT动效 / 中继器 (Repeater)",
+  "url": "motion.html#i461",
+  "text": "复制图形并排列旋转。"
+ },
+ {
+  "title": "动效 / PPT动效 / 万花筒 (Kaleidoscope)",
+  "url": "motion.html#i462",
+  "text": "像万花筒一样对称展开。"
+ },
+ {
+  "title": "动效 / PPT动效 / 线条抖动 (Line boil)",
+  "url": "motion.html#i463",
+  "text": "手绘线条逐帧轻微抖动。"
+ },
+ {
+  "title": "动效 / PPT动效 / 推入转场 (Push transition)",
+  "url": "motion.html#i464",
+  "text": "下一画面把当前画面推出。"
+ },
+ {
+  "title": "动效 / PPT动效 / 百叶窗转场 (Blinds transition)",
+  "url": "motion.html#i465",
+  "text": "从细条缝隙中打开下一画面。"
+ },
+ {
+  "title": "动效 / PPT动效 / 立方体转场 (Cube transition)",
+  "url": "motion.html#i466",
+  "text": "像立方体旋转一样切换画面。"
+ },
+ {
+  "title": "动效 / PPT动效 / 翻页转场 (Page curl)",
+  "url": "motion.html#i467",
+  "text": "像纸张一样卷起，翻到下一页。"
+ },
+ {
+  "title": "动效 / PPT动效 / 像素化转场 (Pixelate)",
+  "url": "motion.html#i468",
+  "text": "马赛克逐渐变粗后切换画面。"
+ },
+ {
+  "title": "动效 / PPT动效 / 玻璃碎裂 (Shatter)",
+  "url": "motion.html#i469",
+  "text": "像玻璃一样碎裂，碎片飞散。"
+ },
+ {
+  "title": "动效 / PPT动效 / 爆炸图 (Exploded view)",
+  "url": "motion.html#i470",
+  "text": "零件分离，展示内部结构。"
+ },
+ {
+  "title": "动效 / PPT动效 / 分屏 (Split screen)",
+  "url": "motion.html#i471",
+  "text": "分割画面，同时展示多个场景。"
+ },
+ {
+  "title": "动效 / 网页动效 / 滚动时间轴 (Timeline on scroll)",
+  "url": "motion.html#i472",
+  "text": "滚动时时间轴的线条随之延伸。"
+ },
+ {
+  "title": "动效 / 网页动效 / 滚动文字显现 (Scroll text reveal)",
+  "url": "motion.html#i473",
+  "text": "随着阅读，文字逐字变深。"
+ },
+ {
+  "title": "动效 / 网页动效 / 堆叠卡片 (Stacking cards)",
+  "url": "motion.html#i474",
+  "text": "滚动时卡片层层叠起。"
+ },
+ {
+  "title": "动效 / 网页动效 / 滚动切换背景色 (Background color change on scroll)",
+  "url": "motion.html#i475",
+  "text": "按区块切换页面背景色。"
+ },
+ {
+  "title": "动效 / 网页动效 / 滚动隐藏页头 (Hide-on-scroll header)",
+  "url": "motion.html#i476",
+  "text": "向下滚动时隐藏，向上滚动时出现。"
+ },
+ {
+  "title": "动效 / 网页动效 / 滚动监听 (Scrollspy)",
+  "url": "motion.html#i477",
+  "text": "目录高亮当前阅读的章节。"
+ },
+ {
+  "title": "动效 / 网页动效 / 回到顶部按钮 (Back-to-top button)",
+  "url": "motion.html#i478",
+  "text": "往下滚动后出现，点击回到顶部。"
+ },
+ {
+  "title": "动效 / 网页动效 / 滚动放大 (Zoom on scroll)",
+  "url": "motion.html#i479",
+  "text": "图片随滚动放大至铺满屏幕。"
+ },
+ {
+  "title": "动效 / 网页动效 / 3D 倾斜 (3D tilt on hover)",
+  "url": "motion.html#i480",
+  "text": "卡片随光标方向立体倾斜。"
+ },
+ {
+  "title": "动效 / 网页动效 / 聚光灯悬停 (Spotlight hover)",
+  "url": "motion.html#i481",
+  "text": "只有光标周围变亮。"
+ },
+ {
+  "title": "动效 / 网页动效 / 悬停切换图片 (Image swap on hover)",
+  "url": "motion.html#i482",
+  "text": "悬停时换成另一张照片。"
+ },
+ {
+  "title": "动效 / 网页动效 / 悬停文字翻滚 (Text roll on hover)",
+  "url": "motion.html#i483",
+  "text": "文字向上翻转并替换。"
+ },
+ {
+  "title": "动效 / 网页动效 / 悬停图片预览 (Hover image reveal)",
+  "url": "motion.html#i484",
+  "text": "悬停列表项时显示对应照片。"
+ },
+ {
+  "title": "动效 / 网页动效 / 浮动标签 (Floating label)",
+  "url": "motion.html#i485",
+  "text": "开始输入时标签上移。"
+ },
+ {
+  "title": "动效 / 网页动效 / 实时校验 (Inline validation)",
+  "url": "motion.html#i486",
+  "text": "输入时即时显示对错。"
+ },
+ {
+  "title": "动效 / 网页动效 / 加载按钮 (Loading button)",
+  "url": "motion.html#i487",
+  "text": "点击后在按钮内显示加载中到完成。"
+ },
+ {
+  "title": "动效 / 网页动效 / 视图过渡 (View transition (shared element))",
+  "url": "motion.html#i488",
+  "text": "列表中的照片直接展开为详情页。"
+ },
+ {
+  "title": "动效 / 网页动效 / 灯箱 (Lightbox)",
+  "url": "motion.html#i489",
+  "text": "点击图片后在变暗的背景上放大。"
+ },
+ {
+  "title": "动效 / 网页动效 / 图片热点 (Hotspots)",
+  "url": "motion.html#i490",
+  "text": "点击图片上的圆点显示说明。"
+ },
+ {
+  "title": "动效 / 网页动效 / 倒计时 (Countdown timer)",
+  "url": "motion.html#i491",
+  "text": "显示距截止时间的剩余时间并递减。"
+ },
+ {
+  "title": "动效 / 网页动效 / 动态形状分隔线 (Animated shape divider)",
+  "url": "motion.html#i492",
+  "text": "持续摆动的波浪形区块分隔线。"
+ },
+ {
+  "title": "动效 / 网页动效 / 点赞动画 (Like button animation)",
+  "url": "motion.html#i493",
+  "text": "点击后爱心迸发弹出。"
+ },
+ {
+  "title": "动效 / 网页动效 / 向下滚动提示 (Scroll-down cue)",
+  "url": "motion.html#i494",
+  "text": "持续循环、引导向下滚动的动画。"
+ },
+ {
+  "title": "动效 / 网页动效 / 背景视频 (Background video)",
+  "url": "motion.html#i495",
+  "text": "首屏背景中播放视频。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 垂直升降镜头 (Pedestal)",
+  "url": "video.html#i496",
+  "text": "相机整体垂直上下平移。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 横滚镜头 (Barrel roll)",
+  "url": "video.html#i497",
+  "text": "相机绕镜头光轴旋转一整圈。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 移动延时 (Hyperlapse)",
+  "url": "video.html#i498",
+  "text": "相机边移动边拍的延时摄影。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 长镜头 (Long take)",
+  "url": "video.html#i499",
+  "text": "不切换，一个镜头连续拍到底。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 斯坦尼康 (Steadicam)",
+  "url": "video.html#i500",
+  "text": "消除抖动，平稳流畅地移动。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 背后跟拍 (Follow shot)",
+  "url": "video.html#i501",
+  "text": "跟在主体身后移动。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 固定镜头 (Locked-off shot)",
+  "url": "video.html#i502",
+  "text": "相机固定不动，只有主体移动。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 穿越镜头 (Fly-through)",
+  "url": "video.html#i503",
+  "text": "穿过窗户或门进入下一个空间。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 低角度镜头 (Low angle)",
+  "url": "video.html#i504",
+  "text": "从低处向上拍。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 高角度镜头 (High angle)",
+  "url": "video.html#i505",
+  "text": "从高处向下拍。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / POV 镜头 (POV shot)",
+  "url": "video.html#i506",
+  "text": "以角色的视线观看。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 过肩镜头 (Over-the-shoulder)",
+  "url": "video.html#i507",
+  "text": "越过一人的肩膀拍另一人。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 鸟瞰镜头 (Bird's-eye view)",
+  "url": "video.html#i508",
+  "text": "从正上方垂直向下拍。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 深焦镜头 (Deep focus)",
+  "url": "video.html#i509",
+  "text": "从近处到远处全部清晰。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 定场镜头 (Establishing shot)",
+  "url": "video.html#i510",
+  "text": "开场交代地点的远景。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 大特写 (Extreme close-up)",
+  "url": "video.html#i511",
+  "text": "只放大眼睛或指尖等局部。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 插入镜头 (Insert shot)",
+  "url": "video.html#i512",
+  "text": "插入同一场景中的细节。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 变形剪切 (Morph cut)",
+  "url": "video.html#i513",
+  "text": "平滑衔接相同构图的两段画面。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 淡出到黑场 (Fade to black)",
+  "url": "video.html#i514",
+  "text": "画面逐渐变暗直至全黑。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 圈出 (Iris out)",
+  "url": "video.html#i515",
+  "text": "圆形窗口收拢，画面变黑。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 切出镜头 (Cutaway)",
+  "url": "video.html#i516",
+  "text": "切到其他对象后再切回。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 交叉剪辑 (Cross-cutting)",
+  "url": "video.html#i517",
+  "text": "交替呈现同时发生的两个场景。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 子弹时间 (Bullet time)",
+  "url": "video.html#i518",
+  "text": "时间静止，相机绕主体旋转。"
+ },
+ {
+  "title": "视频 / 镜头与转场 / 蒙太奇 (Montage)",
+  "url": "video.html#i519",
+  "text": "用一连串短镜头压缩时间。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 水彩画 (Watercolor)",
+  "url": "image.html#i520",
+  "text": "颜色晕染、留出纸白的淡雅画。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 厚涂油画 (Impasto oil painting)",
+  "url": "image.html#i521",
+  "text": "颜料堆厚，笔触清晰可见。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 水墨画 (Ink wash painting (sumi-e))",
+  "url": "image.html#i522",
+  "text": "只用墨色浓淡与晕染来画。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 浮世绘木版画 (Ukiyo-e woodblock print)",
+  "url": "image.html#i523",
+  "text": "轮廓线加平涂色块的木版画。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 点彩画 (Pointillism)",
+  "url": "image.html#i524",
+  "text": "用一个个小色点排列成画。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 彩色铅笔画 (Colored pencil drawing)",
+  "url": "image.html#i525",
+  "text": "细笔触层层叠加，可见纸纹。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 麻胶版画 (Linocut print)",
+  "url": "image.html#i526",
+  "text": "刻版印出的粗黑白线条。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 彩绘玻璃 (Stained glass)",
+  "url": "image.html#i527",
+  "text": "黑色铅条分隔的透光彩色玻璃。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 波普艺术 (Pop art)",
+  "url": "image.html#i528",
+  "text": "原色色块、粗黑轮廓加少量网点。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 霓虹灯招牌 (Neon sign)",
+  "url": "image.html#i529",
+  "text": "在暗墙上用发光灯管勾出形状。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 装饰艺术（Art Deco） (Art Deco)",
+  "url": "image.html#i530",
+  "text": "金与黑、放射直线与左右对称。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 新艺术运动（Art Nouveau） (Art Nouveau)",
+  "url": "image.html#i531",
+  "text": "以花草曲线勾边的装饰风格。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / Risograph 孔版印刷 (Risograph print)",
+  "url": "image.html#i532",
+  "text": "两三种油墨略微错位叠印。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 层叠纸雕 (Layered paper art)",
+  "url": "image.html#i533",
+  "text": "彩纸剪开层层叠放，靠阴影做出纵深。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 扁平插画 (Flat illustration)",
+  "url": "image.html#i534",
+  "text": "只有平涂色块，没有线条和阴影。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 线稿 (Line art)",
+  "url": "image.html#i535",
+  "text": "只用单色线条，不上色。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 像素画 (Pixel art)",
+  "url": "image.html#i536",
+  "text": "用方格像素画出的游戏风。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 体素艺术 (Voxel art)",
+  "url": "image.html#i537",
+  "text": "用小立方体堆成的3D。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 低多边形（Low poly） (Low poly)",
+  "url": "image.html#i538",
+  "text": "用三角面拼成的3D。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 纸模型 (Papercraft)",
+  "url": "image.html#i539",
+  "text": "纸张折叠粘贴组成的立体模型。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 黏土动画风 (Clay animation style)",
+  "url": "image.html#i540",
+  "text": "用黏土捏成、留着指纹的立体造型。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 刺绣 (Embroidery)",
+  "url": "image.html#i541",
+  "text": "用彩线在布上绣出图案。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 合成器浪潮（Synthwave） (Synthwave)",
+  "url": "image.html#i542",
+  "text": "80年代风的霓虹网格与条纹夕阳。"
+ },
+ {
+  "title": "图片 / 图片风格与处理 / 蓝图 (Blueprint)",
+  "url": "image.html#i543",
+  "text": "蓝底白线的设计图。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 维恩图 (Venn diagram)",
+  "url": "motion.html#i544",
+  "text": "用重叠的圆表示共同点。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 四象限矩阵（2×2） (2x2 matrix)",
+  "url": "motion.html#i545",
+  "text": "用纵横两条轴分成四块。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 逻辑树 (Logic tree (issue tree))",
+  "url": "motion.html#i546",
+  "text": "把一个问题按分支拆解。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 金字塔图 (Pyramid diagram)",
+  "url": "motion.html#i547",
+  "text": "由下往上叠起的层级。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 思维导图 (Mind map)",
+  "url": "motion.html#i548",
+  "text": "从中心向四周发散联想。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 流程图 (Flowchart)",
+  "url": "motion.html#i549",
+  "text": "用菱形分支一步步走完流程。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 循环图 (Cycle diagram)",
+  "url": "motion.html#i550",
+  "text": "箭头连成一圈，循环往复。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 鱼骨图 (Fishbone diagram)",
+  "url": "motion.html#i551",
+  "text": "以鱼骨的形状列出原因。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 散点图 (Scatter plot)",
+  "url": "motion.html#i552",
+  "text": "用点的分布看两个数字的关系。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 气泡图 (Bubble chart)",
+  "url": "motion.html#i553",
+  "text": "用圆的大小表示第三个数字。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 热力图 (Heatmap)",
+  "url": "motion.html#i554",
+  "text": "用颜色深浅填充表格的格子。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 雷达图 (Radar chart)",
+  "url": "motion.html#i555",
+  "text": "用蛛网的形状比较多个项目。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 仪表图 (Gauge chart)",
+  "url": "motion.html#i556",
+  "text": "用半圆表盘和指针显示达成率。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 组合图（柱形图＋折线图） (Combo chart (bar + line))",
+  "url": "motion.html#i557",
+  "text": "柱形和折线叠在一张图里（左右两个刻度）。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 象形图（图标阵列） (Pictogram chart (icon array))",
+  "url": "motion.html#i558",
+  "text": "用人或物的图标数量表示比例。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 百分比堆积条形图 (100% stacked bar chart)",
+  "url": "motion.html#i559",
+  "text": "把条按比例分段，比较构成。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 甘特图 (Gantt chart)",
+  "url": "motion.html#i560",
+  "text": "在日期刻度上用横条排出工作期间。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 时间轴 (Timeline)",
+  "url": "motion.html#i561",
+  "text": "在一条线上按时间顺序排列事件。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 漏斗图 (Funnel chart)",
+  "url": "motion.html#i562",
+  "text": "人数逐级减少的漏斗。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 客户旅程地图 (Customer journey map)",
+  "url": "motion.html#i563",
+  "text": "并列各阶段的行为和心情起伏。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 矩形树图 (Treemap)",
+  "url": "motion.html#i564",
+  "text": "用方块大小表示整体的构成。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 泳道图 (Swimlane diagram)",
+  "url": "motion.html#i565",
+  "text": "按负责人分泳道排列步骤。"
+ },
+ {
+  "title": "动效 / 图表与图示 / V 形流程图 (Chevron process)",
+  "url": "motion.html#i566",
+  "text": "横向排列箭头形状的步骤。"
+ },
+ {
+  "title": "动效 / 图表与图示 / 同心圆图 (Concentric circle diagram)",
+  "url": "motion.html#i567",
+  "text": "用嵌套的圆逐层缩小市场范围。"
+ },
+ {
+  "title": "动效 / 网页动效 / 滚动叙事 (Scrollytelling)",
+  "url": "motion.html#i568",
+  "text": "往下阅读时，固定在旁边的图随之切换。"
+ },
+ {
+  "title": "动效 / 网页动效 / 滚动序列帧动画 (Image sequence on scroll)",
+  "url": "motion.html#i569",
+  "text": "产品随着滚动旋转。"
+ },
+ {
+  "title": "动效 / 网页动效 / 滚动速度倾斜 (Velocity skew)",
+  "url": "motion.html#i570",
+  "text": "快速滚动时图片倾斜着流过。"
+ },
+ {
+  "title": "动效 / 网页动效 / 分屏反向滚动 (Multi-scroll (split scrolling))",
+  "url": "motion.html#i571",
+  "text": "左右两栏朝相反方向滚动。"
+ },
+ {
+  "title": "动效 / 网页动效 / 收缩式页眉 (Shrinking header)",
+  "url": "motion.html#i572",
+  "text": "滚动时缩成细长的悬浮胶囊形。"
+ },
+ {
+  "title": "动效 / 网页动效 / 揭示式页脚 (Reveal footer)",
+  "url": "motion.html#i573",
+  "text": "正文上移，露出固定在底部的页脚。"
+ },
+ {
+  "title": "动效 / 网页动效 / 封面流（Cover Flow） (Cover Flow)",
+  "url": "motion.html#i574",
+  "text": "倾斜的封面旋转到正中。"
+ },
+ {
+  "title": "动效 / 网页动效 / 无限画布 (Infinite canvas)",
+  "url": "motion.html#i575",
+  "text": "向任意方向拖动浏览，没有尽头。"
+ },
+ {
+  "title": "动效 / 网页动效 / Dock 放大效果 (Dock magnification)",
+  "url": "motion.html#i576",
+  "text": "离光标越近的图标越大。"
+ },
+ {
+  "title": "动效 / 网页动效 / 全息卡片 (Holographic card)",
+  "url": "motion.html#i577",
+  "text": "倾斜时彩虹光泽在表面流动。"
+ },
+ {
+  "title": "动效 / 网页动效 / 图片拖尾 (Image trail)",
+  "url": "motion.html#i578",
+  "text": "光标经过的地方排出一串照片。"
+ },
+ {
+  "title": "动效 / 网页动效 / 流体模拟 (Fluid simulation)",
+  "url": "motion.html#i579",
+  "text": "光标搅起旋转的彩色烟雾。"
+ },
+ {
+  "title": "动效 / 网页动效 / 刮刮卡 (Scratch to reveal)",
+  "url": "motion.html#i580",
+  "text": "刮开后露出下面的图案。"
+ },
+ {
+  "title": "动效 / 网页动效 / 滑动卡片 (Swipe cards)",
+  "url": "motion.html#i581",
+  "text": "向左或向右甩出卡片。"
+ },
+ {
+  "title": "动效 / 网页动效 / 翻牌显示（Split-flap） (Split-flap display)",
+  "url": "motion.html#i582",
+  "text": "像车站时刻牌一样逐字翻转更换。"
+ },
+ {
+  "title": "动效 / 网页动效 / FLIP 动画 (FLIP animation)",
+  "url": "motion.html#i583",
+  "text": "筛选后卡片滑动到新的位置重新排列。"
+ },
+ {
+  "title": "动效 / 网页动效 / 液态玻璃 (Liquid glass)",
+  "url": "motion.html#i584",
+  "text": "像水做的透镜一样弯曲背后的画面。"
+ },
+ {
+  "title": "动效 / 网页动效 / 长虹玻璃效果 (Fluted glass)",
+  "url": "motion.html#i585",
+  "text": "透过竖纹玻璃看到晃动的色彩。"
+ },
+ {
+  "title": "动效 / 网页动效 / 液态金属 (Liquid metal)",
+  "url": "motion.html#i586",
+  "text": "反光像熔化的金属一样流动。"
+ },
+ {
+  "title": "动效 / 网页动效 / 焦散 (Caustics)",
+  "url": "motion.html#i587",
+  "text": "水底摇曳的光网。"
+ },
+ {
+  "title": "动效 / 网页动效 / 树影光斑 (Dappled light)",
+  "url": "motion.html#i588",
+  "text": "叶影和阳光在墙上摇曳。"
+ },
+ {
+  "title": "动效 / 网页动效 / 等高线纹理 (Topographic contour lines)",
+  "url": "motion.html#i589",
+  "text": "等高线缓缓变换形状。"
+ },
+ {
+  "title": "动效 / 网页动效 / 半色调 (Halftone)",
+  "url": "motion.html#i590",
+  "text": "用网点的大小呈现画面。"
+ },
+ {
+  "title": "动效 / 网页动效 / CRT 显像管效果 (CRT effect)",
+  "url": "motion.html#i591",
+  "text": "用扫描线和光晕做出老式显像管的感觉。"
+ },
+ {
+  "title": "视频 / 视频生成与渲染 / 2026-12 视频模型四连发选型表",
+  "url": "video.html#i592",
+  "text": "Seedance/Kling/PixVerse/HappyWan 四模型各占一格，按镜头派活：样片先行、改稿不重跑、多参考调度（2026-12 媒体口径，未实测）。"
  }
 ]
