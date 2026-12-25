@@ -2973,5 +2973,10 @@
   "title": "动效 / 动效方法与分类 / Open UI 真实 App 交互录像库（21ar/open-ui）",
   "url": "motion.html#i594",
   "text": "500+ App 的 2,400+ 条真实交互录像配 DESIGN.md 指南：先看界面怎么响应点按/滑动/拖拽，再按指南把模式适配进自己项目，给设计师和 AI Agent 当动效参考（仓库自述，2026-12-23 核）。"
+ },
+ {
+  "title": "方法 / 工具与 Skill / diagram-design",
+  "url": "method.html#i595",
+  "text": "54 种编辑风图型生成自包含 HTML+SVG 图表 Skill，可导入 Mermaid/draw.io/Excalidraw/PlantUML 重绘，含 graphite 等三套皮肤预设。"
  }
 ]
