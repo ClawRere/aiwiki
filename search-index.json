@@ -1,2992 +1,3452 @@
 [
- {
-  "title": "动效 / 网页动效 / 鼠标聚光灯",
-  "url": "motion.html#i0",
-  "text": "鼠标移到卡片上时，一圈柔和的光晕跟随光标在卡片表面移动，离开后消失；深色卡片上效果最明显，常配合边框提亮"
- },
- {
-  "title": "动效 / 网页动效 / 滚动显现",
-  "url": "motion.html#i1",
-  "text": "元素进入视口时从下方浮起并淡入到位，是长页面的标准入场方式"
- },
- {
-  "title": "动效 / 网页动效 / 边缘流光",
-  "url": "motion.html#i2",
-  "text": "卡片边缘有一段彩色光带沿着边框缓慢流动，常用来标记主推套餐、进行中的状态或主按钮"
- },
- {
-  "title": "动效 / 网页动效 / 磁吸按钮",
-  "url": "motion.html#i3",
-  "text": "光标靠近时按钮朝光标方向跟随移动，离开后弹性弹回原位"
- },
- {
-  "title": "动效 / 网页动效 / 滚动叙事",
-  "url": "motion.html#i4",
-  "text": "一个区块滚动到视口顶部后固定住，继续滚动时在同一屏内依次讲完第 1、2、3 步，再恢复页面滚动（讲故事式长页的核心手法）"
- },
- {
-  "title": "动效 / 网页动效 / 3D倾斜",
-  "url": "motion.html#i5",
-  "text": "鼠标在卡片上移动时，卡片朝光标方向倾斜，像拿在手里的实体卡，配合分层浮起和反光更有质感"
- },
- {
-  "title": "动效 / 网页动效 / 文字解码",
-  "url": "motion.html#i6",
-  "text": "标题出现时先显示一串随机字符，然后从左到右逐字“解码”还原成真实文案，常见于极客风、AI 产品、终端风格的标题"
- },
- {
-  "title": "动效 / 网页动效 / 流光扫过",
-  "url": "motion.html#i7",
-  "text": "一条倾斜的光带从左到右扫过徽章或按钮表面，瞬间提升质感"
- },
- {
-  "title": "动效 / 网页动效 / 视差滚动",
-  "url": "motion.html#i8",
-  "text": "页面滚动时，不同图层以不同速度移动，远的慢、近的快，营造纵深感"
- },
- {
-  "title": "动效 / 网页动效 / 数字递增",
-  "url": "motion.html#i9",
-  "text": "数字从 0 快速增长到目标值，停稳时轻微弹跳一下，常用来展示营收、用户数、完成率"
- },
- {
-  "title": "动效 / 网页动效 / 悬停上浮",
-  "url": "motion.html#i10",
-  "text": "鼠标悬停时卡片微微抬起、阴影扩散，移开后复原，是最常用的“可点击”暗示"
- },
- {
-  "title": "动效 / 网页动效 / 打字机效果",
-  "url": "motion.html#i11",
-  "text": "文字像被逐字敲出来一样出现，末尾跟一个闪烁的光标，输完后发送按钮点亮并被按下"
- },
- {
-  "title": "动效 / 网页动效 / 错峰动画",
-  "url": "motion.html#i12",
-  "text": "同一组元素入场时依次出现、一个接一个，像波浪一样排开，引导视线移动"
- },
- {
-  "title": "动效 / 网页动效 / 跑马灯",
-  "url": "motion.html#i13",
-  "text": "一组文字/标志在横条里持续向左移动、首尾无缝循环，充满动感"
- },
- {
-  "title": "动效 / 网页动效 / 弹性动画",
-  "url": "motion.html#i14",
-  "text": "小元素入场时像被弹出来一样，先冲过目标尺寸再回落，轻巧活泼"
- },
- {
-  "title": "动效 / 网页动效 / 缓动效果",
-  "url": "motion.html#i15",
-  "text": "不是某一个动画，而是所有动画共用的“速度曲线”：起步慢、中段快、结束慢，让运动看起来自然"
- },
- {
-  "title": "动效 / 网页动效 / 3D倾斜光影面板",
-  "url": "motion.html#i16",
-  "text": "鼠标在面板上移动时，面板朝光标方向立体倾斜，同时一层高光跟随光标在表面移动、阴影向反方向偏移，像拿在手里的一块实体玻璃板"
- },
- {
-  "title": "动效 / 网页动效 / 流体胶囊形变按钮",
-  "url": "motion.html#i17",
-  "text": "胶囊形按钮（两端全圆角）平时是规整的药丸形状，悬停或点击时边缘像液体一样冒出小气泡、拉伸变形再融合回去，整颗按钮像一滴会呼吸的液体"
- },
- {
-  "title": "动效 / 网页动效 / 共享元素无缝展开",
-  "url": "motion.html#i18",
-  "text": "点击列表里的一张小卡片，它里面的图片（或标题）像长了翅膀一样飞起来、放大，落到详情页的对应位置，整个过程没有闪烁和跳变，感觉像是同一个元素从一处“长”到了另一处"
- },
- {
-  "title": "动效 / 网页动效 / 磁吸游标与滚动码表",
-  "url": "motion.html#i19",
-  "text": "①磁吸游标：一个小圆点（或圆环）始终滞后跟随光标移动，靠近可点击元素时被“吸”过去并放大，像被磁铁吸住；②滚动码表：数字像汽车里程表一样，每一位在自己的窗口里竖向滚动到目标值，个位转十圈才带…"
- },
- {
-  "title": "动效 / 网页动效 / 阻尼弹性抽屉",
-  "url": "motion.html#i20",
-  "text": "点击菜单后，一块面板从屏幕边缘滑入，滑到位时不是生硬刹住，而是像被弹簧拉住一样轻微过冲再回落、稳稳停住；关闭时同样带一点弹性回缩"
- },
- {
-  "title": "动效 / 网页动效 / 动态弥散光晕边框",
-  "url": "motion.html#i21",
-  "text": "卡片边缘有一圈 2px 的彩色光边，颜色沿边框缓慢流动，同时一圈柔和的光晕从边框向外弥散开来，像霓虹灯管蒙了一层雾"
- },
- {
-  "title": "动效 / 网页动效 / 物理弹簧交错流",
-  "url": "motion.html#i22",
-  "text": "一组卡片/列表项入场时不是同时出现，而是像多米诺骨牌一样一个接一个弹出来，每个都带弹簧过冲，先冲过目标尺寸再回落，整组像水流一样依次涌入"
- },
- {
-  "title": "动效 / 网页动效 / 弹性微缩触觉反馈按钮",
-  "url": "motion.html#i23",
-  "text": "手指按下按钮的瞬间，按钮微微缩小、像被按进屏幕里，同时手机轻轻震一下；松开后按钮弹簧般弹回原尺寸，震感与回弹同时发生，按下去的感觉真实可感"
- },
- {
-  "title": "动效 / 网页动效 / 流体高亮",
-  "url": "motion.html#i24",
-  "text": "分类导航圆角底色从当前项滑到目标项，前缘先走、尾部拉长、到位回弹，快速切换可从当前位置接续"
- },
- {
-  "title": "动效 / 网页动效 / 卡片追光",
-  "url": "motion.html#i25",
-  "text": "按指针位置在卡片内生成柔和高光，最近边线最亮；键盘聚焦用静态描边"
- },
- {
-  "title": "动效 / 网页动效 / 错落浮现",
-  "url": "motion.html#i26",
-  "text": "滚入时标题先浮现，条目每隔约 80ms 依次上移淡入；左侧进度标记顺视线走过各项"
- },
- {
-  "title": "动效 / 网页动效 / 原位展开",
-  "url": "motion.html#i27",
-  "text": "卡片从原位置连续扩大为详情，封面/标题/圆角跟随同一过渡；关闭沿原路径返回，恢复滚动位置与焦点，支持 Esc"
- },
- {
-  "title": "动效 / 网页动效 / 一键总览",
-  "url": "motion.html#i28",
-  "text": "四张项目页叠放露边缘，点击总览缩放成两列网格；点缩略页从其位置连续放大至内容区"
- },
- {
-  "title": "动效 / 网页动效 / 透视轮播",
-  "url": "motion.html#i29",
-  "text": "可拖动封面轮播，中间正对、两侧缩小绕纵轴侧转；松手吸附最近一张；选中后黑胶滑出少许，背景随主色换色"
- },
- {
-  "title": "动效 / 网页动效 / 玻璃停靠栏",
-  "url": "motion.html#i30",
-  "text": "底部半透明玻璃工具栏，按鼠标与图标中心距离连续计算放大与抬升，相邻逐级回落；指针停稳显示名称"
- },
- {
-  "title": "动效 / 网页动效 / 玻璃导航展开",
-  "url": "motion.html#i31",
-  "text": "导航从触发按钮下方舒展开，半透明底色+细亮边+适度模糊，菜单与正文大标题错开"
- },
- {
-  "title": "动效 / 网页动效 / 拖动排序",
-  "url": "motion.html#i32",
-  "text": "把手拖动列表项，抓起轻微抬升、其他项平滑让位；支持键盘上下移动"
- },
- {
-  "title": "动效 / 网页动效 / 定价卡选中",
-  "url": "motion.html#i33",
-  "text": "点击套餐卡片水平展开一小段显示权益，边缘扫光+勾选标记弹入；价格和按钮始终可见"
- },
- {
-  "title": "动效 / 网页动效 / 拖动对比",
-  "url": "motion.html#i34",
-  "text": "两版设计叠在同一视口，拖动把手揭开；抓手附近先走、上下两端延后约 0.1 秒，分界线自然弯曲"
- },
- {
-  "title": "动效 / 网页动效 / 九宫格追光联动",
-  "url": "motion.html#i35",
-  "text": "3×3 玻璃卡区，亮点走卡片上边缘和卡缝，到交会处相邻卡映出冷蓝与暖金细边；经过触发点先点亮该卡再触发动作"
- },
- {
-  "title": "动效 / 网页动效 / 滚动收藏画廊",
-  "url": "motion.html#i36",
-  "text": "三列画廊滚动换组，暖白亮点沿卡缝扫过，评分星逐颗弹亮、消息横滑、购物袋角标加一，最后光引到收藏按钮"
- },
- {
-  "title": "动效 / 网页动效 / 路径描字",
-  "url": "motion.html#i37",
-  "text": "手写字标滚入视窗时沿真实笔画轨迹写出，先快后慢；减少动态直接呈现终态"
- },
- {
-  "title": "动效 / 网页动效 / 长按蓄力",
-  "url": "motion.html#i38",
-  "text": "按住从正上方沿圆周填满进度环，满一圈只触发一次\"已解锁\"；中途松开平滑清空"
- },
- {
-  "title": "动效 / 网页动效 / 圆形换肤",
-  "url": "motion.html#i39",
-  "text": "日夜切换从开关中心扩张圆形遮罩，半径覆盖最远角，再卸下旧主题"
- },
- {
-  "title": "动效 / 网页动效 / 贴纸揭角",
-  "url": "motion.html#i40",
-  "text": "拖右下角沿斜折线掀起贴纸，超一半揭开否则回位；点击也能揭开"
- },
- {
-  "title": "动效 / 网页动效 / 像素消散",
-  "url": "motion.html#i41",
-  "text": "移除缩略图时按小方格从一侧沿指针方向逐列松散消失，其他内容随后补位"
- },
- {
-  "title": "动效 / 网页动效 / 上传变形",
-  "url": "motion.html#i42",
-  "text": "上传按钮在原位变成进度胶囊，用真实上传事件更新百分比；成功收窄显示对勾，失败给重试"
- },
- {
-  "title": "动效 / 网页动效 / 字形变宽",
-  "url": "motion.html#i43",
-  "text": "可变字体试样，滑块映射 wdth 轴，同一词从窄体舒展成宽体，字号/基线/中心点固定"
- },
- {
-  "title": "动效 / 网页动效 / 翻页时钟",
-  "url": "motion.html#i44",
-  "text": "机械字牌上下分片，仅翻动变化的那一位，旧字上半片落下、新字下半片接住"
- },
- {
-  "title": "动效 / 网页动效 / 翻面票券",
-  "url": "motion.html#i45",
-  "text": "票券绕纵轴翻转半圈，正面活动信息、背面座位/二维码；读屏只读当前一面"
- },
- {
-  "title": "动效 / 网页动效 / 抽屉菜单",
-  "url": "motion.html#i46",
-  "text": "窄屏左侧抽屉导航，打开时焦点留在菜单内，关闭焦点回按钮、恢复滚动位置"
- },
- {
-  "title": "动效 / 网页动效 / 标签撕除",
-  "url": "motion.html#i47",
-  "text": "点关闭图标标签边角先翘起、沿拖离方向轻转缩小淡出，其他标签补位；可撤销"
- },
- {
-  "title": "动效 / 网页动效 / 轮廓变形",
-  "url": "motion.html#i48",
-  "text": "状态图标从圆角方框收成圆形、内部短线顺势变对勾；用可插值矢量路径"
- },
- {
-  "title": "动效 / 网页动效 / 下拉刷新",
-  "url": "motion.html#i49",
-  "text": "仅列表在顶部时跟随手势，拉过阈值显示\"松手刷新\"，到真实请求结束再收起"
- },
- {
-  "title": "动效 / 网页动效 / 点阵加载",
-  "url": "motion.html#i50",
-  "text": "3×5 圆点从左上到右下依次放大亮起再回落；减少动态显示静态\"加载中\""
- },
- {
-  "title": "动效 / 网页动效 / 折叠列表",
-  "url": "motion.html#i51",
-  "text": "手风琴问答，点击展开、箭头转向；快速切换从当前高度继续"
- },
- {
-  "title": "动效 / 网页动效 / 色板展开",
-  "url": "motion.html#i52",
-  "text": "配色卡叠放露颜色边，点击绕同一角依次扇开；点某张复制色值并显示\"已复制\""
- },
- {
-  "title": "动效 / 网页动效 / 指纹描摹",
-  "url": "motion.html#i53",
-  "text": "指纹弧线从中心向外依次描出，完成后显示对勾；纯界面样例，不读取/存储生物识别数据"
- },
- {
-  "title": "动效 / 网页动效 / 文字擦亮",
-  "url": "motion.html#i54",
-  "text": "窄光束从左到右擦亮标题，底层保持可读；首次入视口播放一次"
- },
- {
-  "title": "动效 / 网页动效 / 雷达扫描",
-  "url": "motion.html#i55",
-  "text": "三圈刻度固定，扫描扇面旋转一圈，扫过目标点位亮起扩散短波纹"
- },
- {
-  "title": "动效 / 网页动效 / 评分连亮",
-  "url": "motion.html#i56",
-  "text": "悬停预览，点击第 N 颗后 1 至 N 颗沿顺序弹亮，约 250ms 内停稳，同步显示分数"
- },
- {
-  "title": "动效 / 网页动效 / 滑动归档",
-  "url": "motion.html#i57",
-  "text": "消息左滑露出\"归档\"，轻滑停在可点击位置，归档后本行退出、其他行补位，显示可撤销提示"
- },
- {
-  "title": "动效 / 网页动效 / 心跳监测",
-  "url": "motion.html#i58",
-  "text": "心率图高亮轨迹从左向右推进，经过波峰短暂亮起、尾迹衰减；常驻清晰数值和单位"
- },
- {
-  "title": "动效 / 网页动效 / 购物袋加一",
-  "url": "motion.html#i59",
-  "text": "添加请求成功后右上角数量徽标抬起、切换新数字并回落；失败显示可再次操作的反馈"
- },
- {
-  "title": "动效 / 网页动效 / 对齐切换",
-  "url": "motion.html#i60",
-  "text": "左对齐与居中切换，选中底片滑到该项，预览各行文字同时移向新锚点"
- },
- {
-  "title": "动效 / 网页动效 / 缓动 Easing",
-  "url": "motion.html#i97",
-  "text": "网页动效 · 手感：先认名，再找做法。"
- },
- {
-  "title": "动效 / 网页动效 / 弹簧 Spring",
-  "url": "motion.html#i98",
-  "text": "网页动效 · 手感：先认名，再找做法。"
- },
- {
-  "title": "动效 / 网页动效 / 基础款 Fade · Slide · Scale",
-  "url": "motion.html#i99",
-  "text": "网页动效 · 首屏入场：先认名，再找做法。"
- },
- {
-  "title": "动效 / 网页动效 / 按行显现 Line reveal",
-  "url": "motion.html#i100",
-  "text": "网页动效 · 首屏入场：先认名，再找做法。"
- },
- {
-  "title": "动效 / 网页动效 / 交错出现 Stagger",
-  "url": "motion.html#i101",
-  "text": "网页动效 · 首屏入场：先认名，再找做法。"
- },
- {
-  "title": "动效 / 网页动效 / 模糊显现 Blur reveal",
-  "url": "motion.html#i102",
-  "text": "网页动效 · 首屏入场：先认名，再找做法。"
- },
- {
-  "title": "动效 / 网页动效 / 揭示 Reveal",
-  "url": "motion.html#i103",
-  "text": "网页动效 · 首屏入场：先认名，再找做法。"
- },
- {
-  "title": "动效 / 网页动效 / 流光文字 Text shimmer",
-  "url": "motion.html#i104",
-  "text": "网页动效 · 首屏入场：先认名，再找做法。"
- },
- {
-  "title": "动效 / 网页动效 / 按字符显现 Character reveal",
-  "url": "motion.html#i105",
-  "text": "网页动效 · 首屏文字：先认名，再找做法。"
- },
- {
-  "title": "动效 / 网页动效 / 乱码解码 Scramble text",
-  "url": "motion.html#i106",
-  "text": "网页动效 · 首屏文字：先认名，再找做法。"
- },
- {
-  "title": "动效 / 网页动效 / 文字变形 Text morphing",
-  "url": "motion.html#i107",
-  "text": "网页动效 · 首屏文字：先认名，再找做法。"
- },
- {
-  "title": "动效 / 网页动效 / 打字机 Typewriter",
-  "url": "motion.html#i108",
-  "text": "网页动效 · 首屏文字：先认名，再找做法。"
- },
- {
-  "title": "动效 / 网页动效 / 平滑滚动 Smooth scroll",
-  "url": "motion.html#i109",
-  "text": "网页动效 · 开始滚动：先认名，再找做法。"
- },
- {
-  "title": "动效 / 网页动效 / 滚动触发 / 跟着滚动走 Scroll-triggered / Scroll-linked",
-  "url": "motion.html#i110",
-  "text": "网页动效 · 开始滚动：先认名，再找做法。"
- },
- {
-  "title": "动效 / 网页动效 / 视差 Parallax",
-  "url": "motion.html#i111",
-  "text": "网页动效 · 开始滚动：先认名，再找做法。"
- },
- {
-  "title": "动效 / 网页动效 / 固定式滚动叙事 Sticky scrollytelling",
-  "url": "motion.html#i112",
-  "text": "网页动效 · 做工：先认名，再找做法。"
- },
- {
-  "title": "动效 / 网页动效 / 滚动缩放 Scroll zoom",
-  "url": "motion.html#i113",
-  "text": "网页动效 · 做工：先认名，再找做法。"
- },
- {
-  "title": "动效 / 网页动效 / 图片序列 Image sequence",
-  "url": "motion.html#i114",
-  "text": "网页动效 · 做工：先认名，再找做法。"
- },
- {
-  "title": "动效 / 网页动效 / 横向滚动 Horizontal scroll",
-  "url": "motion.html#i115",
-  "text": "网页动效 · 版本和评价：先认名，再找做法。"
- },
- {
-  "title": "动效 / 网页动效 / 滚动吸附 Scroll snap",
-  "url": "motion.html#i116",
-  "text": "网页动效 · 版本和评价：先认名，再找做法。"
- },
- {
-  "title": "动效 / 网页动效 / 跑马灯 Marquee",
-  "url": "motion.html#i117",
-  "text": "网页动效 · 版本和评价：先认名，再找做法。"
- },
- {
-  "title": "动效 / 网页动效 / 滚动淡入 (Fade-in on scroll)",
-  "url": "motion.html#i209",
-  "text": "滚动时，标题、卡片和正文进入视口后依次上移、淡入到位。"
- },
- {
-  "title": "动效 / 网页动效 / 吸顶导航 (Sticky header)",
-  "url": "motion.html#i210",
-  "text": "公告条滚出画面，下方导航停在顶端，正文在其下继续滚动。"
- },
- {
-  "title": "动效 / 网页动效 / 滚动固定 (Pinning)",
-  "url": "motion.html#i211",
-  "text": "深蓝区块占满视口后固定，继续滚动依次展示 1→2→3，再恢复页面滚动。"
- },
- {
-  "title": "动效 / 网页动效 / 横向滚动 (Horizontal scroll)",
-  "url": "motion.html#i212",
-  "text": "页面向下滚动时区块保持固定，四张编号作品卡片向左移动。"
- },
- {
-  "title": "动效 / 网页动效 / 滚动吸附 (Scroll snap)",
-  "url": "motion.html#i213",
-  "text": "小幅滚动后页面自动补足距离，使下一节顶部对齐视口。"
- },
- {
-  "title": "动效 / 网页动效 / 滚动进度条 (Scroll progress bar)",
-  "url": "motion.html#i214",
-  "text": "随着文章向下滚动，顶部线条从左向右延长，到页尾时填满。"
- },
- {
-  "title": "动效 / 网页动效 / 荧光笔动画 (Highlighter animation)",
-  "url": "motion.html#i215",
-  "text": "文案进入视口后，黄色笔画从左向右覆盖关键词下半部。"
- },
- {
-  "title": "动效 / 网页动效 / 悬停抬升 (Hover lift)",
-  "url": "motion.html#i216",
-  "text": "光标下的卡片微微抬起、阴影扩散，移开后复原。"
- },
- {
-  "title": "动效 / 网页动效 / 悬停图片缩放 (Image zoom on hover)",
-  "url": "motion.html#i217",
-  "text": "光标下的图片缓慢放大，边框不变，移开后缩回。"
- },
- {
-  "title": "动效 / 网页动效 / 光标跟随 (Cursor follower)",
-  "url": "motion.html#i218",
-  "text": "光标移动时，橙色圆圈在后方跟随。"
- },
- {
-  "title": "动效 / 网页动效 / 波纹效果 (Ripple effect)",
-  "url": "motion.html#i219",
-  "text": "每次点击后白色圆圈从点击点扩散并填满按钮，再逐渐消失。"
- },
- {
-  "title": "动效 / 网页动效 / 下划线动画 (Underline animation)",
-  "url": "motion.html#i220",
-  "text": "光标下的链接出现橙色下划线，移开后向右缩短消失。"
- },
- {
-  "title": "动效 / 网页动效 / 前后对比滑块 (Before/after slider)",
-  "url": "motion.html#i221",
-  "text": "左右拖动分界线，改变灰色原图和彩色效果图的可见比例。"
- },
- {
-  "title": "动效 / 网页动效 / 离站提示弹窗 (Exit-intent popup)",
-  "url": "motion.html#i222",
-  "text": "光标向标签页或关闭按钮移动并越过页顶时，背景变暗，出现“稍等”弹窗，点击 × 关闭。"
- },
- {
-  "title": "动效 / 网页动效 / 预加载画面 (Preloader)",
-  "url": "motion.html#i223",
-  "text": "深蓝画面中的数字从 0% 增至 100%，随后画面升起，下方页面淡入。"
- },
- {
-  "title": "动效 / 网页动效 / 懒加载 (Lazy loading)",
-  "url": "motion.html#i224",
-  "text": "灰色占位进入视口后出现加载指示器，图片加载完成后淡入，首行从一开始就已加载。"
- },
- {
-  "title": "动效 / 网页动效 / 无限滚动 (Infinite scroll)",
-  "url": "motion.html#i225",
-  "text": "滚动至列表末尾后出现加载指示器，再追加三条内容以继续阅读。"
- },
- {
-  "title": "动效 / 网页动效 / 页面转场 (Page transition)",
-  "url": "motion.html#i226",
-  "text": "点击作品卡片后橙色面板从左侧扫入，URL 改变，面板从右侧退出并露出详情页，返回时同样过渡。"
- },
- {
-  "title": "动效 / 网页动效 / 平滑滚动 (Smooth scroll)",
-  "url": "motion.html#i227",
-  "text": "点击“价格”后页面平滑下移至价格区，右下角箭头可平滑返回顶部。"
- },
- {
-  "title": "动效 / 网页动效 / 动态渐变 (Animated gradient)",
-  "url": "motion.html#i228",
-  "text": "标题后方柔和的橙、浅橙、蓝、浅蓝色块绕圈漂移，相互融合。"
- },
- {
-  "title": "动效 / 网页动效 / 悬浮动画 (Floating animation)",
-  "url": "motion.html#i229",
-  "text": "标题旁的手机、爱心角标和评分标签轻轻浮动，手机下的阴影同步伸缩。"
- },
- {
-  "title": "动效 / 网页动效 / 节日光绘贺卡",
-  "url": "motion.html#i254",
-  "text": "Canvas 粒子光绘生成高清贺卡，10 种主题，离线单文件。"
- },
- {
-  "title": "动效 / 网页动效 / 滚动动效仓库选型",
-  "url": "motion.html#i255",
-  "text": "没有一个仓库叫 scroll-motion：GSAP skills 与 react-scroll-motion 二选一。"
- },
- {
-  "title": "动效 / 动效组件 / 模态对话框 (Modal dialog)",
-  "url": "motion.html#i185",
-  "text": "点击“打开”后背景变暗，小窗口放大到中央；点击 × 关闭。"
- },
- {
-  "title": "动效 / 动效组件 / 抽屉面板 (Drawer (Off-canvas))",
-  "url": "motion.html#i186",
-  "text": "点击“菜单”后高面板从左侧滑入，点击外部后滑回。"
- },
- {
-  "title": "动效 / 动效组件 / 底部面板 (Bottom sheet)",
-  "url": "motion.html#i187",
-  "text": "手指点击“查看详情”，面板从底部升起，下拖手柄关闭。"
- },
- {
-  "title": "动效 / 动效组件 / 折叠面板 (Accordion)",
-  "url": "motion.html#i188",
-  "text": "点击第一个标题展开内容，下方条目被推开；再次点击收起。"
- },
- {
-  "title": "动效 / 动效组件 / 下拉选择框 (Dropdown (select))",
-  "url": "motion.html#i189",
-  "text": "点击字段后下方出现四个选项，选择“名古屋”后列表收起并填入字段。"
- },
- {
-  "title": "动效 / 动效组件 / 文字提示 (Tooltip)",
-  "url": "motion.html#i190",
-  "text": "悬停问号图标时，上方黑色气泡显示简短说明；移开后消失。"
- },
- {
-  "title": "动效 / 动效组件 / 气泡卡片 (Popover)",
-  "url": "motion.html#i191",
-  "text": "点击“详情”后右侧出现带指示角的白色面板，点击内部“确定”关闭。"
- },
- {
-  "title": "动效 / 动效组件 / 轻提示 (Toast notification)",
-  "url": "motion.html#i192",
-  "text": "点击“保存”后，黑色通知滑入右下角，稍后自行滑出。"
- },
- {
-  "title": "动效 / 动效组件 / 选项卡 (Tabs)",
-  "url": "motion.html#i193",
-  "text": "依次点击概览、价格、评价，蓝色下划线滑动，下方内容切换。"
- },
- {
-  "title": "动效 / 动效组件 / 轮播图 (Carousel)",
-  "url": "motion.html#i194",
-  "text": "每次点击右箭头，三张图片组成的横排向左移动一格，下方圆点同步切换。"
- },
- {
-  "title": "动效 / 动效组件 / 切换开关 (Toggle switch)",
-  "url": "motion.html#i195",
-  "text": "前三行设置中的前两个开关依次开启，再依次关闭。"
- },
- {
-  "title": "动效 / 动效组件 / 分段选择器 (Segmented control)",
-  "url": "motion.html#i196",
-  "text": "点击日、周、月，蓝色高亮滑动，下方柱状图高度变化。"
- },
- {
-  "title": "动效 / 动效组件 / 筛选标签 (Filter chips)",
-  "url": "motion.html#i197",
-  "text": "点击“新品”和“免费”标签后出现勾号并变蓝，不匹配的卡片淡出。"
- },
- {
-  "title": "动效 / 动效组件 / 范围滑块 (Range slider)",
-  "url": "motion.html#i198",
-  "text": "左右滑块向中间移动以缩小价格范围，然后回到原位。"
- },
- {
-  "title": "动效 / 动效组件 / 数字步进器 (Stepper (+/−))",
-  "url": "motion.html#i199",
-  "text": "点击加号三次，数字从 1 变为 4；点击减号三次，回到 1。"
- },
- {
-  "title": "动效 / 动效组件 / 分页 (Pagination)",
-  "url": "motion.html#i200",
-  "text": "依次点击第 2、3 页，蓝色圆圈移动，上方列表切换，最后回到第 1 页。"
- },
- {
-  "title": "动效 / 动效组件 / 汉堡菜单 (Hamburger menu)",
-  "url": "motion.html#i201",
-  "text": "点击页头三线图标后变为 ×，下方展开菜单；再次点击关闭。"
- },
- {
-  "title": "动效 / 动效组件 / 面包屑导航 (Breadcrumbs)",
-  "url": "motion.html#i202",
-  "text": "点击面包屑中的“课程”返回列表，再点击卡片进入详情。"
- },
- {
-  "title": "动效 / 动效组件 / 大型下拉菜单 (Mega menu)",
-  "url": "motion.html#i203",
-  "text": "悬停“产品”出现全宽分组面板，移开后关闭。"
- },
- {
-  "title": "动效 / 动效组件 / 步骤指示器 (Step indicator)",
-  "url": "motion.html#i204",
-  "text": "每次点击“下一步”，四个圆点中的下一个被选中，蓝色连接线延长。"
- },
- {
-  "title": "动效 / 动效组件 / 骨架屏 (Skeleton screen)",
-  "url": "motion.html#i205",
-  "text": "点击“重新加载”后列表变为同形状的灰块，扫光经过，加载结束后恢复内容。"
- },
- {
-  "title": "动效 / 动效组件 / 加载指示器 (Spinner)",
-  "url": "motion.html#i206",
-  "text": "点击“发送”后卡片蒙上白色，中央蓝色弧线旋转，完成后变为勾号并消失。"
- },
- {
-  "title": "动效 / 动效组件 / 角标 (Badge)",
-  "url": "motion.html#i207",
-  "text": "每次收到通知，铃铛上的蓝色角标依次显示 1、2、3，点击铃铛清除。"
- },
- {
-  "title": "动效 / 动效组件 / 空状态 (Empty state)",
-  "url": "motion.html#i208",
-  "text": "删除两条列表项后，显示空盒子插画、“暂无内容”和添加按钮。"
- },
- {
-  "title": "动效 / 动效组件 / Lottie 动效格式",
-  "url": "motion.html#i256",
-  "text": "AE 动画导出 JSON，各端原生渲染，又轻又能缩放。"
- },
- {
-  "title": "动效 / 微交互 / 明暗条",
-  "url": "motion.html#i61",
-  "text": "三条竖条依次点亮/变暗"
- },
- {
-  "title": "动效 / 微交互 / 花瓣开关",
-  "url": "motion.html#i62",
-  "text": "花瓣依次绽开/收起的开关"
- },
- {
-  "title": "动效 / 微交互 / 磁吸网格",
-  "url": "motion.html#i63",
-  "text": "九宫格子被指针吸住偏移"
- },
- {
-  "title": "动效 / 微交互 / 扇形卡片",
-  "url": "motion.html#i64",
-  "text": "卡片扇形展开"
- },
- {
-  "title": "动效 / 微交互 / 黏性导航",
-  "url": "motion.html#i65",
-  "text": "胶囊导航跟手滑动"
- },
- {
-  "title": "动效 / 微交互 / 方块呼吸",
-  "url": "motion.html#i66",
-  "text": "四方块依次明暗呼吸"
- },
- {
-  "title": "动效 / 微交互 / 弹性开关",
-  "url": "motion.html#i67",
-  "text": "开关钮弹性滑过"
- },
- {
-  "title": "动效 / 微交互 / 液滴融合",
-  "url": "motion.html#i68",
-  "text": "两滴液体靠近融成一滴"
- },
- {
-  "title": "动效 / 微交互 / 纸飞机发送",
-  "url": "motion.html#i69",
-  "text": "纸飞机沿弧线飞走"
- },
- {
-  "title": "动效 / 微交互 / 分档旋钮",
-  "url": "motion.html#i70",
-  "text": "旋钮带刻度感逐档转动"
- },
- {
-  "title": "动效 / 微交互 / 骨牌传动",
-  "url": "motion.html#i71",
-  "text": "斜条依次倒下传导"
- },
- {
-  "title": "动效 / 微交互 / 卵石评分",
-  "url": "motion.html#i72",
-  "text": "五颗圆点依次点亮评 5/5"
- },
- {
-  "title": "动效 / 微交互 / 软糖弹块",
-  "url": "motion.html#i73",
-  "text": "方块像软糖一样被压扁弹起"
- },
- {
-  "title": "动效 / 微交互 / 滑动确认",
-  "url": "motion.html#i74",
-  "text": "滑块滑到头确认"
- },
- {
-  "title": "动效 / 微交互 / 收藏书签",
-  "url": "motion.html#i75",
-  "text": "书签翻折落下"
- },
- {
-  "title": "动效 / 微交互 / 景深卡组",
-  "url": "motion.html#i76",
-  "text": "卡片前后错开带景深"
- },
- {
-  "title": "动效 / 微交互 / 菜单变形",
-  "url": "motion.html#i77",
-  "text": "三线变 ×，菜单展开"
- },
- {
-  "title": "动效 / 微交互 / 弹力弦",
-  "url": "motion.html#i78",
-  "text": "横线被拨动后震荡"
- },
- {
-  "title": "动效 / 微交互 / 触点涟漪",
-  "url": "motion.html#i79",
-  "text": "点击处涟漪扩散"
- },
- {
-  "title": "动效 / 微交互 / 游动页码",
-  "url": "motion.html#i80",
-  "text": "圆点指示器游动切换页码"
- },
- {
-  "title": "动效 / 微交互 / 下载圆环",
-  "url": "motion.html#i81",
-  "text": "圆环进度 + 完成变勾"
- },
- {
-  "title": "动效 / 微交互 / 图表页签",
-  "url": "motion.html#i82",
-  "text": "D/W/M/Y 切换柱状图升降"
- },
- {
-  "title": "动效 / 微交互 / 消息铃铛",
-  "url": "motion.html#i83",
-  "text": "铃铛摇摆、角标 1 弹出"
- },
- {
-  "title": "动效 / 微交互 / 墨滴开关",
-  "url": "motion.html#i84",
-  "text": "墨滴晕开切换状态"
- },
- {
-  "title": "动效 / 微交互 / 翘板开关",
-  "url": "motion.html#i85",
-  "text": "跷跷板式两端翘起"
- },
- {
-  "title": "动效 / 微交互 / 波形拖头",
-  "url": "motion.html#i86",
-  "text": "音频波形上拖动播放头"
- },
- {
-  "title": "动效 / 微交互 / 回弹播放",
-  "url": "motion.html#i87",
-  "text": "播放/暂停键弹性切换"
- },
- {
-  "title": "动效 / 微交互 / 弹性搜索",
-  "url": "motion.html#i88",
-  "text": "搜索框弹性展开"
- },
- {
-  "title": "动效 / 微交互 / 数字滚轮",
-  "url": "motion.html#i89",
-  "text": "数字滚动增减（19，−/+）"
- },
- {
-  "title": "动效 / 微交互 / 潮汐进度",
-  "url": "motion.html#i90",
-  "text": "圆形里水位涨到 18%"
- },
- {
-  "title": "动效 / 微交互 / 半影弧",
-  "url": "motion.html#i91",
-  "text": "半圆弧光扫过"
- },
- {
-  "title": "动效 / 微交互 / 磁场点阵",
-  "url": "motion.html#i92",
-  "text": "点阵被指针吸出波纹"
- },
- {
-  "title": "动效 / 微交互 / 勾选清单",
-  "url": "motion.html#i93",
-  "text": "三行清单逐项打勾"
- },
- {
-  "title": "动效 / 微交互 / 翻转硬币",
-  "url": "motion.html#i94",
-  "text": "硬币 3D 翻转"
- },
- {
-  "title": "动效 / 微交互 / 环形菜单",
-  "url": "motion.html#i95",
-  "text": "菜单项环形散开"
- },
- {
-  "title": "动效 / 微交互 / 轨道光点",
-  "url": "motion.html#i96",
-  "text": "光点沿轨道运行"
- },
- {
-  "title": "动效 / 微交互 / 开屏动画",
-  "url": "motion.html#i118",
-  "text": "App 微交互 · 打开 App：天天在用的小动作。"
- },
- {
-  "title": "动效 / 微交互 / 大标题折叠",
-  "url": "motion.html#i119",
-  "text": "App 微交互 · 打开 App：天天在用的小动作。"
- },
- {
-  "title": "动效 / 微交互 / 橡皮筋回弹",
-  "url": "motion.html#i120",
-  "text": "App 微交互 · 打开 App：天天在用的小动作。"
- },
- {
-  "title": "动效 / 微交互 / 下拉刷新 / 上拉加载",
-  "url": "motion.html#i121",
-  "text": "App 微交互 · 打开 App：天天在用的小动作。"
- },
- {
-  "title": "动效 / 微交互 / 下拉二楼",
-  "url": "motion.html#i122",
-  "text": "App 微交互 · 打开 App：天天在用的小动作。"
- },
- {
-  "title": "动效 / 微交互 / 双击点赞",
-  "url": "motion.html#i123",
-  "text": "App 微交互 · 首页晒单：天天在用的小动作。"
- },
- {
-  "title": "动效 / 微交互 / 长按菜单",
-  "url": "motion.html#i124",
-  "text": "App 微交互 · 首页晒单：天天在用的小动作。"
- },
- {
-  "title": "动效 / 微交互 / 吸边悬浮球",
-  "url": "motion.html#i125",
-  "text": "App 微交互 · 首页晒单：天天在用的小动作。"
- },
- {
-  "title": "动效 / 微交互 / 导航栏渐变",
-  "url": "motion.html#i126",
-  "text": "App 微交互 · 商品详情：天天在用的小动作。"
- },
- {
-  "title": "动效 / 微交互 / 吸顶",
-  "url": "motion.html#i127",
-  "text": "App 微交互 · 商品详情：天天在用的小动作。"
- },
- {
-  "title": "动效 / 微交互 / 下拉放大头图",
-  "url": "motion.html#i128",
-  "text": "App 微交互 · 商品详情：天天在用的小动作。"
- },
- {
-  "title": "动效 / 微交互 / 陀螺仪视差",
-  "url": "motion.html#i129",
-  "text": "App 微交互 · 商品详情：天天在用的小动作。"
- },
- {
-  "title": "动效 / 微交互 / 双指缩放",
-  "url": "motion.html#i130",
-  "text": "App 微交互 · 看大图：天天在用的小动作。"
- },
- {
-  "title": "动效 / 微交互 / 下滑关闭",
-  "url": "motion.html#i131",
-  "text": "App 微交互 · 看大图：天天在用的小动作。"
- },
- {
-  "title": "动效 / 微交互 / 半屏弹层",
-  "url": "motion.html#i132",
-  "text": "App 微交互 · 加购和返回：天天在用的小动作。"
- },
- {
-  "title": "动效 / 微交互 / 飞入购物车",
-  "url": "motion.html#i133",
-  "text": "App 微交互 · 加购和返回：天天在用的小动作。"
- },
- {
-  "title": "动效 / 微交互 / 侧滑返回",
-  "url": "motion.html#i134",
-  "text": "App 微交互 · 加购和返回：天天在用的小动作。"
- },
- {
-  "title": "动效 / 微交互 / 滑动卡片",
-  "url": "motion.html#i135",
-  "text": "App 微交互 · 挑配色和分类：天天在用的小动作。"
- },
- {
-  "title": "动效 / 微交互 / 分类联动",
-  "url": "motion.html#i136",
-  "text": "App 微交互 · 挑配色和分类：天天在用的小动作。"
- },
- {
-  "title": "动效 / 微交互 / 拖拽排序",
-  "url": "motion.html#i137",
-  "text": "App 微交互 · 我的：天天在用的小动作。"
- },
- {
-  "title": "动效 / 微交互 / 左滑操作",
-  "url": "motion.html#i138",
-  "text": "App 微交互 · 购物袋到付款：天天在用的小动作。"
- },
- {
-  "title": "动效 / 微交互 / 键盘顶起",
-  "url": "motion.html#i139",
-  "text": "App 微交互 · 购物袋到付款：天天在用的小动作。"
- },
- {
-  "title": "动效 / 微交互 / 动态提示胶囊",
-  "url": "motion.html#i140",
-  "text": "App 微交互 · 购物袋到付款：天天在用的小动作。"
- },
- {
-  "title": "动效 / PPT动效 / 弹性入场 (Pop-in)",
-  "url": "motion.html#i141",
-  "text": "应用图标弹跳着出现，通知角标稍后弹出。"
- },
- {
-  "title": "动效 / PPT动效 / 交错入场 (Stagger)",
-  "url": "motion.html#i142",
-  "text": "柱状图从左到右依次升起，每根柱子略有延迟。"
- },
- {
-  "title": "动效 / PPT动效 / 放射迸发 (Burst)",
-  "url": "motion.html#i143",
-  "text": "点赞爱心点亮的同时，周围的圆环、线条和粒子向外迸发。"
- },
- {
-  "title": "动效 / PPT动效 / 描边动画 (Line draw)",
-  "url": "motion.html#i144",
-  "text": "图表曲线逐渐绘出，然后从起点开始擦除。"
- },
- {
-  "title": "动效 / PPT动效 / 蒙版揭示 (Mask reveal)",
-  "url": "motion.html#i145",
-  "text": "标题从一条细线标记的不可见边缘后方滑出。"
- },
- {
-  "title": "动效 / PPT动效 / 动态文字 (Kinetic typography)",
-  "url": "motion.html#i146",
-  "text": "词语随含义而变化：拉伸、弹跳、旋转或重重落下。"
- },
- {
-  "title": "动效 / PPT动效 / 过冲 (Overshoot)",
-  "url": "motion.html#i147",
-  "text": "仪表指针越过目标位置，回摆后稳定下来。"
- },
- {
-  "title": "动效 / PPT动效 / 挤压与拉伸 (Squash & stretch)",
-  "url": "motion.html#i148",
-  "text": "弹跳角色在落地时压扁，在起跳时拉长。"
- },
- {
-  "title": "动效 / PPT动效 / 形状变形 (Shape morph)",
-  "url": "motion.html#i149",
-  "text": "形状在圆形、方形、星形和爱心之间平滑变化，颜色也随之改变。"
- },
- {
-  "title": "动效 / PPT动效 / 液态动效 (Liquid motion)",
-  "url": "motion.html#i150",
-  "text": "液团拉伸、分裂成液滴，再重新融合。"
- },
- {
-  "title": "动效 / PPT动效 / 运动拖尾 (Motion trail)",
-  "url": "motion.html#i151",
-  "text": "小球沿八字形移动，身后留下逐渐消失的残影。"
- },
- {
-  "title": "动效 / PPT动效 / 粒子效果 (Particles)",
-  "url": "motion.html#i152",
-  "text": "粒子持续从发射器喷出，扩散后落下。"
- },
- {
-  "title": "动效 / PPT动效 / 蒙版转场 (Mask transition)",
-  "url": "motion.html#i153",
-  "text": "圆形或星形窗口展开，露出其中的下一场景。"
- },
- {
-  "title": "动效 / PPT动效 / 图形转场 (Shape transition)",
-  "url": "motion.html#i154",
-  "text": "彩色色带扫过并覆盖画面，离开后露出下一场景。"
- },
- {
-  "title": "动效 / PPT动效 / 液态转场 (Liquid transition)",
-  "url": "motion.html#i155",
-  "text": "颜料般的液体从上方流下，覆盖画面后成为下一场景。"
- },
- {
-  "title": "动效 / PPT动效 / 穿越缩放 (Zoom through)",
-  "url": "motion.html#i156",
-  "text": "镜头推入字母 O 的孔洞，从另一侧进入下一场景。"
- },
- {
-  "title": "动效 / PPT动效 / 翻转 (Flip)",
-  "url": "motion.html#i157",
-  "text": "卡片绕垂直轴翻转，显示另一面。"
- },
- {
-  "title": "动效 / PPT动效 / 扫光 (Light sweep)",
-  "url": "motion.html#i158",
-  "text": "一条倾斜光带扫过标志徽章的表面。"
- },
- {
-  "title": "动效 / PPT动效 / 故障效果 (Glitch)",
-  "url": "motion.html#i159",
-  "text": "文字切片横向错位、颜色分离并出现短条纹，没有亮度闪烁。"
- },
- {
-  "title": "动效 / PPT动效 / 冲击震动 (Impact shake)",
-  "url": "motion.html#i160",
-  "text": "沉重的标题牌落下，整幅画面随撞击震动。"
- },
- {
-  "title": "动效 / PPT动效 / MG 风格库 mg-styles-15",
-  "url": "motion.html#i257",
-  "text": "15 种 MG 动效风格，每种 10 秒成片，提示词+源码公开。"
- },
- {
-  "title": "图片 / 影调与光线 / 逆光 (Backlighting)",
-  "url": "image.html#i230",
-  "text": "太阳移到人物头后，轮廓边缘亮起，暖色薄雾覆盖画面，人物正面变暗。"
- },
- {
-  "title": "图片 / 影调与光线 / 轮廓光 (Rim light)",
-  "url": "image.html#i231",
-  "text": "环境变暗，人物左右后方的灯照亮头肩边缘，右下角平面图显示灯位。"
- },
- {
-  "title": "图片 / 影调与光线 / 剪影 (Silhouette)",
-  "url": "image.html#i232",
-  "text": "曝光以明亮暮色天空为准，人物、建筑、灯和树变为无细节的黑色轮廓。"
- },
- {
-  "title": "图片 / 影调与光线 / 分割光 (Split lighting)",
-  "url": "image.html#i233",
-  "text": "灯从前侧 20° 移至正侧 90°，脸部阴影由月牙形变为半脸。"
- },
- {
-  "title": "图片 / 影调与光线 / 伦勃朗光 (Rembrandt lighting)",
-  "url": "image.html#i234",
-  "text": "侧上方灯光亮起，脸部一侧进入阴影，仅暗侧脸颊保留倒三角亮区。"
- },
- {
-  "title": "图片 / 影调与光线 / 蝴蝶光 (Butterfly lighting)",
-  "url": "image.html#i235",
-  "text": "正前高位灯亮起，脸部两侧照明均匀，下巴下方保留小而对称的阴影。"
- },
- {
-  "title": "图片 / 影调与光线 / 黄金时刻 (Golden hour)",
-  "url": "image.html#i236",
-  "text": "太阳降至地平线上方，天地转暖橙，人物左侧被照亮，树和灯的影子向右延长。"
- },
- {
-  "title": "图片 / 影调与光线 / 蓝调时刻 (Blue hour)",
-  "url": "image.html#i237",
-  "text": "太阳落山后天空渐变为深蓝，窗户和路灯亮起琥珀色，人物呈深蓝轮廓。"
- },
- {
-  "title": "图片 / 影调与光线 / 散景 (Bokeh)",
-  "url": "image.html#i238",
-  "text": "光圈增大，人物保持清晰，建筑变柔，远处灯光化为浅色大光斑。"
- },
- {
-  "title": "图片 / 影调与光线 / 移轴效果 (Tilt-shift)",
-  "url": "image.html#i239",
-  "text": "街景上下两端变模糊，仅中间道路、汽车和小人保持清晰，像模型世界。"
- },
- {
-  "title": "图片 / 影调与光线 / 长曝光 (Long exposure)",
-  "url": "image.html#i240",
-  "text": "街道进入夜色，汽车几乎消失，车尾拖出红色光轨，对向车道出现白色和琥珀色光轨。"
- },
- {
-  "title": "图片 / 影调与光线 / 追随拍摄 (Panning shot)",
-  "url": "image.html#i241",
-  "text": "相机跟随汽车，车身保持在中央且清晰，背景建筑、树木和灯光横向模糊。"
- },
- {
-  "title": "图片 / 影调与光线 / 镜头光晕 (Lens flare)",
-  "url": "image.html#i242",
-  "text": "太阳从建筑后露出，周围出现光芒，光点、六边形和圆环穿过画面中心延伸到另一侧。"
- },
- {
-  "title": "图片 / 影调与光线 / 鱼眼镜头 (Fisheye lens)",
-  "url": "image.html#i243",
-  "text": "街景中心凸起，建筑垂线和道路线条向外弯曲，边角位置不变。"
- },
- {
-  "title": "图片 / 影调与光线 / 色差 (Chromatic aberration)",
-  "url": "image.html#i244",
-  "text": "街景拆为红绿蓝三层，以略有差异的尺寸重叠，主体边缘出现红青条纹，靠两侧更强。"
- },
- {
-  "title": "图片 / 影调与光线 / 暗角 (Vignette)",
-  "url": "image.html#i245",
-  "text": "画面从四角渐渐变暗，中央人物和道路仍然明亮。"
- },
- {
-  "title": "图片 / 影调与光线 / 高调摄影 (High-key)",
-  "url": "image.html#i246",
-  "text": "风景和人物变为接近白色的浅色调，阴影很弱，直方图峰值移向右侧。"
- },
- {
-  "title": "图片 / 影调与光线 / 低调摄影 (Low-key)",
-  "url": "image.html#i247",
-  "text": "画面大部分变暗，太阳消失，半身像仅右侧边缘被照亮，直方图峰值移向左侧。"
- },
- {
-  "title": "图片 / 影调与光线 / 黑白摄影 (Black and white)",
-  "url": "image.html#i248",
-  "text": "同一风景逐渐褪色，阳光和人物变为灰阶，形状仅通过亮度呈现。"
- },
- {
-  "title": "图片 / 影调与光线 / 双色调 (Duotone)",
-  "url": "image.html#i249",
-  "text": "同一风景的颜色被替换为两种颜色，暗部靛蓝、亮部粉色。"
- },
- {
-  "title": "图片 / 影调与光线 / 青橙色调 (Teal and orange)",
-  "url": "image.html#i250",
-  "text": "天空、山丘、地面和阴影人物变青，人物受光边缘与太阳变橙，形成互补对比。"
- },
- {
-  "title": "图片 / 影调与光线 / 胶片颗粒 (Film grain)",
-  "url": "image.html#i251",
-  "text": "同一风景上出现细颗粒，色彩略向暖奶油色偏移。"
- },
- {
-  "title": "图片 / 影调与光线 / 漏光 (Light leak)",
-  "url": "image.html#i252",
-  "text": "画面右边缘渗入缓慢晃动的光带，内部淡黄、边缘偏红。"
- },
- {
-  "title": "图片 / 影调与光线 / 双重曝光 (Double exposure)",
-  "url": "image.html#i253",
-  "text": "背景变白，缩小的山丘、房屋、树木和太阳风景出现在半身像轮廓内部。"
- },
- {
-  "title": "图片 / 图片风格与处理 / papercraft 纸艺风",
-  "url": "image.html#i258",
-  "text": "哑光纸面、剪切边缘、层叠拼贴的立体纸模型风格。"
- },
- {
-  "title": "图片 / 图片风格与处理 / rembg AI 抠图",
-  "url": "image.html#i259",
-  "text": "本地一行命令出透明底 PNG，封面抠主体、贴纸风配图。"
- },
- {
-  "title": "图片 / 图片风格与处理 / PixelFX 像素特效库",
-  "url": "image.html#i260",
-  "text": "22 类 244 个像素特效代码，复古游戏味。"
- },
- {
-  "title": "图片 / 图片风格与处理 / Pixel Search 像素素材",
-  "url": "image.html#i261",
-  "text": "可商用像素风素材搜索，与 PixelFX 搭配用。"
- },
- {
-  "title": "图片 / 图片风格与处理 / App 图标生成 skill",
-  "url": "image.html#i262",
-  "text": "一句话生成整套 App 图标的几种做法对照。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 微交互图鉴原图",
-  "url": "image.html#i274",
-  "text": "36 个微交互的原始截图，已逐条转录进微交互类。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 动效名字截图 A",
-  "url": "image.html#i275",
-  "text": "21 个网页动效名字的原始截图。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 动效名字截图 B",
-  "url": "image.html#i276",
-  "text": "App 流程 23 个动效名字的原始截图。"
- },
- {
-  "title": "视频 / 镜头与转场 / 水平摇镜 (Pan)",
-  "url": "video.html#i161",
-  "text": "相机原地水平转动，近景和远景的横向位移相同。"
- },
- {
-  "title": "视频 / 镜头与转场 / 垂直摇镜 (Tilt)",
-  "url": "video.html#i162",
-  "text": "相机原地向上转动，从地面人物一直看到塔顶。"
- },
- {
-  "title": "视频 / 镜头与转场 / 推镜头 (Dolly in)",
-  "url": "video.html#i163",
-  "text": "相机本身向人物靠近，近景迅速变大并移出画面，远山变化很小。"
- },
- {
-  "title": "视频 / 镜头与转场 / 变焦推近 (Zoom in)",
-  "url": "video.html#i164",
-  "text": "相机不动，焦距变长，整个画面按相同比例放大。"
- },
- {
-  "title": "视频 / 镜头与转场 / 跟拍 (Tracking shot)",
-  "url": "video.html#i165",
-  "text": "相机与行人同速横向移动，人物保持居中，近处柱子更快掠过。"
- },
- {
-  "title": "视频 / 镜头与转场 / 环绕镜头 (Orbit (Arc shot))",
-  "url": "video.html#i166",
-  "text": "相机绕人物移动，人物居中，背后的树木和建筑向侧面掠过。"
- },
- {
-  "title": "视频 / 镜头与转场 / 升镜头 (Crane up)",
-  "url": "video.html#i167",
-  "text": "相机升高的同时向下俯仰，最终俯视人物。"
- },
- {
-  "title": "视频 / 镜头与转场 / 滑动变焦 (Dolly zoom (Vertigo))",
-  "url": "video.html#i168",
-  "text": "相机后退并同步放大焦距，人物大小不变，背景逐渐拉近。"
- },
- {
-  "title": "视频 / 镜头与转场 / 移焦 (Rack focus)",
-  "url": "video.html#i169",
-  "text": "机位不变，焦点从前景花朵移向后方人物，两者交替清晰与模糊。"
- },
- {
-  "title": "视频 / 镜头与转场 / 手持拍摄 (Handheld)",
-  "url": "video.html#i170",
-  "text": "整幅画面出现轻微的不规则抖动，像手持相机拍摄。"
- },
- {
-  "title": "视频 / 镜头与转场 / FPV 穿越机镜头 (FPV drone shot)",
-  "url": "video.html#i171",
-  "text": "第一人称视角在两排树木间快速低飞，左右倾斜转向。"
- },
- {
-  "title": "视频 / 镜头与转场 / 荷兰角 (Dutch angle)",
-  "url": "video.html#i172",
-  "text": "相机绕镜头轴旋转，让地平线保持倾斜。"
- },
- {
-  "title": "视频 / 镜头与转场 / 慢动作 (Slow motion)",
-  "url": "video.html#i173",
-  "text": "固定镜头中，跳跃者缓慢上升和落下，树叶也缓慢飘落。"
- },
- {
-  "title": "视频 / 镜头与转场 / 速度渐变 (Speed ramp)",
-  "url": "video.html#i174",
-  "text": "同一镜头的播放速度由快到慢平滑变化，左下角曲线显示速度。"
- },
- {
-  "title": "视频 / 镜头与转场 / 延时摄影 (Time-lapse)",
-  "url": "video.html#i175",
-  "text": "固定机位把 06:00 到 18:00 压缩为数秒，太阳、云、人和影子快速移动。"
- },
- {
-  "title": "视频 / 镜头与转场 / 定格 (Freeze frame)",
-  "url": "video.html#i176",
-  "text": "跳跃者到达最高点时画面暂停，1.4 秒后从同一帧继续。"
- },
- {
-  "title": "视频 / 镜头与转场 / 跳切 (Jump cut)",
-  "url": "video.html#i177",
-  "text": "机位和取景不变，人物位置与时钟跳变，略过同一场景中的时间。"
- },
- {
-  "title": "视频 / 镜头与转场 / 匹配剪辑 (Match cut)",
-  "url": "video.html#i178",
-  "text": "抛出的球在下一镜头变为同位置、同大小的太阳，用相似形状连接两个场景。"
- },
- {
-  "title": "视频 / 镜头与转场 / 甩镜转场 (Whip pan)",
-  "url": "video.html#i179",
-  "text": "相机快速横向转动，在条纹状运动模糊中切换场景。"
- },
- {
-  "title": "视频 / 镜头与转场 / 叠化 (Cross dissolve)",
-  "url": "video.html#i180",
-  "text": "下一画面叠加在当前画面上，不透明度逐渐增加，中途两幅画面同时可见。"
- },
- {
-  "title": "视频 / 镜头与转场 / 划像转场 (Wipe)",
-  "url": "video.html#i181",
-  "text": "垂直边界从左向右移动，经过的位置替换为下一画面。"
- },
- {
-  "title": "视频 / 镜头与转场 / 猛切 (Smash cut)",
-  "url": "video.html#i182",
-  "text": "熟睡的安静场景毫无预兆地切入紧张场景，音量表同时跃升。"
- },
- {
-  "title": "视频 / 镜头与转场 / J 型剪辑 (J-cut)",
-  "url": "video.html#i183",
-  "text": "下一场景的音频先开始，随后画面切换；示例上方为画面，下方为音视频时间线。"
- },
- {
-  "title": "视频 / 镜头与转场 / L 型剪辑 (L-cut)",
-  "url": "video.html#i184",
-  "text": "画面切换后，上一场景的音频继续播放一段时间；下方时间线展示音画关系。"
- },
- {
-  "title": "视频 / 视频生成与渲染 / HyperFrames",
-  "url": "video.html#i263",
-  "text": "HTML/CSS/JS 写成片渲染 MP4，OpenMotion 的渲染底座。"
- },
- {
-  "title": "视频 / 视频生成与渲染 / OpenMotion",
-  "url": "video.html#i264",
-  "text": "AI 生成动效视频的开源流水线调研。"
- },
- {
-  "title": "视频 / 视频生成与渲染 / lemo-opuscar",
-  "url": "video.html#i265",
-  "text": "开源 AI 做片工具调研（未过执行检查，不运行其代码）。"
- },
- {
-  "title": "视频 / 视频生成与渲染 / MotionGit",
-  "url": "video.html#i266",
-  "text": ".motion 包规范：动效模板打包给 AI 助手复用。"
- },
- {
-  "title": "方法 / 设计方法 / aesthetic-upgrade 审美外挂",
-  "url": "method.html#i267",
-  "text": "给海报网页装审美：去模板感、多风格、3D 跃出。"
- },
- {
-  "title": "方法 / 设计方法 / hallmark 去 AI 味设计",
-  "url": "method.html#i268",
-  "text": "57 条反 AI 味检查，专治一眼 AI 生成的页面。"
- },
- {
-  "title": "方法 / 设计方法 / unslop 去 AI 腔",
-  "url": "method.html#i269",
-  "text": "先诊断 AI 腔再按人话重写的写作 skill。"
- },
- {
-  "title": "方法 / 设计方法 / 动效学习总结",
-  "url": "method.html#i270",
-  "text": "底库、提示词、工具站的阶段结论与通用规矩。"
- },
- {
-  "title": "方法 / 工具目录 / Designeer",
-  "url": "method.html#i271",
-  "text": "设计师/前端精选目录，找界面动效工具先查它。"
- },
- {
-  "title": "方法 / 工具目录 / LeiBox",
-  "url": "method.html#i272",
-  "text": "58 个可交互动效组件收藏站，可装成 AI Skill。"
- },
- {
-  "title": "方法 / 工具目录 / DesignBookmark Motion",
-  "url": "method.html#i273",
-  "text": "动效组件书签站，代表组件标题已抓取对照。"
- },
- {
-  "title": "图片 / 生图规范与穿搭 / 场景穿搭学习总结",
-  "url": "image.html#i277",
-  "text": "先定场景，再定一切。"
- },
- {
-  "title": "图片 / 生图规范与穿搭 / 男装穿搭学习总结",
-  "url": "image.html#i278",
-  "text": "土在搭配逻辑，不在单品。"
- },
- {
-  "title": "视频 / 视频制作流程 / 图生视频总结",
-  "url": "video.html#i279",
-  "text": "首帧必须有，末帧可选。"
- },
- {
-  "title": "视频 / 视频制作流程 / 短视频制作流程总结",
-  "url": "video.html#i280",
-  "text": "故事先行，按词对时。"
- },
- {
-  "title": "图片 / 生图规范与穿搭 / 六步学习流程",
-  "url": "image.html#i281",
-  "text": "参考 → 出图 → 成片。"
- },
- {
-  "title": "图片 / 生图规范与穿搭 / 提示词四段式结构",
-  "url": "image.html#i282",
-  "text": "提示词固定四段：场景 → 主体 → 细节 → 风格，每段只管一件事。"
- },
- {
-  "title": "图片 / 生图规范与穿搭 / 出图前固定检查清单（13 项）",
-  "url": "image.html#i283",
-  "text": "每张任务图出图前逐条过，缺一项不生成；出图后自己先按清单核对一遍，有问题先改再发。"
- },
- {
-  "title": "视频 / 视频制作流程 / 运动提示词写法",
-  "url": "video.html#i284",
-  "text": "只写运动，不写画面。"
- },
- {
-  "title": "视频 / 视频制作流程 / 图生视频落地清单（每镜开跑前过）",
-  "url": "video.html#i285",
-  "text": "每镜开跑前逐项过：首帧来源、动作幅度、手脸风险、验收点。"
- },
- {
-  "title": "图片 / 生图规范与穿搭 / 女装搭配九条（出图前逐条核对）",
-  "url": "image.html#i286",
-  "text": "1. 先定场合，再挑衣服：场合定错，后面全错。"
- },
- {
-  "title": "图片 / 生图规范与穿搭 / 男装搭配八条（出图前逐条核对）",
-  "url": "image.html#i287",
-  "text": "1. 合身第一，版型第二：肩线落在肩膀边缘；T 恤胸前不堆布；牛仔裤选修身或直筒，不要紧身、不要堆脚。"
- },
- {
-  "title": "图片 / 生图规范与穿搭 / 生图最低标准（达标线）",
-  "url": "image.html#i288",
-  "text": "以后每张人物图至少达到这条线，不达标不出图： - 正面，不贴墙（皮肤不直接接触墙面）。"
- },
- {
-  "title": "图片 / 生图规范与穿搭 / 手部规范",
-  "url": "image.html#i289",
-  "text": "先写死数量和位置。"
- },
- {
-  "title": "图片 / 生图规范与穿搭 / 画面规范",
-  "url": "image.html#i290",
-  "text": "前景、痣、丝袜与猫。"
- },
- {
-  "title": "视频 / 视频制作流程 / 字幕大字规则",
-  "url": "video.html#i291",
-  "text": "一屏最多 5 个词。"
- },
- {
-  "title": "视频 / 视频制作流程 / 图生视频工具对照",
-  "url": "video.html#i292",
-  "text": "各图生视频工具的首尾帧支持对照，输出比例跟首帧走。"
- },
- {
-  "title": "视频 / 视频制作流程 / 视频验收清单",
-  "url": "video.html#i293",
-  "text": "静帧先行，手机尺寸验。"
- },
- {
-  "title": "视频 / 视频制作流程 / 图生视频常见失败与对策",
-  "url": "video.html#i294",
-  "text": "身份漂移、手脸崩坏等常见失败的成因与对策。"
- },
- {
-  "title": "视频 / 视频制作流程 / 动效原则",
-  "url": "video.html#i295",
-  "text": "时机就是重量。"
- },
- {
-  "title": "视频 / 视频制作流程 / 抖音发布规范",
-  "url": "video.html#i296",
-  "text": "个人号必须本人验证。"
- },
- {
-  "title": "视频 / 视频制作流程 / 末帧接续",
-  "url": "video.html#i297",
-  "text": "长视频是拼出来的，不是等一镜生成的。"
- },
- {
-  "title": "视频 / 视频制作流程 / 开工前先写 shot table",
-  "url": "video.html#i298",
-  "text": "一行一个镜头。"
- },
- {
-  "title": "视频 / 镜头与转场 / 转场与声音",
-  "url": "video.html#i299",
-  "text": "转场要有动机，音效落在剪辑点上。"
- },
- {
-  "title": "视频 / 视频制作流程 / 按词对时",
-  "url": "video.html#i300",
-  "text": "动画对到说出的词上，不按秒对时。"
- },
- {
-  "title": "动效 / 动效组件 / React Bits",
-  "url": "motion.html#i301",
-  "text": "200+ 动画组件，抄走改自己的动效库。"
- },
- {
-  "title": "方法 / 工具与 Skill / Stringers",
-  "url": "method.html#i302",
-  "text": "独立开发者移动应用全栈 Skill + MCP 工具包。"
- },
- {
-  "title": "方法 / 设计方法 / PPT 风格美化与方案呈现优化",
-  "url": "method.html#i303",
-  "text": "从排版原则到 AI 提效。"
- },
- {
-  "title": "动效 / 动效组件 / ui-motion-skill",
-  "url": "motion.html#i304",
-  "text": "UI 动效组件库与视频成片流程。"
- },
- {
-  "title": "动效 / 微交互 / 三套 36 微交互区分表（索引）",
-  "url": "motion.html#i305",
-  "text": "三套 36 微交互是三套不同材料，引用先报套名，不能合并混引。"
- },
- {
-  "title": "动效 / 动效方法与分类 / 视频包装质量与动效分类法",
-  "url": "motion.html#i306",
-  "text": "毛坯房 40% + 软装 60%，双层素材库。"
- },
- {
-  "title": "方法 / 工具与 Skill / Obscura",
-  "url": "method.html#i307",
-  "text": "给 AI Agent 用的 Rust 无头浏览器（CDP + MCP）。"
- },
- {
-  "title": "动效 / 动效组件 / Motion（原 Framer Motion）",
-  "url": "motion.html#i308",
-  "text": "页面切换、列表重排、布局动画的 React/JS 动效库。"
- },
- {
-  "title": "动效 / 动效组件 / Matter.js",
-  "url": "motion.html#i309",
-  "text": "下落、弹跳、碰撞、堆叠的 2D 刚体物理引擎。"
- },
- {
-  "title": "动效 / 动效组件 / Rapier",
-  "url": "motion.html#i310",
-  "text": "Rust 写的 2D/3D 物理引擎，网页里跑 3D 碰撞靠它。"
- },
- {
-  "title": "动效 / 动效组件 / tsParticles",
-  "url": "motion.html#i311",
-  "text": "纸屑、烟花、火花、雪花——配置式粒子效果库。"
- },
- {
-  "title": "视频 / 视频生成与渲染 / Video Shotcraft",
-  "url": "video.html#i312",
-  "text": "从真实产品页生成电影感宣传片的 Agent Skill。"
- },
- {
-  "title": "图片 / 图片风格与处理 / p5.js",
-  "url": "image.html#i313",
-  "text": "用代码画画的创意编程库（Processing 的 Web 版）。"
- },
- {
-  "title": "视频 / 视频生成与渲染 / FFmpeg",
-  "url": "video.html#i314",
-  "text": "视频导出、剪辑、转码的命令行瑞士军刀。"
- },
- {
-  "title": "方法 / 设计方法 / Impeccable",
-  "url": "method.html#i315",
-  "text": "给编码 Agent 的设计词汇表，专治 UI 的 AI 味。"
- },
- {
-  "title": "方法 / 工具与 Skill / Anthropic Skills",
-  "url": "method.html#i316",
-  "text": "官方 Agent 技能合集，设计类也齐了。"
- },
- {
-  "title": "视频 / 视频生成与渲染 / Remotion Skills",
-  "url": "video.html#i317",
-  "text": "让 AI 编程助手按官方规范用 React 做真视频。"
- },
- {
-  "title": "动效 / 网页动效 / GSAP Skills",
-  "url": "motion.html#i318",
-  "text": "把官方缓动、时间线与 ScrollTrigger 规范教给 AI。"
- },
- {
-  "title": "视频 / 视频生成与渲染 / Blender MCP（MCP for Blender）",
-  "url": "video.html#i319",
-  "text": "让 Claude 等 AI 直接操作 Blender 建模、摆场景与出视频。"
- },
- {
-  "title": "动效 / 网页动效 / Three.js",
-  "url": "motion.html#i320",
-  "text": "浏览器里做 3D 的 JavaScript 库（WebGL / WebGPU）。"
- },
- {
-  "title": "动效 / 网页动效 / React Three Fiber",
-  "url": "motion.html#i321",
-  "text": "把 3D 场景当 React 组件写（Three.js 声明式渲染器）。"
- },
- {
-  "title": "动效 / 网页动效 / Theatre.js",
-  "url": "motion.html#i322",
-  "text": "给 Three.js / 网页场景打关键帧的可视化动效编辑器。"
- },
- {
-  "title": "动效 / 网页动效 / Anime.js",
-  "url": "motion.html#i323",
-  "text": "用 stagger 时间差与 Timeline 编排网页动效。"
- },
- {
-  "title": "视频 / 视频生成与渲染 / Motion Canvas",
-  "url": "video.html#i324",
-  "text": "用 TypeScript 代码做图解动画，并与配音同步。"
- },
- {
-  "title": "视频 / 视频生成与渲染 / Manim",
-  "url": "video.html#i325",
-  "text": "用 Python 代码让公式、图形和讲解过程动起来。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 轨道圆点",
-  "url": "motion.html#i326",
-  "text": "圆点沿圆形轨道运行。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 爱心迸发",
-  "url": "motion.html#i327",
-  "text": "点爱心迸发粒子、数字 128 递增。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 形状变换",
-  "url": "motion.html#i328",
-  "text": "白方块在方形与圆形之间变换。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 正在输入",
-  "url": "motion.html#i329",
-  "text": "聊天气泡三个点依次跳动。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 分段圆环",
-  "url": "motion.html#i330",
-  "text": "分段圆环填充到 25%。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 沙漏",
-  "url": "motion.html#i331",
-  "text": "沙漏翻转、沙子流动。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 倾斜滑块",
-  "url": "motion.html#i332",
-  "text": "滑块倾斜拖动、数值 50。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 通知堆叠",
-  "url": "motion.html#i333",
-  "text": "通知卡片「下午三点开会」层叠。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 密码输入",
-  "url": "motion.html#i334",
-  "text": "四个圆点依次填入。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 折叠面板",
-  "url": "motion.html#i335",
-  "text": "面板折叠/展开（通用/隐私/显示）。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 加入购物车",
-  "url": "motion.html#i336",
-  "text": "商品飞入购物车、角标 0 弹出。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 骨架加载",
-  "url": "motion.html#i337",
-  "text": "灰色占位块闪烁。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 下划线标签",
-  "url": "motion.html#i338",
-  "text": "首页/发现/收藏，下划线滑动切换。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 电池充电",
-  "url": "motion.html#i339",
-  "text": "电池电量 12% 上升、闪电闪烁。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 信号扫描",
-  "url": "motion.html#i340",
-  "text": "WiFi 信号弧线依次点亮。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 均衡器",
-  "url": "motion.html#i341",
-  "text": "音频条形高低起伏。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 时钟扫动",
-  "url": "motion.html#i342",
-  "text": "时钟指针扫动。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 翻页日历",
-  "url": "motion.html#i343",
-  "text": "日历翻页到十二月 14。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 星标闪耀",
-  "url": "motion.html#i344",
-  "text": "星星闪耀。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 日夜切换",
-  "url": "motion.html#i345",
-  "text": "开关滑过、日月切换。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 挂锁解锁",
-  "url": "motion.html#i346",
-  "text": "挂锁打开、「已锁定」变勾。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 密码可见",
-  "url": "motion.html#i347",
-  "text": "眼睛图标开合、密码明文切换。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 指纹扫描",
-  "url": "motion.html#i348",
-  "text": "扫描线扫过指纹。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 云端上传",
-  "url": "motion.html#i349",
-  "text": "云朵上传进度 24%。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 拖入删除",
-  "url": "motion.html#i350",
-  "text": "文件拖入垃圾桶。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 复制完成",
-  "url": "motion.html#i351",
-  "text": "点「复制链接」后显示完成。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 双弧旋转",
-  "url": "motion.html#i352",
-  "text": "两弧反向旋转。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 滚动提示",
-  "url": "motion.html#i353",
-  "text": "鼠标/箭头上下浮动。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 卡片滑动",
-  "url": "motion.html#i354",
-  "text": "卡片左右滑动切换。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 步骤进度",
-  "url": "motion.html#i355",
-  "text": "1/2/3/4 步骤点依次点亮。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 文字解码",
-  "url": "motion.html#i356",
-  "text": "乱码闪烁后定格成「设计感」。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 语音脉冲",
-  "url": "motion.html#i357",
-  "text": "麦克风声波脉冲。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 头像堆叠",
-  "url": "motion.html#i358",
-  "text": "头像依次叠入、「8 人正在查看」。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 标签多选",
-  "url": "motion.html#i359",
-  "text": "标签设计/代码/动效/三维勾选。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 立方旋转",
-  "url": "motion.html#i360",
-  "text": "立方体 3D 旋转。"
- },
- {
-  "title": "动效 / 36微交互·UI组件篇 / 36微交互·UI组件篇 · 无限轨迹",
-  "url": "motion.html#i361",
-  "text": "光点沿 ∞ 符号轨迹运行。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 融合水滴",
-  "url": "motion.html#i362",
-  "text": "两个水滴靠近时融合成一团。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 橡皮搜索框",
-  "url": "motion.html#i363",
-  "text": "搜索框展开/收起带橡皮筋弹性。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 翘板开关",
-  "url": "motion.html#i364",
-  "text": "开关像翘板一样倾斜切换。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 数据标签页",
-  "url": "motion.html#i365",
-  "text": "数据图表带 D/W/M/Y 标签页切换。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 潮汐进度",
-  "url": "motion.html#i366",
-  "text": "圆形进度液体潮汐填充（图中 84%）。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 滑动确认",
-  "url": "motion.html#i367",
-  "text": "滑块拖到右侧确认。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 圆点公转",
-  "url": "motion.html#i368",
-  "text": "小圆点绕大圆轨道旋转。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 方块缩放",
-  "url": "motion.html#i369",
-  "text": "四个方块缩放排列。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 蠕虫指示点",
-  "url": "motion.html#i370",
-  "text": "页面指示点像蠕虫一样伸缩移动。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 抛硬币",
-  "url": "motion.html#i371",
-  "text": "硬币翻转动画。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 半月蚀",
-  "url": "motion.html#i372",
-  "text": "月牙形遮罩动画。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 待办清单",
-  "url": "motion.html#i373",
-  "text": "勾选待办事项。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 磁力点阵",
-  "url": "motion.html#i374",
-  "text": "点阵被磁力吸引变形。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 下载进度环",
-  "url": "motion.html#i375",
-  "text": "下载按钮带进度环。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 挤压播放",
-  "url": "motion.html#i376",
-  "text": "播放/暂停按钮挤压变形。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 涟漪面板",
-  "url": "motion.html#i377",
-  "text": "面板上涟漪扩散。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 书签收藏",
-  "url": "motion.html#i378",
-  "text": "书签图标收藏动画。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 拉伸开关",
-  "url": "motion.html#i379",
-  "text": "开关滑块拉伸变形。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 弹性琴弦",
-  "url": "motion.html#i380",
-  "text": "线条像琴弦一样弹性振动。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 卵石评分",
-  "url": "motion.html#i381",
-  "text": "五个卵石形评分点（图中 5/5）。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 径向菜单",
-  "url": "motion.html#i382",
-  "text": "加号展开径向菜单。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 网格吸附",
-  "url": "motion.html#i383",
-  "text": "方块吸附到网格。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 波形拖动",
-  "url": "motion.html#i384",
-  "text": "音频波形拖动进度。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 景深堆叠",
-  "url": "motion.html#i385",
-  "text": "卡片景深堆叠。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 粘滞标签栏",
-  "url": "motion.html#i386",
-  "text": "底部标签栏粘滞效果。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 多米诺",
-  "url": "motion.html#i387",
-  "text": "条形像多米诺骨牌倒下。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 果冻按钮",
-  "url": "motion.html#i388",
-  "text": "按钮果冻弹性变形。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 条形渐隐",
-  "url": "motion.html#i389",
-  "text": "条形渐隐动画。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 菜单变形",
-  "url": "motion.html#i390",
-  "text": "汉堡菜单变形。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 花开开关",
-  "url": "motion.html#i391",
-  "text": "花朵形状开关。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 铃铛通知",
-  "url": "motion.html#i392",
-  "text": "铃铛通知（图中「通知已开启」、角标 3）。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 档位旋钮",
-  "url": "motion.html#i393",
-  "text": "旋钮档位调节（图中数字 7）。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 墨水开关",
-  "url": "motion.html#i394",
-  "text": "开关墨水扩散效果。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 滚轮计数器",
-  "url": "motion.html#i395",
-  "text": "数字滚轮计数（图中 53，带 +/-）。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 卡片扇形",
-  "url": "motion.html#i396",
-  "text": "卡片扇形展开。"
- },
- {
-  "title": "动效 / 36微交互·黑白篇 / 36微交互·黑白篇 · 纸飞机",
-  "url": "motion.html#i397",
-  "text": "纸飞机发送动画。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 先后出场",
-  "url": "motion.html#i398",
-  "text": "元素按叙事顺序依次入场。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 时间锚定",
-  "url": "motion.html#i399",
-  "text": "把事件钉在时间轴的某个点上。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 空拍间隔",
-  "url": "motion.html#i400",
-  "text": "故意留一段停顿再继续。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 持续累格",
-  "url": "motion.html#i401",
-  "text": "随时间一格一格累积。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 同时并行",
-  "url": "motion.html#i402",
-  "text": "多条线同一时刻一起推进。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 一一对应",
-  "url": "motion.html#i403",
-  "text": "两组元素逐个配对连线/对齐。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 共性拆解",
-  "url": "motion.html#i404",
-  "text": "把共同部分拆出来单独看。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 基准横线",
-  "url": "motion.html#i405",
-  "text": "拉一条基准线作参照。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 同拍对齐",
-  "url": "motion.html#i406",
-  "text": "两个过程同节拍同步对比。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 反差缩放",
-  "url": "motion.html#i407",
-  "text": "用缩放拉大或缩小差距感。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 前后量比",
-  "url": "motion.html#i408",
-  "text": "变化前后的量直接并置（图中有 61% vs 98%）。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 同位切换",
-  "url": "motion.html#i409",
-  "text": "同一位置内容轮换。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 各归其类",
-  "url": "motion.html#i410",
-  "text": "散乱元素飞回各自类别。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 先总后分",
-  "url": "motion.html#i411",
-  "text": "先给整体再拆部分。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 逐层展开",
-  "url": "motion.html#i412",
-  "text": "层级一层层打开。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 化零为整",
-  "url": "motion.html#i413",
-  "text": "碎片拼合成完整整体。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 多面一体",
-  "url": "motion.html#i414",
-  "text": "多个侧面合成一个对象。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 风险预判",
-  "url": "motion.html#i415",
-  "text": "提前标出可能出问题处。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 转虚为实",
-  "url": "motion.html#i416",
-  "text": "把假设/虚线变实线确认。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 逐条对标",
-  "url": "motion.html#i417",
-  "text": "一条条对着标准核对。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 方案择优",
-  "url": "motion.html#i418",
-  "text": "多个方案中选出最优。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 过程推演",
-  "url": "motion.html#i419",
-  "text": "把推演过程一步步演出来。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 关键提炼",
-  "url": "motion.html#i420",
-  "text": "从例子里抽出关键动作。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 归纳总结",
-  "url": "motion.html#i421",
-  "text": "多个例子归纳成一条规律。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 范式迁移",
-  "url": "motion.html#i422",
-  "text": "把范式套到新场景。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 环环相扣",
-  "url": "motion.html#i423",
-  "text": "步骤首尾相连成链。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 存档复用",
-  "url": "motion.html#i424",
-  "text": "把做法存下来下次直接用。"
- },
- {
-  "title": "动效 / 28语义动效 / 28语义动效 · 化繁为简",
-  "url": "motion.html#i425",
-  "text": "复杂过程简化成简单表达。"
- },
- {
-  "title": "动效 / 拆解APP·顶部导航栏 / 拆解APP·顶部导航栏 · 弹性下划线",
-  "url": "motion.html#i426",
-  "text": "下划线先拉长、再收拢（SPRING UNDERLINE，ζ 0.58 / 0.90）。"
- },
- {
-  "title": "动效 / 拆解APP·顶部导航栏 / 拆解APP·顶部导航栏 · 边缘渐隐",
-  "url": "motion.html#i427",
-  "text": "横向标签栏两头淡出，暗示后面还有（EDGE FADE，FADE 120PX）。"
- },
- {
-  "title": "动效 / 拆解APP·顶部导航栏 / 拆解APP·顶部导航栏 · 大标题收缩",
-  "url": "motion.html#i428",
-  "text": "一滑就缩成小标题（LARGE TITLE COLLAPSE，92 → 34PX）。"
- },
- {
-  "title": "动效 / 拆解APP·顶部导航栏 / 拆解APP·顶部导航栏 · 毛玻璃吸顶",
-  "url": "motion.html#i429",
-  "text": "内容从玻璃底下穿过（FROSTED STICKY BAR，BLUR 24PX）。"
- },
- {
-  "title": "动效 / 拆解APP·顶部导航栏 / 拆解APP·顶部导航栏 · 搜索展开",
-  "url": "motion.html#i430",
-  "text": "图标点开，长成输入框（SEARCH EXPAND，ζ ≈ 0.8）。"
- },
- {
-  "title": "动效 / 拆解APP·顶部导航栏 / 拆解APP·顶部导航栏 · 顶栏取色",
-  "url": "motion.html#i431",
-  "text": "顶栏颜色取自封面（BAR TINT，LUM 0.38 / 0.52）。"
- },
- {
-  "title": "动效 / 动效组件 / Scrolltide 动画组件",
-  "url": "motion.html#i432",
-  "text": "154 个 React 动效组件 prompt，粘贴给 Claude/Cursor/v0 直接生成（付费）。"
- },
- {
-  "title": "动效 / 网页动效 / Scrolltide Shader 背景",
-  "url": "motion.html#i433",
-  "text": "277 个 WebGL 动态背景，MP4/图片/React 组件三种形式（付费）。"
- },
- {
-  "title": "动效 / 网页动效 / Recordmee 3D 滚动动画灵感",
-  "url": "motion.html#i434",
-  "text": "3D 网站与滚动动画灵感站（站点当前 402，内容未核实）。"
- },
- {
-  "title": "动效 / 动效组件 / affectUI",
-  "url": "motion.html#i435",
-  "text": "312 个 React 组件与动效，75 个免费 MIT，单文件无依赖。"
- },
- {
-  "title": "动效 / 微交互 / Bencho",
-  "url": "motion.html#i436",
-  "text": "203 个可在线调参的 React 交互组件与微交互。"
- },
- {
-  "title": "动效 / 微交互 / 60fps.design",
-  "url": "motion.html#i437",
-  "text": "2193 个真实 App 动效录屏参考，按 App 与动效类型查。"
- },
- {
-  "title": "动效 / 动效组件 / Originkit",
-  "url": "motion.html#i438",
-  "text": "873 个动画组件可预览，复制代码需登录（免费有日限）。"
- },
- {
-  "title": "动效 / 动效组件 / HorizonX",
-  "url": "motion.html#i439",
-  "text": "1000+ UI kits 与设计资产订阅库，含 shader 与交互工具。"
- },
- {
-  "title": "方法 / 工具目录 / BoardUI",
-  "url": "method.html#i440",
-  "text": "105 个 React 组件与 400+ design tokens，免费源码 MIT。"
- },
- {
-  "title": "方法 / 工具目录 / UI/UX 设计资源清单（Ethan 帖 + 用户清单）",
-  "url": "method.html#i441",
-  "text": "两份清单汇总：灵感库、组件站与字体查询入口。"
- },
- {
-  "title": "方法 / 工具与 Skill / icon-design",
-  "url": "method.html#i442",
-  "text": "SVG 图标设计 Skill：匹配现有图标库、修偏心与深色模式、审计或从零画图标族。"
- },
- {
-  "title": "方法 / 工具与 Skill / Taste Skill",
-  "url": "method.html#i443",
-  "text": "治 AI 网页模板感的前端审美 Skill：视觉风格、构图与留白。"
- },
- {
-  "title": "方法 / 工具与 Skill / UI UX Pro Max",
-  "url": "method.html#i444",
-  "text": "按产品类型生成配色、字体、布局与交互规范的设计 Skill。"
- },
- {
-  "title": "方法 / 工具与 Skill / Emil Kowalski Skills",
-  "url": "method.html#i445",
-  "text": "22 个界面设计与动效 Skill：按钮反馈、惯性、回弹与转场细化到参数。"
- },
- {
-  "title": "方法 / 工具目录 / 前端 UI 设计工作室 15 项目清单",
-  "url": "method.html#i446",
-  "text": "补审美、组件、丝滑、自检四阶段 15 个 GitHub 项目，优先 5 个。"
- },
- {
-  "title": "方法 / 工具目录 / 社媒自动运营工具清单",
-  "url": "method.html#i447",
-  "text": "小红书/抖音/公众号/多平台分发 4 个开源工具，含封号与未验收风险。"
- },
- {
-  "title": "动效 / PPT动效 / 预备动作 (Anticipation)",
-  "url": "motion.html#i448",
-  "text": "运动前先向反方向稍稍蓄力。"
- },
- {
-  "title": "动效 / PPT动效 / 跟随动作 (Follow-through)",
-  "url": "motion.html#i449",
-  "text": "主体停下后，局部仍延迟摆动。"
- },
- {
-  "title": "动效 / PPT动效 / 弹跳 (Bounce)",
-  "url": "motion.html#i450",
-  "text": "落下后越弹越低直至停下。"
- },
- {
-  "title": "动效 / PPT动效 / 随机抖动 (Wiggle)",
-  "url": "motion.html#i451",
-  "text": "小幅、随机地持续晃动。"
- },
- {
-  "title": "动效 / PPT动效 / 脉冲动画 (Pulse)",
-  "url": "motion.html#i452",
-  "text": "像心跳一样有节奏地缩放。"
- },
- {
-  "title": "动效 / PPT动效 / 运动路径 (Motion path)",
-  "url": "motion.html#i453",
-  "text": "沿设定的曲线移动。"
- },
- {
-  "title": "动效 / PPT动效 / 往返循环 (Ping-pong loop)",
-  "url": "motion.html#i454",
-  "text": "正放后倒放，反复来回。"
- },
- {
-  "title": "动效 / PPT动效 / 定格动画风格 (Stop-motion style)",
-  "url": "motion.html#i455",
-  "text": "抽帧后动作一顿一顿。"
- },
- {
-  "title": "动效 / PPT动效 / 文字乱码效果 (Text scramble)",
-  "url": "motion.html#i456",
-  "text": "字符随机变换后定格为正确文字。"
- },
- {
-  "title": "动效 / PPT动效 / 波浪文字 (Wave text)",
-  "url": "motion.html#i457",
-  "text": "文字像波浪一样依次上下起伏。"
- },
- {
-  "title": "动效 / PPT动效 / 路径文字 (Text on a path)",
-  "url": "motion.html#i458",
-  "text": "文字沿线条或曲线流动。"
- },
- {
-  "title": "动效 / PPT动效 / 可变字体动画 (Variable font animation)",
-  "url": "motion.html#i459",
-  "text": "文字粗细平滑变化。"
- },
- {
-  "title": "动效 / PPT动效 / 文字遮罩 (Text mask)",
-  "url": "motion.html#i460",
-  "text": "镂空成文字形状，透出内部画面。"
- },
- {
-  "title": "动效 / PPT动效 / 中继器 (Repeater)",
-  "url": "motion.html#i461",
-  "text": "复制图形并排列旋转。"
- },
- {
-  "title": "动效 / PPT动效 / 万花筒 (Kaleidoscope)",
-  "url": "motion.html#i462",
-  "text": "像万花筒一样对称展开。"
- },
- {
-  "title": "动效 / PPT动效 / 线条抖动 (Line boil)",
-  "url": "motion.html#i463",
-  "text": "手绘线条逐帧轻微抖动。"
- },
- {
-  "title": "动效 / PPT动效 / 推入转场 (Push transition)",
-  "url": "motion.html#i464",
-  "text": "下一画面把当前画面推出。"
- },
- {
-  "title": "动效 / PPT动效 / 百叶窗转场 (Blinds transition)",
-  "url": "motion.html#i465",
-  "text": "从细条缝隙中打开下一画面。"
- },
- {
-  "title": "动效 / PPT动效 / 立方体转场 (Cube transition)",
-  "url": "motion.html#i466",
-  "text": "像立方体旋转一样切换画面。"
- },
- {
-  "title": "动效 / PPT动效 / 翻页转场 (Page curl)",
-  "url": "motion.html#i467",
-  "text": "像纸张一样卷起，翻到下一页。"
- },
- {
-  "title": "动效 / PPT动效 / 像素化转场 (Pixelate)",
-  "url": "motion.html#i468",
-  "text": "马赛克逐渐变粗后切换画面。"
- },
- {
-  "title": "动效 / PPT动效 / 玻璃碎裂 (Shatter)",
-  "url": "motion.html#i469",
-  "text": "像玻璃一样碎裂，碎片飞散。"
- },
- {
-  "title": "动效 / PPT动效 / 爆炸图 (Exploded view)",
-  "url": "motion.html#i470",
-  "text": "零件分离，展示内部结构。"
- },
- {
-  "title": "动效 / PPT动效 / 分屏 (Split screen)",
-  "url": "motion.html#i471",
-  "text": "分割画面，同时展示多个场景。"
- },
- {
-  "title": "动效 / 网页动效 / 滚动时间轴 (Timeline on scroll)",
-  "url": "motion.html#i472",
-  "text": "滚动时时间轴的线条随之延伸。"
- },
- {
-  "title": "动效 / 网页动效 / 滚动文字显现 (Scroll text reveal)",
-  "url": "motion.html#i473",
-  "text": "随着阅读，文字逐字变深。"
- },
- {
-  "title": "动效 / 网页动效 / 堆叠卡片 (Stacking cards)",
-  "url": "motion.html#i474",
-  "text": "滚动时卡片层层叠起。"
- },
- {
-  "title": "动效 / 网页动效 / 滚动切换背景色 (Background color change on scroll)",
-  "url": "motion.html#i475",
-  "text": "按区块切换页面背景色。"
- },
- {
-  "title": "动效 / 网页动效 / 滚动隐藏页头 (Hide-on-scroll header)",
-  "url": "motion.html#i476",
-  "text": "向下滚动时隐藏，向上滚动时出现。"
- },
- {
-  "title": "动效 / 网页动效 / 滚动监听 (Scrollspy)",
-  "url": "motion.html#i477",
-  "text": "目录高亮当前阅读的章节。"
- },
- {
-  "title": "动效 / 网页动效 / 回到顶部按钮 (Back-to-top button)",
-  "url": "motion.html#i478",
-  "text": "往下滚动后出现，点击回到顶部。"
- },
- {
-  "title": "动效 / 网页动效 / 滚动放大 (Zoom on scroll)",
-  "url": "motion.html#i479",
-  "text": "图片随滚动放大至铺满屏幕。"
- },
- {
-  "title": "动效 / 网页动效 / 3D 倾斜 (3D tilt on hover)",
-  "url": "motion.html#i480",
-  "text": "卡片随光标方向立体倾斜。"
- },
- {
-  "title": "动效 / 网页动效 / 聚光灯悬停 (Spotlight hover)",
-  "url": "motion.html#i481",
-  "text": "只有光标周围变亮。"
- },
- {
-  "title": "动效 / 网页动效 / 悬停切换图片 (Image swap on hover)",
-  "url": "motion.html#i482",
-  "text": "悬停时换成另一张照片。"
- },
- {
-  "title": "动效 / 网页动效 / 悬停文字翻滚 (Text roll on hover)",
-  "url": "motion.html#i483",
-  "text": "文字向上翻转并替换。"
- },
- {
-  "title": "动效 / 网页动效 / 悬停图片预览 (Hover image reveal)",
-  "url": "motion.html#i484",
-  "text": "悬停列表项时显示对应照片。"
- },
- {
-  "title": "动效 / 网页动效 / 浮动标签 (Floating label)",
-  "url": "motion.html#i485",
-  "text": "开始输入时标签上移。"
- },
- {
-  "title": "动效 / 网页动效 / 实时校验 (Inline validation)",
-  "url": "motion.html#i486",
-  "text": "输入时即时显示对错。"
- },
- {
-  "title": "动效 / 网页动效 / 加载按钮 (Loading button)",
-  "url": "motion.html#i487",
-  "text": "点击后在按钮内显示加载中到完成。"
- },
- {
-  "title": "动效 / 网页动效 / 视图过渡 (View transition (shared element))",
-  "url": "motion.html#i488",
-  "text": "列表中的照片直接展开为详情页。"
- },
- {
-  "title": "动效 / 网页动效 / 灯箱 (Lightbox)",
-  "url": "motion.html#i489",
-  "text": "点击图片后在变暗的背景上放大。"
- },
- {
-  "title": "动效 / 网页动效 / 图片热点 (Hotspots)",
-  "url": "motion.html#i490",
-  "text": "点击图片上的圆点显示说明。"
- },
- {
-  "title": "动效 / 网页动效 / 倒计时 (Countdown timer)",
-  "url": "motion.html#i491",
-  "text": "显示距截止时间的剩余时间并递减。"
- },
- {
-  "title": "动效 / 网页动效 / 动态形状分隔线 (Animated shape divider)",
-  "url": "motion.html#i492",
-  "text": "持续摆动的波浪形区块分隔线。"
- },
- {
-  "title": "动效 / 网页动效 / 点赞动画 (Like button animation)",
-  "url": "motion.html#i493",
-  "text": "点击后爱心迸发弹出。"
- },
- {
-  "title": "动效 / 网页动效 / 向下滚动提示 (Scroll-down cue)",
-  "url": "motion.html#i494",
-  "text": "持续循环、引导向下滚动的动画。"
- },
- {
-  "title": "动效 / 网页动效 / 背景视频 (Background video)",
-  "url": "motion.html#i495",
-  "text": "首屏背景中播放视频。"
- },
- {
-  "title": "视频 / 镜头与转场 / 垂直升降镜头 (Pedestal)",
-  "url": "video.html#i496",
-  "text": "相机整体垂直上下平移。"
- },
- {
-  "title": "视频 / 镜头与转场 / 横滚镜头 (Barrel roll)",
-  "url": "video.html#i497",
-  "text": "相机绕镜头光轴旋转一整圈。"
- },
- {
-  "title": "视频 / 镜头与转场 / 移动延时 (Hyperlapse)",
-  "url": "video.html#i498",
-  "text": "相机边移动边拍的延时摄影。"
- },
- {
-  "title": "视频 / 镜头与转场 / 长镜头 (Long take)",
-  "url": "video.html#i499",
-  "text": "不切换，一个镜头连续拍到底。"
- },
- {
-  "title": "视频 / 镜头与转场 / 斯坦尼康 (Steadicam)",
-  "url": "video.html#i500",
-  "text": "消除抖动，平稳流畅地移动。"
- },
- {
-  "title": "视频 / 镜头与转场 / 背后跟拍 (Follow shot)",
-  "url": "video.html#i501",
-  "text": "跟在主体身后移动。"
- },
- {
-  "title": "视频 / 镜头与转场 / 固定镜头 (Locked-off shot)",
-  "url": "video.html#i502",
-  "text": "相机固定不动，只有主体移动。"
- },
- {
-  "title": "视频 / 镜头与转场 / 穿越镜头 (Fly-through)",
-  "url": "video.html#i503",
-  "text": "穿过窗户或门进入下一个空间。"
- },
- {
-  "title": "视频 / 镜头与转场 / 低角度镜头 (Low angle)",
-  "url": "video.html#i504",
-  "text": "从低处向上拍。"
- },
- {
-  "title": "视频 / 镜头与转场 / 高角度镜头 (High angle)",
-  "url": "video.html#i505",
-  "text": "从高处向下拍。"
- },
- {
-  "title": "视频 / 镜头与转场 / POV 镜头 (POV shot)",
-  "url": "video.html#i506",
-  "text": "以角色的视线观看。"
- },
- {
-  "title": "视频 / 镜头与转场 / 过肩镜头 (Over-the-shoulder)",
-  "url": "video.html#i507",
-  "text": "越过一人的肩膀拍另一人。"
- },
- {
-  "title": "视频 / 镜头与转场 / 鸟瞰镜头 (Bird's-eye view)",
-  "url": "video.html#i508",
-  "text": "从正上方垂直向下拍。"
- },
- {
-  "title": "视频 / 镜头与转场 / 深焦镜头 (Deep focus)",
-  "url": "video.html#i509",
-  "text": "从近处到远处全部清晰。"
- },
- {
-  "title": "视频 / 镜头与转场 / 定场镜头 (Establishing shot)",
-  "url": "video.html#i510",
-  "text": "开场交代地点的远景。"
- },
- {
-  "title": "视频 / 镜头与转场 / 大特写 (Extreme close-up)",
-  "url": "video.html#i511",
-  "text": "只放大眼睛或指尖等局部。"
- },
- {
-  "title": "视频 / 镜头与转场 / 插入镜头 (Insert shot)",
-  "url": "video.html#i512",
-  "text": "插入同一场景中的细节。"
- },
- {
-  "title": "视频 / 镜头与转场 / 变形剪切 (Morph cut)",
-  "url": "video.html#i513",
-  "text": "平滑衔接相同构图的两段画面。"
- },
- {
-  "title": "视频 / 镜头与转场 / 淡出到黑场 (Fade to black)",
-  "url": "video.html#i514",
-  "text": "画面逐渐变暗直至全黑。"
- },
- {
-  "title": "视频 / 镜头与转场 / 圈出 (Iris out)",
-  "url": "video.html#i515",
-  "text": "圆形窗口收拢，画面变黑。"
- },
- {
-  "title": "视频 / 镜头与转场 / 切出镜头 (Cutaway)",
-  "url": "video.html#i516",
-  "text": "切到其他对象后再切回。"
- },
- {
-  "title": "视频 / 镜头与转场 / 交叉剪辑 (Cross-cutting)",
-  "url": "video.html#i517",
-  "text": "交替呈现同时发生的两个场景。"
- },
- {
-  "title": "视频 / 镜头与转场 / 子弹时间 (Bullet time)",
-  "url": "video.html#i518",
-  "text": "时间静止，相机绕主体旋转。"
- },
- {
-  "title": "视频 / 镜头与转场 / 蒙太奇 (Montage)",
-  "url": "video.html#i519",
-  "text": "用一连串短镜头压缩时间。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 水彩画 (Watercolor)",
-  "url": "image.html#i520",
-  "text": "颜色晕染、留出纸白的淡雅画。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 厚涂油画 (Impasto oil painting)",
-  "url": "image.html#i521",
-  "text": "颜料堆厚，笔触清晰可见。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 水墨画 (Ink wash painting (sumi-e))",
-  "url": "image.html#i522",
-  "text": "只用墨色浓淡与晕染来画。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 浮世绘木版画 (Ukiyo-e woodblock print)",
-  "url": "image.html#i523",
-  "text": "轮廓线加平涂色块的木版画。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 点彩画 (Pointillism)",
-  "url": "image.html#i524",
-  "text": "用一个个小色点排列成画。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 彩色铅笔画 (Colored pencil drawing)",
-  "url": "image.html#i525",
-  "text": "细笔触层层叠加，可见纸纹。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 麻胶版画 (Linocut print)",
-  "url": "image.html#i526",
-  "text": "刻版印出的粗黑白线条。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 彩绘玻璃 (Stained glass)",
-  "url": "image.html#i527",
-  "text": "黑色铅条分隔的透光彩色玻璃。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 波普艺术 (Pop art)",
-  "url": "image.html#i528",
-  "text": "原色色块、粗黑轮廓加少量网点。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 霓虹灯招牌 (Neon sign)",
-  "url": "image.html#i529",
-  "text": "在暗墙上用发光灯管勾出形状。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 装饰艺术（Art Deco） (Art Deco)",
-  "url": "image.html#i530",
-  "text": "金与黑、放射直线与左右对称。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 新艺术运动（Art Nouveau） (Art Nouveau)",
-  "url": "image.html#i531",
-  "text": "以花草曲线勾边的装饰风格。"
- },
- {
-  "title": "图片 / 图片风格与处理 / Risograph 孔版印刷 (Risograph print)",
-  "url": "image.html#i532",
-  "text": "两三种油墨略微错位叠印。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 层叠纸雕 (Layered paper art)",
-  "url": "image.html#i533",
-  "text": "彩纸剪开层层叠放，靠阴影做出纵深。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 扁平插画 (Flat illustration)",
-  "url": "image.html#i534",
-  "text": "只有平涂色块，没有线条和阴影。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 线稿 (Line art)",
-  "url": "image.html#i535",
-  "text": "只用单色线条，不上色。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 像素画 (Pixel art)",
-  "url": "image.html#i536",
-  "text": "用方格像素画出的游戏风。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 体素艺术 (Voxel art)",
-  "url": "image.html#i537",
-  "text": "用小立方体堆成的3D。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 低多边形（Low poly） (Low poly)",
-  "url": "image.html#i538",
-  "text": "用三角面拼成的3D。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 纸模型 (Papercraft)",
-  "url": "image.html#i539",
-  "text": "纸张折叠粘贴组成的立体模型。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 黏土动画风 (Clay animation style)",
-  "url": "image.html#i540",
-  "text": "用黏土捏成、留着指纹的立体造型。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 刺绣 (Embroidery)",
-  "url": "image.html#i541",
-  "text": "用彩线在布上绣出图案。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 合成器浪潮（Synthwave） (Synthwave)",
-  "url": "image.html#i542",
-  "text": "80年代风的霓虹网格与条纹夕阳。"
- },
- {
-  "title": "图片 / 图片风格与处理 / 蓝图 (Blueprint)",
-  "url": "image.html#i543",
-  "text": "蓝底白线的设计图。"
- },
- {
-  "title": "动效 / 图表与图示 / 维恩图 (Venn diagram)",
-  "url": "motion.html#i544",
-  "text": "用重叠的圆表示共同点。"
- },
- {
-  "title": "动效 / 图表与图示 / 四象限矩阵（2×2） (2x2 matrix)",
-  "url": "motion.html#i545",
-  "text": "用纵横两条轴分成四块。"
- },
- {
-  "title": "动效 / 图表与图示 / 逻辑树 (Logic tree (issue tree))",
-  "url": "motion.html#i546",
-  "text": "把一个问题按分支拆解。"
- },
- {
-  "title": "动效 / 图表与图示 / 金字塔图 (Pyramid diagram)",
-  "url": "motion.html#i547",
-  "text": "由下往上叠起的层级。"
- },
- {
-  "title": "动效 / 图表与图示 / 思维导图 (Mind map)",
-  "url": "motion.html#i548",
-  "text": "从中心向四周发散联想。"
- },
- {
-  "title": "动效 / 图表与图示 / 流程图 (Flowchart)",
-  "url": "motion.html#i549",
-  "text": "用菱形分支一步步走完流程。"
- },
- {
-  "title": "动效 / 图表与图示 / 循环图 (Cycle diagram)",
-  "url": "motion.html#i550",
-  "text": "箭头连成一圈，循环往复。"
- },
- {
-  "title": "动效 / 图表与图示 / 鱼骨图 (Fishbone diagram)",
-  "url": "motion.html#i551",
-  "text": "以鱼骨的形状列出原因。"
- },
- {
-  "title": "动效 / 图表与图示 / 散点图 (Scatter plot)",
-  "url": "motion.html#i552",
-  "text": "用点的分布看两个数字的关系。"
- },
- {
-  "title": "动效 / 图表与图示 / 气泡图 (Bubble chart)",
-  "url": "motion.html#i553",
-  "text": "用圆的大小表示第三个数字。"
- },
- {
-  "title": "动效 / 图表与图示 / 热力图 (Heatmap)",
-  "url": "motion.html#i554",
-  "text": "用颜色深浅填充表格的格子。"
- },
- {
-  "title": "动效 / 图表与图示 / 雷达图 (Radar chart)",
-  "url": "motion.html#i555",
-  "text": "用蛛网的形状比较多个项目。"
- },
- {
-  "title": "动效 / 图表与图示 / 仪表图 (Gauge chart)",
-  "url": "motion.html#i556",
-  "text": "用半圆表盘和指针显示达成率。"
- },
- {
-  "title": "动效 / 图表与图示 / 组合图（柱形图＋折线图） (Combo chart (bar + line))",
-  "url": "motion.html#i557",
-  "text": "柱形和折线叠在一张图里（左右两个刻度）。"
- },
- {
-  "title": "动效 / 图表与图示 / 象形图（图标阵列） (Pictogram chart (icon array))",
-  "url": "motion.html#i558",
-  "text": "用人或物的图标数量表示比例。"
- },
- {
-  "title": "动效 / 图表与图示 / 百分比堆积条形图 (100% stacked bar chart)",
-  "url": "motion.html#i559",
-  "text": "把条按比例分段，比较构成。"
- },
- {
-  "title": "动效 / 图表与图示 / 甘特图 (Gantt chart)",
-  "url": "motion.html#i560",
-  "text": "在日期刻度上用横条排出工作期间。"
- },
- {
-  "title": "动效 / 图表与图示 / 时间轴 (Timeline)",
-  "url": "motion.html#i561",
-  "text": "在一条线上按时间顺序排列事件。"
- },
- {
-  "title": "动效 / 图表与图示 / 漏斗图 (Funnel chart)",
-  "url": "motion.html#i562",
-  "text": "人数逐级减少的漏斗。"
- },
- {
-  "title": "动效 / 图表与图示 / 客户旅程地图 (Customer journey map)",
-  "url": "motion.html#i563",
-  "text": "并列各阶段的行为和心情起伏。"
- },
- {
-  "title": "动效 / 图表与图示 / 矩形树图 (Treemap)",
-  "url": "motion.html#i564",
-  "text": "用方块大小表示整体的构成。"
- },
- {
-  "title": "动效 / 图表与图示 / 泳道图 (Swimlane diagram)",
-  "url": "motion.html#i565",
-  "text": "按负责人分泳道排列步骤。"
- },
- {
-  "title": "动效 / 图表与图示 / V 形流程图 (Chevron process)",
-  "url": "motion.html#i566",
-  "text": "横向排列箭头形状的步骤。"
- },
- {
-  "title": "动效 / 图表与图示 / 同心圆图 (Concentric circle diagram)",
-  "url": "motion.html#i567",
-  "text": "用嵌套的圆逐层缩小市场范围。"
- },
- {
-  "title": "动效 / 网页动效 / 滚动叙事 (Scrollytelling)",
-  "url": "motion.html#i568",
-  "text": "往下阅读时，固定在旁边的图随之切换。"
- },
- {
-  "title": "动效 / 网页动效 / 滚动序列帧动画 (Image sequence on scroll)",
-  "url": "motion.html#i569",
-  "text": "产品随着滚动旋转。"
- },
- {
-  "title": "动效 / 网页动效 / 滚动速度倾斜 (Velocity skew)",
-  "url": "motion.html#i570",
-  "text": "快速滚动时图片倾斜着流过。"
- },
- {
-  "title": "动效 / 网页动效 / 分屏反向滚动 (Multi-scroll (split scrolling))",
-  "url": "motion.html#i571",
-  "text": "左右两栏朝相反方向滚动。"
- },
- {
-  "title": "动效 / 网页动效 / 收缩式页眉 (Shrinking header)",
-  "url": "motion.html#i572",
-  "text": "滚动时缩成细长的悬浮胶囊形。"
- },
- {
-  "title": "动效 / 网页动效 / 揭示式页脚 (Reveal footer)",
-  "url": "motion.html#i573",
-  "text": "正文上移，露出固定在底部的页脚。"
- },
- {
-  "title": "动效 / 网页动效 / 封面流（Cover Flow） (Cover Flow)",
-  "url": "motion.html#i574",
-  "text": "倾斜的封面旋转到正中。"
- },
- {
-  "title": "动效 / 网页动效 / 无限画布 (Infinite canvas)",
-  "url": "motion.html#i575",
-  "text": "向任意方向拖动浏览，没有尽头。"
- },
- {
-  "title": "动效 / 网页动效 / Dock 放大效果 (Dock magnification)",
-  "url": "motion.html#i576",
-  "text": "离光标越近的图标越大。"
- },
- {
-  "title": "动效 / 网页动效 / 全息卡片 (Holographic card)",
-  "url": "motion.html#i577",
-  "text": "倾斜时彩虹光泽在表面流动。"
- },
- {
-  "title": "动效 / 网页动效 / 图片拖尾 (Image trail)",
-  "url": "motion.html#i578",
-  "text": "光标经过的地方排出一串照片。"
- },
- {
-  "title": "动效 / 网页动效 / 流体模拟 (Fluid simulation)",
-  "url": "motion.html#i579",
-  "text": "光标搅起旋转的彩色烟雾。"
- },
- {
-  "title": "动效 / 网页动效 / 刮刮卡 (Scratch to reveal)",
-  "url": "motion.html#i580",
-  "text": "刮开后露出下面的图案。"
- },
- {
-  "title": "动效 / 网页动效 / 滑动卡片 (Swipe cards)",
-  "url": "motion.html#i581",
-  "text": "向左或向右甩出卡片。"
- },
- {
-  "title": "动效 / 网页动效 / 翻牌显示（Split-flap） (Split-flap display)",
-  "url": "motion.html#i582",
-  "text": "像车站时刻牌一样逐字翻转更换。"
- },
- {
-  "title": "动效 / 网页动效 / FLIP 动画 (FLIP animation)",
-  "url": "motion.html#i583",
-  "text": "筛选后卡片滑动到新的位置重新排列。"
- },
- {
-  "title": "动效 / 网页动效 / 液态玻璃 (Liquid glass)",
-  "url": "motion.html#i584",
-  "text": "像水做的透镜一样弯曲背后的画面。"
- },
- {
-  "title": "动效 / 网页动效 / 长虹玻璃效果 (Fluted glass)",
-  "url": "motion.html#i585",
-  "text": "透过竖纹玻璃看到晃动的色彩。"
- },
- {
-  "title": "动效 / 网页动效 / 液态金属 (Liquid metal)",
-  "url": "motion.html#i586",
-  "text": "反光像熔化的金属一样流动。"
- },
- {
-  "title": "动效 / 网页动效 / 焦散 (Caustics)",
-  "url": "motion.html#i587",
-  "text": "水底摇曳的光网。"
- },
- {
-  "title": "动效 / 网页动效 / 树影光斑 (Dappled light)",
-  "url": "motion.html#i588",
-  "text": "叶影和阳光在墙上摇曳。"
- },
- {
-  "title": "动效 / 网页动效 / 等高线纹理 (Topographic contour lines)",
-  "url": "motion.html#i589",
-  "text": "等高线缓缓变换形状。"
- },
- {
-  "title": "动效 / 网页动效 / 半色调 (Halftone)",
-  "url": "motion.html#i590",
-  "text": "用网点的大小呈现画面。"
- },
- {
-  "title": "动效 / 网页动效 / CRT 显像管效果 (CRT effect)",
-  "url": "motion.html#i591",
-  "text": "用扫描线和光晕做出老式显像管的感觉。"
- },
- {
-  "title": "视频 / 视频生成与渲染 / 2026-12 视频模型五模型选型表",
-  "url": "video.html#i592",
-  "text": "Seedance/Kling/PixVerse/HappyWan/Muse Video 2 五模型各占一格，按镜头派活：样片先行、改稿不重跑、多参考调度、手边直达（2026-12 媒体与官方口径，未实测）。"
- },
- {
-  "title": "图片 / 图片风格与处理 / Nano Banana 3 分层编辑",
-  "url": "image.html#i593",
-  "text": "生图从整张重绘变成拆层改一层：点选隔离单个物体、平面图拆背景/物体/文字层、透明背景、HEX 改色、SVG 可编辑文字（Google 官方 2026-12-08）。"
- },
- {
-  "title": "动效 / 动效方法与分类 / Open UI 真实 App 交互录像库（21ar/open-ui）",
-  "url": "motion.html#i594",
-  "text": "500+ App 的 2,400+ 条真实交互录像配 DESIGN.md 指南：先看界面怎么响应点按/滑动/拖拽，再按指南把模式适配进自己项目，给设计师和 AI Agent 当动效参考（仓库自述，2026-12-23 核）。"
- },
- {
-  "title": "方法 / 工具与 Skill / diagram-design",
-  "url": "method.html#i595",
-  "text": "54 种编辑风图型生成自包含 HTML+SVG 图表 Skill，可导入 Mermaid/draw.io/Excalidraw/PlantUML 重绘，含 graphite 等三套皮肤预设。"
- },
- {
-  "title": "方法 / 设计方法 / 小红书起号：利他钩子与节点选题",
-  "url": "method.html#i596",
-  "text": "从炫技切到利他：节点选题 + 旧爆款翻新、成品惊艳度除以获得门槛、标题降门槛、单篇多拨人加系列关注钩子（Yooee 长文概括，数据作者自报未核实，配图未读）。"
- },
- {
-  "title": "方法 / 工具目录 / 11 个设计资源站核实清单",
-  "url": "method.html#i597",
-  "text": "逐站核实免费/付费与许可：灵感画廊免费看、图标与模板多为付费墙，Modulify 系五站同源，商用前先核许可。"
- }
+  {
+    "title": "动效字典 / 网页动效 / #001 鼠标聚光灯",
+    "url": "index.html#001",
+    "text": "鼠标移到卡片上时，一圈柔和的光晕跟随光标在卡片表面移动，离开后消失；深色卡片上效果最明显，常配合边框提亮"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #002 滚动显现",
+    "url": "index.html#002",
+    "text": "元素进入视口时从下方浮起并淡入到位，是长页面的标准入场方式"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #003 边缘流光",
+    "url": "index.html#003",
+    "text": "卡片边缘有一段彩色光带沿着边框缓慢流动，常用来标记主推套餐、进行中的状态或主按钮"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #004 磁吸按钮",
+    "url": "index.html#004",
+    "text": "光标靠近时按钮朝光标方向跟随移动，离开后弹性弹回原位"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #005 滚动叙事",
+    "url": "index.html#005",
+    "text": "一个区块滚动到视口顶部后固定住，继续滚动时在同一屏内依次讲完第 1、2、3 步，再恢复页面滚动（讲故事式长页的核心手法）"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #006 3D倾斜",
+    "url": "index.html#006",
+    "text": "鼠标在卡片上移动时，卡片朝光标方向倾斜，像拿在手里的实体卡，配合分层浮起和反光更有质感"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #007 文字解码",
+    "url": "index.html#007",
+    "text": "标题出现时先显示一串随机字符，然后从左到右逐字“解码”还原成真实文案，常见于极客风、AI 产品、终端风格的标题"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #008 流光扫过",
+    "url": "index.html#008",
+    "text": "一条倾斜的光带从左到右扫过徽章或按钮表面，瞬间提升质感"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #009 视差滚动",
+    "url": "index.html#009",
+    "text": "页面滚动时，不同图层以不同速度移动，远的慢、近的快，营造纵深感"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #010 数字递增",
+    "url": "index.html#010",
+    "text": "数字从 0 快速增长到目标值，停稳时轻微弹跳一下，常用来展示营收、用户数、完成率"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #011 悬停上浮",
+    "url": "index.html#011",
+    "text": "鼠标悬停时卡片微微抬起、阴影扩散，移开后复原，是最常用的“可点击”暗示"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #012 打字机效果",
+    "url": "index.html#012",
+    "text": "文字像被逐字敲出来一样出现，末尾跟一个闪烁的光标，输完后发送按钮点亮并被按下"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #013 错峰动画",
+    "url": "index.html#013",
+    "text": "同一组元素入场时依次出现、一个接一个，像波浪一样排开，引导视线移动"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #014 跑马灯",
+    "url": "index.html#014",
+    "text": "一组文字/标志在横条里持续向左移动、首尾无缝循环，充满动感"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #015 弹性动画",
+    "url": "index.html#015",
+    "text": "小元素入场时像被弹出来一样，先冲过目标尺寸再回落，轻巧活泼"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #016 缓动效果",
+    "url": "index.html#016",
+    "text": "不是某一个动画，而是所有动画共用的“速度曲线”：起步慢、中段快、结束慢，让运动看起来自然"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #017 3D倾斜光影面板",
+    "url": "index.html#017",
+    "text": "鼠标在面板上移动时，面板朝光标方向立体倾斜，同时一层高光跟随光标在表面移动、阴影向反方向偏移，像拿在手里的一块实体玻璃板"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #018 流体胶囊形变按钮",
+    "url": "index.html#018",
+    "text": "胶囊形按钮（两端全圆角）平时是规整的药丸形状，悬停或点击时边缘像液体一样冒出小气泡、拉伸变形再融合回去，整颗按钮像一滴会呼吸的液体"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #019 共享元素无缝展开",
+    "url": "index.html#019",
+    "text": "点击列表里的一张小卡片，它里面的图片（或标题）像长了翅膀一样飞起来、放大，落到详情页的对应位置，整个过程没有闪烁和跳变，感觉像是同一个元素从一处“长”到了另一处"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #020 磁吸游标与滚动码表",
+    "url": "index.html#020",
+    "text": "①磁吸游标：一个小圆点（或圆环）始终滞后跟随光标移动，靠近可点击元素时被“吸”过去并放大，像被磁铁吸住；②滚动码表：数字像汽车里程表一样，每一位在自己的窗口里竖向滚动到目标值，个位转十圈才带…"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #021 阻尼弹性抽屉",
+    "url": "index.html#021",
+    "text": "点击菜单后，一块面板从屏幕边缘滑入，滑到位时不是生硬刹住，而是像被弹簧拉住一样轻微过冲再回落、稳稳停住；关闭时同样带一点弹性回缩"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #022 动态弥散光晕边框",
+    "url": "index.html#022",
+    "text": "卡片边缘有一圈 2px 的彩色光边，颜色沿边框缓慢流动，同时一圈柔和的光晕从边框向外弥散开来，像霓虹灯管蒙了一层雾"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #023 物理弹簧交错流",
+    "url": "index.html#023",
+    "text": "一组卡片/列表项入场时不是同时出现，而是像多米诺骨牌一样一个接一个弹出来，每个都带弹簧过冲，先冲过目标尺寸再回落，整组像水流一样依次涌入"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #024 弹性微缩触觉反馈按钮",
+    "url": "index.html#024",
+    "text": "手指按下按钮的瞬间，按钮微微缩小、像被按进屏幕里，同时手机轻轻震一下；松开后按钮弹簧般弹回原尺寸，震感与回弹同时发生，按下去的感觉真实可感"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #025 流体高亮",
+    "url": "index.html#025",
+    "text": "分类导航圆角底色从当前项滑到目标项，前缘先走、尾部拉长、到位回弹，快速切换可从当前位置接续"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #026 卡片追光",
+    "url": "index.html#026",
+    "text": "按指针位置在卡片内生成柔和高光，最近边线最亮；键盘聚焦用静态描边"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #027 错落浮现",
+    "url": "index.html#027",
+    "text": "滚入时标题先浮现，条目每隔约 80ms 依次上移淡入；左侧进度标记顺视线走过各项"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #028 原位展开",
+    "url": "index.html#028",
+    "text": "卡片从原位置连续扩大为详情，封面/标题/圆角跟随同一过渡；关闭沿原路径返回，恢复滚动位置与焦点，支持 Esc"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #029 一键总览",
+    "url": "index.html#029",
+    "text": "四张项目页叠放露边缘，点击总览缩放成两列网格；点缩略页从其位置连续放大至内容区"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #030 透视轮播",
+    "url": "index.html#030",
+    "text": "可拖动封面轮播，中间正对、两侧缩小绕纵轴侧转；松手吸附最近一张；选中后黑胶滑出少许，背景随主色换色"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #031 玻璃停靠栏",
+    "url": "index.html#031",
+    "text": "底部半透明玻璃工具栏，按鼠标与图标中心距离连续计算放大与抬升，相邻逐级回落；指针停稳显示名称"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #032 玻璃导航展开",
+    "url": "index.html#032",
+    "text": "导航从触发按钮下方舒展开，半透明底色+细亮边+适度模糊，菜单与正文大标题错开"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #033 拖动排序",
+    "url": "index.html#033",
+    "text": "把手拖动列表项，抓起轻微抬升、其他项平滑让位；支持键盘上下移动"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #034 定价卡选中",
+    "url": "index.html#034",
+    "text": "点击套餐卡片水平展开一小段显示权益，边缘扫光+勾选标记弹入；价格和按钮始终可见"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #035 拖动对比",
+    "url": "index.html#035",
+    "text": "两版设计叠在同一视口，拖动把手揭开；抓手附近先走、上下两端延后约 0.1 秒，分界线自然弯曲"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #036 九宫格追光联动",
+    "url": "index.html#036",
+    "text": "3×3 玻璃卡区，亮点走卡片上边缘和卡缝，到交会处相邻卡映出冷蓝与暖金细边；经过触发点先点亮该卡再触发动作"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #037 滚动收藏画廊",
+    "url": "index.html#037",
+    "text": "三列画廊滚动换组，暖白亮点沿卡缝扫过，评分星逐颗弹亮、消息横滑、购物袋角标加一，最后光引到收藏按钮"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #038 路径描字",
+    "url": "index.html#038",
+    "text": "手写字标滚入视窗时沿真实笔画轨迹写出，先快后慢；减少动态直接呈现终态"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #039 长按蓄力",
+    "url": "index.html#039",
+    "text": "按住从正上方沿圆周填满进度环，满一圈只触发一次\"已解锁\"；中途松开平滑清空"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #040 圆形换肤",
+    "url": "index.html#040",
+    "text": "日夜切换从开关中心扩张圆形遮罩，半径覆盖最远角，再卸下旧主题"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #041 贴纸揭角",
+    "url": "index.html#041",
+    "text": "拖右下角沿斜折线掀起贴纸，超一半揭开否则回位；点击也能揭开"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #042 像素消散",
+    "url": "index.html#042",
+    "text": "移除缩略图时按小方格从一侧沿指针方向逐列松散消失，其他内容随后补位"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #043 上传变形",
+    "url": "index.html#043",
+    "text": "上传按钮在原位变成进度胶囊，用真实上传事件更新百分比；成功收窄显示对勾，失败给重试"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #044 字形变宽",
+    "url": "index.html#044",
+    "text": "可变字体试样，滑块映射 wdth 轴，同一词从窄体舒展成宽体，字号/基线/中心点固定"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #045 翻页时钟",
+    "url": "index.html#045",
+    "text": "机械字牌上下分片，仅翻动变化的那一位，旧字上半片落下、新字下半片接住"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #046 翻面票券",
+    "url": "index.html#046",
+    "text": "票券绕纵轴翻转半圈，正面活动信息、背面座位/二维码；读屏只读当前一面"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #047 抽屉菜单",
+    "url": "index.html#047",
+    "text": "窄屏左侧抽屉导航，打开时焦点留在菜单内，关闭焦点回按钮、恢复滚动位置"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #048 标签撕除",
+    "url": "index.html#048",
+    "text": "点关闭图标标签边角先翘起、沿拖离方向轻转缩小淡出，其他标签补位；可撤销"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #049 轮廓变形",
+    "url": "index.html#049",
+    "text": "状态图标从圆角方框收成圆形、内部短线顺势变对勾；用可插值矢量路径"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #050 下拉刷新",
+    "url": "index.html#050",
+    "text": "仅列表在顶部时跟随手势，拉过阈值显示\"松手刷新\"，到真实请求结束再收起"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #051 点阵加载",
+    "url": "index.html#051",
+    "text": "3×5 圆点从左上到右下依次放大亮起再回落；减少动态显示静态\"加载中\""
+  },
+  {
+    "title": "动效字典 / 网页动效 / #052 折叠列表",
+    "url": "index.html#052",
+    "text": "手风琴问答，点击展开、箭头转向；快速切换从当前高度继续"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #053 色板展开",
+    "url": "index.html#053",
+    "text": "配色卡叠放露颜色边，点击绕同一角依次扇开；点某张复制色值并显示\"已复制\""
+  },
+  {
+    "title": "动效字典 / 网页动效 / #054 指纹描摹",
+    "url": "index.html#054",
+    "text": "指纹弧线从中心向外依次描出，完成后显示对勾；纯界面样例，不读取/存储生物识别数据"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #055 文字擦亮",
+    "url": "index.html#055",
+    "text": "窄光束从左到右擦亮标题，底层保持可读；首次入视口播放一次"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #056 雷达扫描",
+    "url": "index.html#056",
+    "text": "三圈刻度固定，扫描扇面旋转一圈，扫过目标点位亮起扩散短波纹"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #057 评分连亮",
+    "url": "index.html#057",
+    "text": "悬停预览，点击第 N 颗后 1 至 N 颗沿顺序弹亮，约 250ms 内停稳，同步显示分数"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #058 滑动归档",
+    "url": "index.html#058",
+    "text": "消息左滑露出\"归档\"，轻滑停在可点击位置，归档后本行退出、其他行补位，显示可撤销提示"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #059 心跳监测",
+    "url": "index.html#059",
+    "text": "心率图高亮轨迹从左向右推进，经过波峰短暂亮起、尾迹衰减；常驻清晰数值和单位"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #060 购物袋加一",
+    "url": "index.html#060",
+    "text": "添加请求成功后右上角数量徽标抬起、切换新数字并回落；失败显示可再次操作的反馈"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #061 对齐切换",
+    "url": "index.html#061",
+    "text": "左对齐与居中切换，选中底片滑到该项，预览各行文字同时移向新锚点"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #062 缓动 Easing",
+    "url": "index.html#062",
+    "text": "网页动效 · 手感：先认名，再找做法。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #063 弹簧 Spring",
+    "url": "index.html#063",
+    "text": "网页动效 · 手感：先认名，再找做法。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #064 基础款 Fade · Slide · Scale",
+    "url": "index.html#064",
+    "text": "网页动效 · 首屏入场：先认名，再找做法。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #065 按行显现 Line reveal",
+    "url": "index.html#065",
+    "text": "网页动效 · 首屏入场：先认名，再找做法。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #066 交错出现 Stagger",
+    "url": "index.html#066",
+    "text": "网页动效 · 首屏入场：先认名，再找做法。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #067 模糊显现 Blur reveal",
+    "url": "index.html#067",
+    "text": "网页动效 · 首屏入场：先认名，再找做法。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #068 揭示 Reveal",
+    "url": "index.html#068",
+    "text": "网页动效 · 首屏入场：先认名，再找做法。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #069 流光文字 Text shimmer",
+    "url": "index.html#069",
+    "text": "网页动效 · 首屏入场：先认名，再找做法。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #070 按字符显现 Character reveal",
+    "url": "index.html#070",
+    "text": "网页动效 · 首屏文字：先认名，再找做法。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #071 乱码解码 Scramble text",
+    "url": "index.html#071",
+    "text": "网页动效 · 首屏文字：先认名，再找做法。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #072 文字变形 Text morphing",
+    "url": "index.html#072",
+    "text": "网页动效 · 首屏文字：先认名，再找做法。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #073 打字机 Typewriter",
+    "url": "index.html#073",
+    "text": "网页动效 · 首屏文字：先认名，再找做法。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #074 平滑滚动 Smooth scroll",
+    "url": "index.html#074",
+    "text": "网页动效 · 开始滚动：先认名，再找做法。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #075 滚动触发 / 跟着滚动走 Scroll-triggered / Scroll-linked",
+    "url": "index.html#075",
+    "text": "网页动效 · 开始滚动：先认名，再找做法。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #076 视差 Parallax",
+    "url": "index.html#076",
+    "text": "网页动效 · 开始滚动：先认名，再找做法。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #077 固定式滚动叙事 Sticky scrollytelling",
+    "url": "index.html#077",
+    "text": "网页动效 · 做工：先认名，再找做法。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #078 滚动缩放 Scroll zoom",
+    "url": "index.html#078",
+    "text": "网页动效 · 做工：先认名，再找做法。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #079 图片序列 Image sequence",
+    "url": "index.html#079",
+    "text": "网页动效 · 做工：先认名，再找做法。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #080 横向滚动 Horizontal scroll",
+    "url": "index.html#080",
+    "text": "网页动效 · 版本和评价：先认名，再找做法。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #081 滚动吸附 Scroll snap",
+    "url": "index.html#081",
+    "text": "网页动效 · 版本和评价：先认名，再找做法。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #082 跑马灯 Marquee",
+    "url": "index.html#082",
+    "text": "网页动效 · 版本和评价：先认名，再找做法。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #083 滚动淡入 (Fade-in on scroll)",
+    "url": "index.html#083",
+    "text": "滚动时，标题、卡片和正文进入视口后依次上移、淡入到位。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #084 吸顶导航 (Sticky header)",
+    "url": "index.html#084",
+    "text": "公告条滚出画面，下方导航停在顶端，正文在其下继续滚动。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #085 滚动固定 (Pinning)",
+    "url": "index.html#085",
+    "text": "深蓝区块占满视口后固定，继续滚动依次展示 1→2→3，再恢复页面滚动。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #086 横向滚动 (Horizontal scroll)",
+    "url": "index.html#086",
+    "text": "页面向下滚动时区块保持固定，四张编号作品卡片向左移动。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #087 滚动吸附 (Scroll snap)",
+    "url": "index.html#087",
+    "text": "小幅滚动后页面自动补足距离，使下一节顶部对齐视口。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #088 滚动进度条 (Scroll progress bar)",
+    "url": "index.html#088",
+    "text": "随着文章向下滚动，顶部线条从左向右延长，到页尾时填满。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #089 荧光笔动画 (Highlighter animation)",
+    "url": "index.html#089",
+    "text": "文案进入视口后，黄色笔画从左向右覆盖关键词下半部。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #090 悬停抬升 (Hover lift)",
+    "url": "index.html#090",
+    "text": "光标下的卡片微微抬起、阴影扩散，移开后复原。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #091 悬停图片缩放 (Image zoom on hover)",
+    "url": "index.html#091",
+    "text": "光标下的图片缓慢放大，边框不变，移开后缩回。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #092 光标跟随 (Cursor follower)",
+    "url": "index.html#092",
+    "text": "光标移动时，橙色圆圈在后方跟随。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #093 波纹效果 (Ripple effect)",
+    "url": "index.html#093",
+    "text": "每次点击后白色圆圈从点击点扩散并填满按钮，再逐渐消失。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #094 下划线动画 (Underline animation)",
+    "url": "index.html#094",
+    "text": "光标下的链接出现橙色下划线，移开后向右缩短消失。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #095 前后对比滑块 (Before/after slider)",
+    "url": "index.html#095",
+    "text": "左右拖动分界线，改变灰色原图和彩色效果图的可见比例。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #096 离站提示弹窗 (Exit-intent popup)",
+    "url": "index.html#096",
+    "text": "光标向标签页或关闭按钮移动并越过页顶时，背景变暗，出现“稍等”弹窗，点击 × 关闭。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #097 预加载画面 (Preloader)",
+    "url": "index.html#097",
+    "text": "深蓝画面中的数字从 0% 增至 100%，随后画面升起，下方页面淡入。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #098 懒加载 (Lazy loading)",
+    "url": "index.html#098",
+    "text": "灰色占位进入视口后出现加载指示器，图片加载完成后淡入，首行从一开始就已加载。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #099 无限滚动 (Infinite scroll)",
+    "url": "index.html#099",
+    "text": "滚动至列表末尾后出现加载指示器，再追加三条内容以继续阅读。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #100 页面转场 (Page transition)",
+    "url": "index.html#100",
+    "text": "点击作品卡片后橙色面板从左侧扫入，URL 改变，面板从右侧退出并露出详情页，返回时同样过渡。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #101 平滑滚动 (Smooth scroll)",
+    "url": "index.html#101",
+    "text": "点击“价格”后页面平滑下移至价格区，右下角箭头可平滑返回顶部。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #102 动态渐变 (Animated gradient)",
+    "url": "index.html#102",
+    "text": "标题后方柔和的橙、浅橙、蓝、浅蓝色块绕圈漂移，相互融合。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #103 悬浮动画 (Floating animation)",
+    "url": "index.html#103",
+    "text": "标题旁的手机、爱心角标和评分标签轻轻浮动，手机下的阴影同步伸缩。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #104 节日光绘贺卡",
+    "url": "index.html#104",
+    "text": "Canvas 粒子光绘生成高清贺卡，10 种主题，离线单文件。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #105 滚动动效仓库选型",
+    "url": "index.html#105",
+    "text": "没有一个仓库叫 scroll-motion：GSAP skills 与 react-scroll-motion 二选一。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #106 GSAP Skills",
+    "url": "index.html#106",
+    "text": "把官方缓动、时间线与 ScrollTrigger 规范教给 AI。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #107 Three.js",
+    "url": "index.html#107",
+    "text": "浏览器里做 3D 的 JavaScript 库（WebGL / WebGPU）。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #108 React Three Fiber",
+    "url": "index.html#108",
+    "text": "把 3D 场景当 React 组件写（Three.js 声明式渲染器）。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #109 Theatre.js",
+    "url": "index.html#109",
+    "text": "给 Three.js / 网页场景打关键帧的可视化动效编辑器。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #110 Anime.js",
+    "url": "index.html#110",
+    "text": "用 stagger 时间差与 Timeline 编排网页动效。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #111 Scrolltide Shader 背景",
+    "url": "index.html#111",
+    "text": "277 个 WebGL 动态背景，MP4/图片/React 组件三种形式（付费）。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #112 Recordmee 3D 滚动动画灵感",
+    "url": "index.html#112",
+    "text": "3D 网站与滚动动画灵感站（站点当前 402，内容未核实）。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #113 滚动时间轴 (Timeline on scroll)",
+    "url": "index.html#113",
+    "text": "滚动时时间轴的线条随之延伸。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #114 滚动文字显现 (Scroll text reveal)",
+    "url": "index.html#114",
+    "text": "随着阅读，文字逐字变深。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #115 堆叠卡片 (Stacking cards)",
+    "url": "index.html#115",
+    "text": "滚动时卡片层层叠起。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #116 滚动切换背景色 (Background color change on scroll)",
+    "url": "index.html#116",
+    "text": "按区块切换页面背景色。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #117 滚动隐藏页头 (Hide-on-scroll header)",
+    "url": "index.html#117",
+    "text": "向下滚动时隐藏，向上滚动时出现。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #118 滚动监听 (Scrollspy)",
+    "url": "index.html#118",
+    "text": "目录高亮当前阅读的章节。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #119 回到顶部按钮 (Back-to-top button)",
+    "url": "index.html#119",
+    "text": "往下滚动后出现，点击回到顶部。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #120 滚动放大 (Zoom on scroll)",
+    "url": "index.html#120",
+    "text": "图片随滚动放大至铺满屏幕。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #121 3D 倾斜 (3D tilt on hover)",
+    "url": "index.html#121",
+    "text": "卡片随光标方向立体倾斜。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #122 聚光灯悬停 (Spotlight hover)",
+    "url": "index.html#122",
+    "text": "只有光标周围变亮。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #123 悬停切换图片 (Image swap on hover)",
+    "url": "index.html#123",
+    "text": "悬停时换成另一张照片。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #124 悬停文字翻滚 (Text roll on hover)",
+    "url": "index.html#124",
+    "text": "文字向上翻转并替换。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #125 悬停图片预览 (Hover image reveal)",
+    "url": "index.html#125",
+    "text": "悬停列表项时显示对应照片。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #126 浮动标签 (Floating label)",
+    "url": "index.html#126",
+    "text": "开始输入时标签上移。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #127 实时校验 (Inline validation)",
+    "url": "index.html#127",
+    "text": "输入时即时显示对错。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #128 加载按钮 (Loading button)",
+    "url": "index.html#128",
+    "text": "点击后在按钮内显示加载中到完成。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #129 视图过渡 (View transition (shared element))",
+    "url": "index.html#129",
+    "text": "列表中的照片直接展开为详情页。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #130 灯箱 (Lightbox)",
+    "url": "index.html#130",
+    "text": "点击图片后在变暗的背景上放大。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #131 图片热点 (Hotspots)",
+    "url": "index.html#131",
+    "text": "点击图片上的圆点显示说明。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #132 倒计时 (Countdown timer)",
+    "url": "index.html#132",
+    "text": "显示距截止时间的剩余时间并递减。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #133 动态形状分隔线 (Animated shape divider)",
+    "url": "index.html#133",
+    "text": "持续摆动的波浪形区块分隔线。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #134 点赞动画 (Like button animation)",
+    "url": "index.html#134",
+    "text": "点击后爱心迸发弹出。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #135 向下滚动提示 (Scroll-down cue)",
+    "url": "index.html#135",
+    "text": "持续循环、引导向下滚动的动画。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #136 背景视频 (Background video)",
+    "url": "index.html#136",
+    "text": "首屏背景中播放视频。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #137 滚动叙事 (Scrollytelling)",
+    "url": "index.html#137",
+    "text": "往下阅读时，固定在旁边的图随之切换。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #138 滚动序列帧动画 (Image sequence on scroll)",
+    "url": "index.html#138",
+    "text": "产品随着滚动旋转。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #139 滚动速度倾斜 (Velocity skew)",
+    "url": "index.html#139",
+    "text": "快速滚动时图片倾斜着流过。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #140 分屏反向滚动 (Multi-scroll (split scrolling))",
+    "url": "index.html#140",
+    "text": "左右两栏朝相反方向滚动。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #141 收缩式页眉 (Shrinking header)",
+    "url": "index.html#141",
+    "text": "滚动时缩成细长的悬浮胶囊形。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #142 揭示式页脚 (Reveal footer)",
+    "url": "index.html#142",
+    "text": "正文上移，露出固定在底部的页脚。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #143 封面流（Cover Flow） (Cover Flow)",
+    "url": "index.html#143",
+    "text": "倾斜的封面旋转到正中。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #144 无限画布 (Infinite canvas)",
+    "url": "index.html#144",
+    "text": "向任意方向拖动浏览，没有尽头。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #145 Dock 放大效果 (Dock magnification)",
+    "url": "index.html#145",
+    "text": "离光标越近的图标越大。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #146 全息卡片 (Holographic card)",
+    "url": "index.html#146",
+    "text": "倾斜时彩虹光泽在表面流动。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #147 图片拖尾 (Image trail)",
+    "url": "index.html#147",
+    "text": "光标经过的地方排出一串照片。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #148 流体模拟 (Fluid simulation)",
+    "url": "index.html#148",
+    "text": "光标搅起旋转的彩色烟雾。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #149 刮刮卡 (Scratch to reveal)",
+    "url": "index.html#149",
+    "text": "刮开后露出下面的图案。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #150 滑动卡片 (Swipe cards)",
+    "url": "index.html#150",
+    "text": "向左或向右甩出卡片。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #151 翻牌显示（Split-flap） (Split-flap display)",
+    "url": "index.html#151",
+    "text": "像车站时刻牌一样逐字翻转更换。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #152 FLIP 动画 (FLIP animation)",
+    "url": "index.html#152",
+    "text": "筛选后卡片滑动到新的位置重新排列。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #153 液态玻璃 (Liquid glass)",
+    "url": "index.html#153",
+    "text": "像水做的透镜一样弯曲背后的画面。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #154 长虹玻璃效果 (Fluted glass)",
+    "url": "index.html#154",
+    "text": "透过竖纹玻璃看到晃动的色彩。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #155 液态金属 (Liquid metal)",
+    "url": "index.html#155",
+    "text": "反光像熔化的金属一样流动。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #156 焦散 (Caustics)",
+    "url": "index.html#156",
+    "text": "水底摇曳的光网。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #157 树影光斑 (Dappled light)",
+    "url": "index.html#157",
+    "text": "叶影和阳光在墙上摇曳。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #158 等高线纹理 (Topographic contour lines)",
+    "url": "index.html#158",
+    "text": "等高线缓缓变换形状。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #159 半色调 (Halftone)",
+    "url": "index.html#159",
+    "text": "用网点的大小呈现画面。"
+  },
+  {
+    "title": "动效字典 / 网页动效 / #160 CRT 显像管效果 (CRT effect)",
+    "url": "index.html#160",
+    "text": "用扫描线和光晕做出老式显像管的感觉。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #161 模态对话框 (Modal dialog)",
+    "url": "index.html#161",
+    "text": "点击“打开”后背景变暗，小窗口放大到中央；点击 × 关闭。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #162 抽屉面板 (Drawer (Off-canvas))",
+    "url": "index.html#162",
+    "text": "点击“菜单”后高面板从左侧滑入，点击外部后滑回。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #163 底部面板 (Bottom sheet)",
+    "url": "index.html#163",
+    "text": "手指点击“查看详情”，面板从底部升起，下拖手柄关闭。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #164 折叠面板 (Accordion)",
+    "url": "index.html#164",
+    "text": "点击第一个标题展开内容，下方条目被推开；再次点击收起。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #165 下拉选择框 (Dropdown (select))",
+    "url": "index.html#165",
+    "text": "点击字段后下方出现四个选项，选择“名古屋”后列表收起并填入字段。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #166 文字提示 (Tooltip)",
+    "url": "index.html#166",
+    "text": "悬停问号图标时，上方黑色气泡显示简短说明；移开后消失。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #167 气泡卡片 (Popover)",
+    "url": "index.html#167",
+    "text": "点击“详情”后右侧出现带指示角的白色面板，点击内部“确定”关闭。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #168 轻提示 (Toast notification)",
+    "url": "index.html#168",
+    "text": "点击“保存”后，黑色通知滑入右下角，稍后自行滑出。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #169 选项卡 (Tabs)",
+    "url": "index.html#169",
+    "text": "依次点击概览、价格、评价，蓝色下划线滑动，下方内容切换。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #170 轮播图 (Carousel)",
+    "url": "index.html#170",
+    "text": "每次点击右箭头，三张图片组成的横排向左移动一格，下方圆点同步切换。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #171 切换开关 (Toggle switch)",
+    "url": "index.html#171",
+    "text": "前三行设置中的前两个开关依次开启，再依次关闭。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #172 分段选择器 (Segmented control)",
+    "url": "index.html#172",
+    "text": "点击日、周、月，蓝色高亮滑动，下方柱状图高度变化。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #173 筛选标签 (Filter chips)",
+    "url": "index.html#173",
+    "text": "点击“新品”和“免费”标签后出现勾号并变蓝，不匹配的卡片淡出。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #174 范围滑块 (Range slider)",
+    "url": "index.html#174",
+    "text": "左右滑块向中间移动以缩小价格范围，然后回到原位。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #175 数字步进器 (Stepper (+/−))",
+    "url": "index.html#175",
+    "text": "点击加号三次，数字从 1 变为 4；点击减号三次，回到 1。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #176 分页 (Pagination)",
+    "url": "index.html#176",
+    "text": "依次点击第 2、3 页，蓝色圆圈移动，上方列表切换，最后回到第 1 页。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #177 汉堡菜单 (Hamburger menu)",
+    "url": "index.html#177",
+    "text": "点击页头三线图标后变为 ×，下方展开菜单；再次点击关闭。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #178 面包屑导航 (Breadcrumbs)",
+    "url": "index.html#178",
+    "text": "点击面包屑中的“课程”返回列表，再点击卡片进入详情。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #179 大型下拉菜单 (Mega menu)",
+    "url": "index.html#179",
+    "text": "悬停“产品”出现全宽分组面板，移开后关闭。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #180 步骤指示器 (Step indicator)",
+    "url": "index.html#180",
+    "text": "每次点击“下一步”，四个圆点中的下一个被选中，蓝色连接线延长。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #181 骨架屏 (Skeleton screen)",
+    "url": "index.html#181",
+    "text": "点击“重新加载”后列表变为同形状的灰块，扫光经过，加载结束后恢复内容。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #182 加载指示器 (Spinner)",
+    "url": "index.html#182",
+    "text": "点击“发送”后卡片蒙上白色，中央蓝色弧线旋转，完成后变为勾号并消失。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #183 角标 (Badge)",
+    "url": "index.html#183",
+    "text": "每次收到通知，铃铛上的蓝色角标依次显示 1、2、3，点击铃铛清除。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #184 空状态 (Empty state)",
+    "url": "index.html#184",
+    "text": "删除两条列表项后，显示空盒子插画、“暂无内容”和添加按钮。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #185 Lottie 动效格式",
+    "url": "index.html#185",
+    "text": "AE 动画导出 JSON，各端原生渲染，又轻又能缩放。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #186 React Bits",
+    "url": "index.html#186",
+    "text": "200+ 动画组件，抄走改自己的动效库。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #187 ui-motion-skill",
+    "url": "index.html#187",
+    "text": "UI 动效组件库与视频成片流程。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #188 Motion（原 Framer Motion）",
+    "url": "index.html#188",
+    "text": "页面切换、列表重排、布局动画的 React/JS 动效库。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #189 Matter.js",
+    "url": "index.html#189",
+    "text": "下落、弹跳、碰撞、堆叠的 2D 刚体物理引擎。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #190 Rapier",
+    "url": "index.html#190",
+    "text": "Rust 写的 2D/3D 物理引擎，网页里跑 3D 碰撞靠它。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #191 tsParticles",
+    "url": "index.html#191",
+    "text": "纸屑、烟花、火花、雪花——配置式粒子效果库。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #192 Scrolltide 动画组件",
+    "url": "index.html#192",
+    "text": "154 个 React 动效组件 prompt，粘贴给 Claude/Cursor/v0 直接生成（付费）。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #193 affectUI",
+    "url": "index.html#193",
+    "text": "312 个 React 组件与动效，75 个免费 MIT，单文件无依赖。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #194 Originkit",
+    "url": "index.html#194",
+    "text": "873 个动画组件可预览，复制代码需登录（免费有日限）。"
+  },
+  {
+    "title": "动效字典 / 动效组件 / #195 HorizonX",
+    "url": "index.html#195",
+    "text": "1000+ UI kits 与设计资产订阅库，含 shader 与交互工具。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #196 明暗条",
+    "url": "index.html#196",
+    "text": "三条竖条依次点亮/变暗"
+  },
+  {
+    "title": "动效字典 / 微交互 / #197 花瓣开关",
+    "url": "index.html#197",
+    "text": "花瓣依次绽开/收起的开关"
+  },
+  {
+    "title": "动效字典 / 微交互 / #198 磁吸网格",
+    "url": "index.html#198",
+    "text": "九宫格子被指针吸住偏移"
+  },
+  {
+    "title": "动效字典 / 微交互 / #199 扇形卡片",
+    "url": "index.html#199",
+    "text": "卡片扇形展开"
+  },
+  {
+    "title": "动效字典 / 微交互 / #200 黏性导航",
+    "url": "index.html#200",
+    "text": "胶囊导航跟手滑动"
+  },
+  {
+    "title": "动效字典 / 微交互 / #201 方块呼吸",
+    "url": "index.html#201",
+    "text": "四方块依次明暗呼吸"
+  },
+  {
+    "title": "动效字典 / 微交互 / #202 弹性开关",
+    "url": "index.html#202",
+    "text": "开关钮弹性滑过"
+  },
+  {
+    "title": "动效字典 / 微交互 / #203 液滴融合",
+    "url": "index.html#203",
+    "text": "两滴液体靠近融成一滴"
+  },
+  {
+    "title": "动效字典 / 微交互 / #204 纸飞机发送",
+    "url": "index.html#204",
+    "text": "纸飞机沿弧线飞走"
+  },
+  {
+    "title": "动效字典 / 微交互 / #205 分档旋钮",
+    "url": "index.html#205",
+    "text": "旋钮带刻度感逐档转动"
+  },
+  {
+    "title": "动效字典 / 微交互 / #206 骨牌传动",
+    "url": "index.html#206",
+    "text": "斜条依次倒下传导"
+  },
+  {
+    "title": "动效字典 / 微交互 / #207 卵石评分",
+    "url": "index.html#207",
+    "text": "五颗圆点依次点亮评 5/5"
+  },
+  {
+    "title": "动效字典 / 微交互 / #208 软糖弹块",
+    "url": "index.html#208",
+    "text": "方块像软糖一样被压扁弹起"
+  },
+  {
+    "title": "动效字典 / 微交互 / #209 滑动确认",
+    "url": "index.html#209",
+    "text": "滑块滑到头确认"
+  },
+  {
+    "title": "动效字典 / 微交互 / #210 收藏书签",
+    "url": "index.html#210",
+    "text": "书签翻折落下"
+  },
+  {
+    "title": "动效字典 / 微交互 / #211 景深卡组",
+    "url": "index.html#211",
+    "text": "卡片前后错开带景深"
+  },
+  {
+    "title": "动效字典 / 微交互 / #212 菜单变形",
+    "url": "index.html#212",
+    "text": "三线变 ×，菜单展开"
+  },
+  {
+    "title": "动效字典 / 微交互 / #213 弹力弦",
+    "url": "index.html#213",
+    "text": "横线被拨动后震荡"
+  },
+  {
+    "title": "动效字典 / 微交互 / #214 触点涟漪",
+    "url": "index.html#214",
+    "text": "点击处涟漪扩散"
+  },
+  {
+    "title": "动效字典 / 微交互 / #215 游动页码",
+    "url": "index.html#215",
+    "text": "圆点指示器游动切换页码"
+  },
+  {
+    "title": "动效字典 / 微交互 / #216 下载圆环",
+    "url": "index.html#216",
+    "text": "圆环进度 + 完成变勾"
+  },
+  {
+    "title": "动效字典 / 微交互 / #217 图表页签",
+    "url": "index.html#217",
+    "text": "D/W/M/Y 切换柱状图升降"
+  },
+  {
+    "title": "动效字典 / 微交互 / #218 消息铃铛",
+    "url": "index.html#218",
+    "text": "铃铛摇摆、角标 1 弹出"
+  },
+  {
+    "title": "动效字典 / 微交互 / #219 墨滴开关",
+    "url": "index.html#219",
+    "text": "墨滴晕开切换状态"
+  },
+  {
+    "title": "动效字典 / 微交互 / #220 翘板开关",
+    "url": "index.html#220",
+    "text": "跷跷板式两端翘起"
+  },
+  {
+    "title": "动效字典 / 微交互 / #221 波形拖头",
+    "url": "index.html#221",
+    "text": "音频波形上拖动播放头"
+  },
+  {
+    "title": "动效字典 / 微交互 / #222 回弹播放",
+    "url": "index.html#222",
+    "text": "播放/暂停键弹性切换"
+  },
+  {
+    "title": "动效字典 / 微交互 / #223 弹性搜索",
+    "url": "index.html#223",
+    "text": "搜索框弹性展开"
+  },
+  {
+    "title": "动效字典 / 微交互 / #224 数字滚轮",
+    "url": "index.html#224",
+    "text": "数字滚动增减（19，−/+）"
+  },
+  {
+    "title": "动效字典 / 微交互 / #225 潮汐进度",
+    "url": "index.html#225",
+    "text": "圆形里水位涨到 18%"
+  },
+  {
+    "title": "动效字典 / 微交互 / #226 半影弧",
+    "url": "index.html#226",
+    "text": "半圆弧光扫过"
+  },
+  {
+    "title": "动效字典 / 微交互 / #227 磁场点阵",
+    "url": "index.html#227",
+    "text": "点阵被指针吸出波纹"
+  },
+  {
+    "title": "动效字典 / 微交互 / #228 勾选清单",
+    "url": "index.html#228",
+    "text": "三行清单逐项打勾"
+  },
+  {
+    "title": "动效字典 / 微交互 / #229 翻转硬币",
+    "url": "index.html#229",
+    "text": "硬币 3D 翻转"
+  },
+  {
+    "title": "动效字典 / 微交互 / #230 环形菜单",
+    "url": "index.html#230",
+    "text": "菜单项环形散开"
+  },
+  {
+    "title": "动效字典 / 微交互 / #231 轨道光点",
+    "url": "index.html#231",
+    "text": "光点沿轨道运行"
+  },
+  {
+    "title": "动效字典 / 微交互 / #232 开屏动画",
+    "url": "index.html#232",
+    "text": "App 微交互 · 打开 App：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #233 大标题折叠",
+    "url": "index.html#233",
+    "text": "App 微交互 · 打开 App：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #234 橡皮筋回弹",
+    "url": "index.html#234",
+    "text": "App 微交互 · 打开 App：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #235 下拉刷新 / 上拉加载",
+    "url": "index.html#235",
+    "text": "App 微交互 · 打开 App：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #236 下拉二楼",
+    "url": "index.html#236",
+    "text": "App 微交互 · 打开 App：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #237 双击点赞",
+    "url": "index.html#237",
+    "text": "App 微交互 · 首页晒单：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #238 长按菜单",
+    "url": "index.html#238",
+    "text": "App 微交互 · 首页晒单：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #239 吸边悬浮球",
+    "url": "index.html#239",
+    "text": "App 微交互 · 首页晒单：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #240 导航栏渐变",
+    "url": "index.html#240",
+    "text": "App 微交互 · 商品详情：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #241 吸顶",
+    "url": "index.html#241",
+    "text": "App 微交互 · 商品详情：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #242 下拉放大头图",
+    "url": "index.html#242",
+    "text": "App 微交互 · 商品详情：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #243 陀螺仪视差",
+    "url": "index.html#243",
+    "text": "App 微交互 · 商品详情：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #244 双指缩放",
+    "url": "index.html#244",
+    "text": "App 微交互 · 看大图：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #245 下滑关闭",
+    "url": "index.html#245",
+    "text": "App 微交互 · 看大图：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #246 半屏弹层",
+    "url": "index.html#246",
+    "text": "App 微交互 · 加购和返回：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #247 飞入购物车",
+    "url": "index.html#247",
+    "text": "App 微交互 · 加购和返回：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #248 侧滑返回",
+    "url": "index.html#248",
+    "text": "App 微交互 · 加购和返回：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #249 滑动卡片",
+    "url": "index.html#249",
+    "text": "App 微交互 · 挑配色和分类：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #250 分类联动",
+    "url": "index.html#250",
+    "text": "App 微交互 · 挑配色和分类：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #251 拖拽排序",
+    "url": "index.html#251",
+    "text": "App 微交互 · 我的：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #252 左滑操作",
+    "url": "index.html#252",
+    "text": "App 微交互 · 购物袋到付款：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #253 键盘顶起",
+    "url": "index.html#253",
+    "text": "App 微交互 · 购物袋到付款：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #254 动态提示胶囊",
+    "url": "index.html#254",
+    "text": "App 微交互 · 购物袋到付款：天天在用的小动作。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #255 三套 36 微交互区分表（索引）",
+    "url": "index.html#255",
+    "text": "三套 36 微交互是三套不同材料，引用先报套名，不能合并混引。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #256 Bencho",
+    "url": "index.html#256",
+    "text": "203 个可在线调参的 React 交互组件与微交互。"
+  },
+  {
+    "title": "动效字典 / 微交互 / #257 60fps.design",
+    "url": "index.html#257",
+    "text": "2193 个真实 App 动效录屏参考，按 App 与动效类型查。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #258 弹性入场 (Pop-in)",
+    "url": "index.html#258",
+    "text": "应用图标弹跳着出现，通知角标稍后弹出。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #259 交错入场 (Stagger)",
+    "url": "index.html#259",
+    "text": "柱状图从左到右依次升起，每根柱子略有延迟。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #260 放射迸发 (Burst)",
+    "url": "index.html#260",
+    "text": "点赞爱心点亮的同时，周围的圆环、线条和粒子向外迸发。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #261 描边动画 (Line draw)",
+    "url": "index.html#261",
+    "text": "图表曲线逐渐绘出，然后从起点开始擦除。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #262 蒙版揭示 (Mask reveal)",
+    "url": "index.html#262",
+    "text": "标题从一条细线标记的不可见边缘后方滑出。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #263 动态文字 (Kinetic typography)",
+    "url": "index.html#263",
+    "text": "词语随含义而变化：拉伸、弹跳、旋转或重重落下。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #264 过冲 (Overshoot)",
+    "url": "index.html#264",
+    "text": "仪表指针越过目标位置，回摆后稳定下来。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #265 挤压与拉伸 (Squash & stretch)",
+    "url": "index.html#265",
+    "text": "弹跳角色在落地时压扁，在起跳时拉长。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #266 形状变形 (Shape morph)",
+    "url": "index.html#266",
+    "text": "形状在圆形、方形、星形和爱心之间平滑变化，颜色也随之改变。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #267 液态动效 (Liquid motion)",
+    "url": "index.html#267",
+    "text": "液团拉伸、分裂成液滴，再重新融合。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #268 运动拖尾 (Motion trail)",
+    "url": "index.html#268",
+    "text": "小球沿八字形移动，身后留下逐渐消失的残影。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #269 粒子效果 (Particles)",
+    "url": "index.html#269",
+    "text": "粒子持续从发射器喷出，扩散后落下。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #270 蒙版转场 (Mask transition)",
+    "url": "index.html#270",
+    "text": "圆形或星形窗口展开，露出其中的下一场景。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #271 图形转场 (Shape transition)",
+    "url": "index.html#271",
+    "text": "彩色色带扫过并覆盖画面，离开后露出下一场景。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #272 液态转场 (Liquid transition)",
+    "url": "index.html#272",
+    "text": "颜料般的液体从上方流下，覆盖画面后成为下一场景。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #273 穿越缩放 (Zoom through)",
+    "url": "index.html#273",
+    "text": "镜头推入字母 O 的孔洞，从另一侧进入下一场景。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #274 翻转 (Flip)",
+    "url": "index.html#274",
+    "text": "卡片绕垂直轴翻转，显示另一面。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #275 扫光 (Light sweep)",
+    "url": "index.html#275",
+    "text": "一条倾斜光带扫过标志徽章的表面。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #276 故障效果 (Glitch)",
+    "url": "index.html#276",
+    "text": "文字切片横向错位、颜色分离并出现短条纹，没有亮度闪烁。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #277 冲击震动 (Impact shake)",
+    "url": "index.html#277",
+    "text": "沉重的标题牌落下，整幅画面随撞击震动。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #278 MG 风格库 mg-styles-15",
+    "url": "index.html#278",
+    "text": "15 种 MG 动效风格，每种 10 秒成片，提示词+源码公开。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #279 预备动作 (Anticipation)",
+    "url": "index.html#279",
+    "text": "运动前先向反方向稍稍蓄力。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #280 跟随动作 (Follow-through)",
+    "url": "index.html#280",
+    "text": "主体停下后，局部仍延迟摆动。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #281 弹跳 (Bounce)",
+    "url": "index.html#281",
+    "text": "落下后越弹越低直至停下。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #282 随机抖动 (Wiggle)",
+    "url": "index.html#282",
+    "text": "小幅、随机地持续晃动。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #283 脉冲动画 (Pulse)",
+    "url": "index.html#283",
+    "text": "像心跳一样有节奏地缩放。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #284 运动路径 (Motion path)",
+    "url": "index.html#284",
+    "text": "沿设定的曲线移动。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #285 往返循环 (Ping-pong loop)",
+    "url": "index.html#285",
+    "text": "正放后倒放，反复来回。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #286 定格动画风格 (Stop-motion style)",
+    "url": "index.html#286",
+    "text": "抽帧后动作一顿一顿。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #287 文字乱码效果 (Text scramble)",
+    "url": "index.html#287",
+    "text": "字符随机变换后定格为正确文字。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #288 波浪文字 (Wave text)",
+    "url": "index.html#288",
+    "text": "文字像波浪一样依次上下起伏。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #289 路径文字 (Text on a path)",
+    "url": "index.html#289",
+    "text": "文字沿线条或曲线流动。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #290 可变字体动画 (Variable font animation)",
+    "url": "index.html#290",
+    "text": "文字粗细平滑变化。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #291 文字遮罩 (Text mask)",
+    "url": "index.html#291",
+    "text": "镂空成文字形状，透出内部画面。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #292 中继器 (Repeater)",
+    "url": "index.html#292",
+    "text": "复制图形并排列旋转。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #293 万花筒 (Kaleidoscope)",
+    "url": "index.html#293",
+    "text": "像万花筒一样对称展开。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #294 线条抖动 (Line boil)",
+    "url": "index.html#294",
+    "text": "手绘线条逐帧轻微抖动。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #295 推入转场 (Push transition)",
+    "url": "index.html#295",
+    "text": "下一画面把当前画面推出。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #296 百叶窗转场 (Blinds transition)",
+    "url": "index.html#296",
+    "text": "从细条缝隙中打开下一画面。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #297 立方体转场 (Cube transition)",
+    "url": "index.html#297",
+    "text": "像立方体旋转一样切换画面。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #298 翻页转场 (Page curl)",
+    "url": "index.html#298",
+    "text": "像纸张一样卷起，翻到下一页。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #299 像素化转场 (Pixelate)",
+    "url": "index.html#299",
+    "text": "马赛克逐渐变粗后切换画面。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #300 玻璃碎裂 (Shatter)",
+    "url": "index.html#300",
+    "text": "像玻璃一样碎裂，碎片飞散。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #301 爆炸图 (Exploded view)",
+    "url": "index.html#301",
+    "text": "零件分离，展示内部结构。"
+  },
+  {
+    "title": "动效字典 / PPT动效 / #302 分屏 (Split screen)",
+    "url": "index.html#302",
+    "text": "分割画面，同时展示多个场景。"
+  },
+  {
+    "title": "动效字典 / 动效方法与分类 / #303 视频包装质量与动效分类法",
+    "url": "index.html#303",
+    "text": "毛坯房 40% + 软装 60%，双层素材库。"
+  },
+  {
+    "title": "动效字典 / 动效方法与分类 / #304 Open UI 真实 App 交互录像库（21ar/open-ui）",
+    "url": "index.html#304",
+    "text": "500+ App 的 2,400+ 条真实交互录像配 DESIGN.md 指南：先看界面怎么响应点按/滑动/拖拽，再按指南把模式适配进自己项目，给设计师和 AI Agent 当动效参考（仓库自述，2026-12-23 核）。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #305 36微交互·UI组件篇 · 轨道圆点",
+    "url": "index.html#305",
+    "text": "圆点沿圆形轨道运行。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #306 36微交互·UI组件篇 · 爱心迸发",
+    "url": "index.html#306",
+    "text": "点爱心迸发粒子、数字 128 递增。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #307 36微交互·UI组件篇 · 形状变换",
+    "url": "index.html#307",
+    "text": "白方块在方形与圆形之间变换。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #308 36微交互·UI组件篇 · 正在输入",
+    "url": "index.html#308",
+    "text": "聊天气泡三个点依次跳动。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #309 36微交互·UI组件篇 · 分段圆环",
+    "url": "index.html#309",
+    "text": "分段圆环填充到 25%。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #310 36微交互·UI组件篇 · 沙漏",
+    "url": "index.html#310",
+    "text": "沙漏翻转、沙子流动。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #311 36微交互·UI组件篇 · 倾斜滑块",
+    "url": "index.html#311",
+    "text": "滑块倾斜拖动、数值 50。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #312 36微交互·UI组件篇 · 通知堆叠",
+    "url": "index.html#312",
+    "text": "通知卡片「下午三点开会」层叠。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #313 36微交互·UI组件篇 · 密码输入",
+    "url": "index.html#313",
+    "text": "四个圆点依次填入。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #314 36微交互·UI组件篇 · 折叠面板",
+    "url": "index.html#314",
+    "text": "面板折叠/展开（通用/隐私/显示）。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #315 36微交互·UI组件篇 · 加入购物车",
+    "url": "index.html#315",
+    "text": "商品飞入购物车、角标 0 弹出。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #316 36微交互·UI组件篇 · 骨架加载",
+    "url": "index.html#316",
+    "text": "灰色占位块闪烁。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #317 36微交互·UI组件篇 · 下划线标签",
+    "url": "index.html#317",
+    "text": "首页/发现/收藏，下划线滑动切换。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #318 36微交互·UI组件篇 · 电池充电",
+    "url": "index.html#318",
+    "text": "电池电量 12% 上升、闪电闪烁。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #319 36微交互·UI组件篇 · 信号扫描",
+    "url": "index.html#319",
+    "text": "WiFi 信号弧线依次点亮。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #320 36微交互·UI组件篇 · 均衡器",
+    "url": "index.html#320",
+    "text": "音频条形高低起伏。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #321 36微交互·UI组件篇 · 时钟扫动",
+    "url": "index.html#321",
+    "text": "时钟指针扫动。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #322 36微交互·UI组件篇 · 翻页日历",
+    "url": "index.html#322",
+    "text": "日历翻页到十二月 14。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #323 36微交互·UI组件篇 · 星标闪耀",
+    "url": "index.html#323",
+    "text": "星星闪耀。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #324 36微交互·UI组件篇 · 日夜切换",
+    "url": "index.html#324",
+    "text": "开关滑过、日月切换。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #325 36微交互·UI组件篇 · 挂锁解锁",
+    "url": "index.html#325",
+    "text": "挂锁打开、「已锁定」变勾。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #326 36微交互·UI组件篇 · 密码可见",
+    "url": "index.html#326",
+    "text": "眼睛图标开合、密码明文切换。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #327 36微交互·UI组件篇 · 指纹扫描",
+    "url": "index.html#327",
+    "text": "扫描线扫过指纹。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #328 36微交互·UI组件篇 · 云端上传",
+    "url": "index.html#328",
+    "text": "云朵上传进度 24%。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #329 36微交互·UI组件篇 · 拖入删除",
+    "url": "index.html#329",
+    "text": "文件拖入垃圾桶。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #330 36微交互·UI组件篇 · 复制完成",
+    "url": "index.html#330",
+    "text": "点「复制链接」后显示完成。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #331 36微交互·UI组件篇 · 双弧旋转",
+    "url": "index.html#331",
+    "text": "两弧反向旋转。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #332 36微交互·UI组件篇 · 滚动提示",
+    "url": "index.html#332",
+    "text": "鼠标/箭头上下浮动。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #333 36微交互·UI组件篇 · 卡片滑动",
+    "url": "index.html#333",
+    "text": "卡片左右滑动切换。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #334 36微交互·UI组件篇 · 步骤进度",
+    "url": "index.html#334",
+    "text": "1/2/3/4 步骤点依次点亮。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #335 36微交互·UI组件篇 · 文字解码",
+    "url": "index.html#335",
+    "text": "乱码闪烁后定格成「设计感」。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #336 36微交互·UI组件篇 · 语音脉冲",
+    "url": "index.html#336",
+    "text": "麦克风声波脉冲。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #337 36微交互·UI组件篇 · 头像堆叠",
+    "url": "index.html#337",
+    "text": "头像依次叠入、「8 人正在查看」。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #338 36微交互·UI组件篇 · 标签多选",
+    "url": "index.html#338",
+    "text": "标签设计/代码/动效/三维勾选。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #339 36微交互·UI组件篇 · 立方旋转",
+    "url": "index.html#339",
+    "text": "立方体 3D 旋转。"
+  },
+  {
+    "title": "动效字典 / 36微交互·UI组件篇 / #340 36微交互·UI组件篇 · 无限轨迹",
+    "url": "index.html#340",
+    "text": "光点沿 ∞ 符号轨迹运行。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #341 36微交互·黑白篇 · 融合水滴",
+    "url": "index.html#341",
+    "text": "两个水滴靠近时融合成一团。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #342 36微交互·黑白篇 · 橡皮搜索框",
+    "url": "index.html#342",
+    "text": "搜索框展开/收起带橡皮筋弹性。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #343 36微交互·黑白篇 · 翘板开关",
+    "url": "index.html#343",
+    "text": "开关像翘板一样倾斜切换。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #344 36微交互·黑白篇 · 数据标签页",
+    "url": "index.html#344",
+    "text": "数据图表带 D/W/M/Y 标签页切换。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #345 36微交互·黑白篇 · 潮汐进度",
+    "url": "index.html#345",
+    "text": "圆形进度液体潮汐填充（图中 84%）。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #346 36微交互·黑白篇 · 滑动确认",
+    "url": "index.html#346",
+    "text": "滑块拖到右侧确认。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #347 36微交互·黑白篇 · 圆点公转",
+    "url": "index.html#347",
+    "text": "小圆点绕大圆轨道旋转。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #348 36微交互·黑白篇 · 方块缩放",
+    "url": "index.html#348",
+    "text": "四个方块缩放排列。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #349 36微交互·黑白篇 · 蠕虫指示点",
+    "url": "index.html#349",
+    "text": "页面指示点像蠕虫一样伸缩移动。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #350 36微交互·黑白篇 · 抛硬币",
+    "url": "index.html#350",
+    "text": "硬币翻转动画。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #351 36微交互·黑白篇 · 半月蚀",
+    "url": "index.html#351",
+    "text": "月牙形遮罩动画。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #352 36微交互·黑白篇 · 待办清单",
+    "url": "index.html#352",
+    "text": "勾选待办事项。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #353 36微交互·黑白篇 · 磁力点阵",
+    "url": "index.html#353",
+    "text": "点阵被磁力吸引变形。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #354 36微交互·黑白篇 · 下载进度环",
+    "url": "index.html#354",
+    "text": "下载按钮带进度环。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #355 36微交互·黑白篇 · 挤压播放",
+    "url": "index.html#355",
+    "text": "播放/暂停按钮挤压变形。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #356 36微交互·黑白篇 · 涟漪面板",
+    "url": "index.html#356",
+    "text": "面板上涟漪扩散。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #357 36微交互·黑白篇 · 书签收藏",
+    "url": "index.html#357",
+    "text": "书签图标收藏动画。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #358 36微交互·黑白篇 · 拉伸开关",
+    "url": "index.html#358",
+    "text": "开关滑块拉伸变形。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #359 36微交互·黑白篇 · 弹性琴弦",
+    "url": "index.html#359",
+    "text": "线条像琴弦一样弹性振动。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #360 36微交互·黑白篇 · 卵石评分",
+    "url": "index.html#360",
+    "text": "五个卵石形评分点（图中 5/5）。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #361 36微交互·黑白篇 · 径向菜单",
+    "url": "index.html#361",
+    "text": "加号展开径向菜单。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #362 36微交互·黑白篇 · 网格吸附",
+    "url": "index.html#362",
+    "text": "方块吸附到网格。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #363 36微交互·黑白篇 · 波形拖动",
+    "url": "index.html#363",
+    "text": "音频波形拖动进度。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #364 36微交互·黑白篇 · 景深堆叠",
+    "url": "index.html#364",
+    "text": "卡片景深堆叠。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #365 36微交互·黑白篇 · 粘滞标签栏",
+    "url": "index.html#365",
+    "text": "底部标签栏粘滞效果。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #366 36微交互·黑白篇 · 多米诺",
+    "url": "index.html#366",
+    "text": "条形像多米诺骨牌倒下。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #367 36微交互·黑白篇 · 果冻按钮",
+    "url": "index.html#367",
+    "text": "按钮果冻弹性变形。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #368 36微交互·黑白篇 · 条形渐隐",
+    "url": "index.html#368",
+    "text": "条形渐隐动画。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #369 36微交互·黑白篇 · 菜单变形",
+    "url": "index.html#369",
+    "text": "汉堡菜单变形。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #370 36微交互·黑白篇 · 花开开关",
+    "url": "index.html#370",
+    "text": "花朵形状开关。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #371 36微交互·黑白篇 · 铃铛通知",
+    "url": "index.html#371",
+    "text": "铃铛通知（图中「通知已开启」、角标 3）。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #372 36微交互·黑白篇 · 档位旋钮",
+    "url": "index.html#372",
+    "text": "旋钮档位调节（图中数字 7）。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #373 36微交互·黑白篇 · 墨水开关",
+    "url": "index.html#373",
+    "text": "开关墨水扩散效果。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #374 36微交互·黑白篇 · 滚轮计数器",
+    "url": "index.html#374",
+    "text": "数字滚轮计数（图中 53，带 +/-）。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #375 36微交互·黑白篇 · 卡片扇形",
+    "url": "index.html#375",
+    "text": "卡片扇形展开。"
+  },
+  {
+    "title": "动效字典 / 36微交互·黑白篇 / #376 36微交互·黑白篇 · 纸飞机",
+    "url": "index.html#376",
+    "text": "纸飞机发送动画。"
+  },
+  {
+    "title": "动效字典 / 时序 / #377 28语义动效 · 先后出场",
+    "url": "index.html#377",
+    "text": "元素按叙事顺序依次入场。"
+  },
+  {
+    "title": "动效字典 / 时序 / #378 28语义动效 · 时间锚定",
+    "url": "index.html#378",
+    "text": "把事件钉在时间轴的某个点上。"
+  },
+  {
+    "title": "动效字典 / 时序 / #379 28语义动效 · 空拍间隔",
+    "url": "index.html#379",
+    "text": "故意留一段停顿再继续。"
+  },
+  {
+    "title": "动效字典 / 时序 / #380 28语义动效 · 持续累格",
+    "url": "index.html#380",
+    "text": "随时间一格一格累积。"
+  },
+  {
+    "title": "动效字典 / 时序 / #381 28语义动效 · 同时并行",
+    "url": "index.html#381",
+    "text": "多条线同一时刻一起推进。"
+  },
+  {
+    "title": "动效字典 / 对照 / #382 28语义动效 · 一一对应",
+    "url": "index.html#382",
+    "text": "两组元素逐个配对连线/对齐。"
+  },
+  {
+    "title": "动效字典 / 对照 / #383 28语义动效 · 共性拆解",
+    "url": "index.html#383",
+    "text": "把共同部分拆出来单独看。"
+  },
+  {
+    "title": "动效字典 / 对照 / #384 28语义动效 · 基准横线",
+    "url": "index.html#384",
+    "text": "拉一条基准线作参照。"
+  },
+  {
+    "title": "动效字典 / 对照 / #385 28语义动效 · 同拍对齐",
+    "url": "index.html#385",
+    "text": "两个过程同节拍同步对比。"
+  },
+  {
+    "title": "动效字典 / 对照 / #386 28语义动效 · 反差缩放",
+    "url": "index.html#386",
+    "text": "用缩放拉大或缩小差距感。"
+  },
+  {
+    "title": "动效字典 / 对照 / #387 28语义动效 · 前后量比",
+    "url": "index.html#387",
+    "text": "变化前后的量直接并置（图中有 61% vs 98%）。"
+  },
+  {
+    "title": "动效字典 / 结构 / #388 28语义动效 · 同位切换",
+    "url": "index.html#388",
+    "text": "同一位置内容轮换。"
+  },
+  {
+    "title": "动效字典 / 结构 / #389 28语义动效 · 各归其类",
+    "url": "index.html#389",
+    "text": "散乱元素飞回各自类别。"
+  },
+  {
+    "title": "动效字典 / 结构 / #390 28语义动效 · 先总后分",
+    "url": "index.html#390",
+    "text": "先给整体再拆部分。"
+  },
+  {
+    "title": "动效字典 / 结构 / #391 28语义动效 · 逐层展开",
+    "url": "index.html#391",
+    "text": "层级一层层打开。"
+  },
+  {
+    "title": "动效字典 / 结构 / #392 28语义动效 · 化零为整",
+    "url": "index.html#392",
+    "text": "碎片拼合成完整整体。"
+  },
+  {
+    "title": "动效字典 / 结构 / #393 28语义动效 · 多面一体",
+    "url": "index.html#393",
+    "text": "多个侧面合成一个对象。"
+  },
+  {
+    "title": "动效字典 / 判断 / #394 28语义动效 · 风险预判",
+    "url": "index.html#394",
+    "text": "提前标出可能出问题处。"
+  },
+  {
+    "title": "动效字典 / 判断 / #395 28语义动效 · 转虚为实",
+    "url": "index.html#395",
+    "text": "把假设/虚线变实线确认。"
+  },
+  {
+    "title": "动效字典 / 判断 / #396 28语义动效 · 逐条对标",
+    "url": "index.html#396",
+    "text": "一条条对着标准核对。"
+  },
+  {
+    "title": "动效字典 / 判断 / #397 28语义动效 · 方案择优",
+    "url": "index.html#397",
+    "text": "多个方案中选出最优。"
+  },
+  {
+    "title": "动效字典 / 判断 / #398 28语义动效 · 过程推演",
+    "url": "index.html#398",
+    "text": "把推演过程一步步演出来。"
+  },
+  {
+    "title": "动效字典 / 迁移 / #399 28语义动效 · 关键提炼",
+    "url": "index.html#399",
+    "text": "从例子里抽出关键动作。"
+  },
+  {
+    "title": "动效字典 / 迁移 / #400 28语义动效 · 归纳总结",
+    "url": "index.html#400",
+    "text": "多个例子归纳成一条规律。"
+  },
+  {
+    "title": "动效字典 / 迁移 / #401 28语义动效 · 范式迁移",
+    "url": "index.html#401",
+    "text": "把范式套到新场景。"
+  },
+  {
+    "title": "动效字典 / 迁移 / #402 28语义动效 · 环环相扣",
+    "url": "index.html#402",
+    "text": "步骤首尾相连成链。"
+  },
+  {
+    "title": "动效字典 / 迁移 / #403 28语义动效 · 存档复用",
+    "url": "index.html#403",
+    "text": "把做法存下来下次直接用。"
+  },
+  {
+    "title": "动效字典 / 迁移 / #404 28语义动效 · 化繁为简",
+    "url": "index.html#404",
+    "text": "复杂过程简化成简单表达。"
+  },
+  {
+    "title": "动效字典 / 拆解APP·顶部导航栏 / #405 拆解APP·顶部导航栏 · 弹性下划线",
+    "url": "index.html#405",
+    "text": "下划线先拉长、再收拢（SPRING UNDERLINE，ζ 0.58 / 0.90）。"
+  },
+  {
+    "title": "动效字典 / 拆解APP·顶部导航栏 / #406 拆解APP·顶部导航栏 · 边缘渐隐",
+    "url": "index.html#406",
+    "text": "横向标签栏两头淡出，暗示后面还有（EDGE FADE，FADE 120PX）。"
+  },
+  {
+    "title": "动效字典 / 拆解APP·顶部导航栏 / #407 拆解APP·顶部导航栏 · 大标题收缩",
+    "url": "index.html#407",
+    "text": "一滑就缩成小标题（LARGE TITLE COLLAPSE，92 → 34PX）。"
+  },
+  {
+    "title": "动效字典 / 拆解APP·顶部导航栏 / #408 拆解APP·顶部导航栏 · 毛玻璃吸顶",
+    "url": "index.html#408",
+    "text": "内容从玻璃底下穿过（FROSTED STICKY BAR，BLUR 24PX）。"
+  },
+  {
+    "title": "动效字典 / 拆解APP·顶部导航栏 / #409 拆解APP·顶部导航栏 · 搜索展开",
+    "url": "index.html#409",
+    "text": "图标点开，长成输入框（SEARCH EXPAND，ζ ≈ 0.8）。"
+  },
+  {
+    "title": "动效字典 / 拆解APP·顶部导航栏 / #410 拆解APP·顶部导航栏 · 顶栏取色",
+    "url": "index.html#410",
+    "text": "顶栏颜色取自封面（BAR TINT，LUM 0.38 / 0.52）。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #411 维恩图 (Venn diagram)",
+    "url": "index.html#411",
+    "text": "用重叠的圆表示共同点。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #412 四象限矩阵（2×2） (2x2 matrix)",
+    "url": "index.html#412",
+    "text": "用纵横两条轴分成四块。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #413 逻辑树 (Logic tree (issue tree))",
+    "url": "index.html#413",
+    "text": "把一个问题按分支拆解。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #414 金字塔图 (Pyramid diagram)",
+    "url": "index.html#414",
+    "text": "由下往上叠起的层级。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #415 思维导图 (Mind map)",
+    "url": "index.html#415",
+    "text": "从中心向四周发散联想。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #416 流程图 (Flowchart)",
+    "url": "index.html#416",
+    "text": "用菱形分支一步步走完流程。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #417 循环图 (Cycle diagram)",
+    "url": "index.html#417",
+    "text": "箭头连成一圈，循环往复。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #418 鱼骨图 (Fishbone diagram)",
+    "url": "index.html#418",
+    "text": "以鱼骨的形状列出原因。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #419 散点图 (Scatter plot)",
+    "url": "index.html#419",
+    "text": "用点的分布看两个数字的关系。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #420 气泡图 (Bubble chart)",
+    "url": "index.html#420",
+    "text": "用圆的大小表示第三个数字。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #421 热力图 (Heatmap)",
+    "url": "index.html#421",
+    "text": "用颜色深浅填充表格的格子。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #422 雷达图 (Radar chart)",
+    "url": "index.html#422",
+    "text": "用蛛网的形状比较多个项目。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #423 仪表图 (Gauge chart)",
+    "url": "index.html#423",
+    "text": "用半圆表盘和指针显示达成率。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #424 组合图（柱形图＋折线图） (Combo chart (bar + line))",
+    "url": "index.html#424",
+    "text": "柱形和折线叠在一张图里（左右两个刻度）。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #425 象形图（图标阵列） (Pictogram chart (icon array))",
+    "url": "index.html#425",
+    "text": "用人或物的图标数量表示比例。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #426 百分比堆积条形图 (100% stacked bar chart)",
+    "url": "index.html#426",
+    "text": "把条按比例分段，比较构成。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #427 甘特图 (Gantt chart)",
+    "url": "index.html#427",
+    "text": "在日期刻度上用横条排出工作期间。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #428 时间轴 (Timeline)",
+    "url": "index.html#428",
+    "text": "在一条线上按时间顺序排列事件。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #429 漏斗图 (Funnel chart)",
+    "url": "index.html#429",
+    "text": "人数逐级减少的漏斗。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #430 客户旅程地图 (Customer journey map)",
+    "url": "index.html#430",
+    "text": "并列各阶段的行为和心情起伏。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #431 矩形树图 (Treemap)",
+    "url": "index.html#431",
+    "text": "用方块大小表示整体的构成。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #432 泳道图 (Swimlane diagram)",
+    "url": "index.html#432",
+    "text": "按负责人分泳道排列步骤。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #433 V 形流程图 (Chevron process)",
+    "url": "index.html#433",
+    "text": "横向排列箭头形状的步骤。"
+  },
+  {
+    "title": "动效字典 / 图表与图示 / #434 同心圆图 (Concentric circle diagram)",
+    "url": "index.html#434",
+    "text": "用嵌套的圆逐层缩小市场范围。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #435 逆光 (Backlighting)",
+    "url": "index.html#435",
+    "text": "太阳移到人物头后，轮廓边缘亮起，暖色薄雾覆盖画面，人物正面变暗。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #436 轮廓光 (Rim light)",
+    "url": "index.html#436",
+    "text": "环境变暗，人物左右后方的灯照亮头肩边缘，右下角平面图显示灯位。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #437 剪影 (Silhouette)",
+    "url": "index.html#437",
+    "text": "曝光以明亮暮色天空为准，人物、建筑、灯和树变为无细节的黑色轮廓。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #438 分割光 (Split lighting)",
+    "url": "index.html#438",
+    "text": "灯从前侧 20° 移至正侧 90°，脸部阴影由月牙形变为半脸。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #439 伦勃朗光 (Rembrandt lighting)",
+    "url": "index.html#439",
+    "text": "侧上方灯光亮起，脸部一侧进入阴影，仅暗侧脸颊保留倒三角亮区。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #440 蝴蝶光 (Butterfly lighting)",
+    "url": "index.html#440",
+    "text": "正前高位灯亮起，脸部两侧照明均匀，下巴下方保留小而对称的阴影。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #441 黄金时刻 (Golden hour)",
+    "url": "index.html#441",
+    "text": "太阳降至地平线上方，天地转暖橙，人物左侧被照亮，树和灯的影子向右延长。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #442 蓝调时刻 (Blue hour)",
+    "url": "index.html#442",
+    "text": "太阳落山后天空渐变为深蓝，窗户和路灯亮起琥珀色，人物呈深蓝轮廓。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #443 散景 (Bokeh)",
+    "url": "index.html#443",
+    "text": "光圈增大，人物保持清晰，建筑变柔，远处灯光化为浅色大光斑。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #444 移轴效果 (Tilt-shift)",
+    "url": "index.html#444",
+    "text": "街景上下两端变模糊，仅中间道路、汽车和小人保持清晰，像模型世界。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #445 长曝光 (Long exposure)",
+    "url": "index.html#445",
+    "text": "街道进入夜色，汽车几乎消失，车尾拖出红色光轨，对向车道出现白色和琥珀色光轨。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #446 追随拍摄 (Panning shot)",
+    "url": "index.html#446",
+    "text": "相机跟随汽车，车身保持在中央且清晰，背景建筑、树木和灯光横向模糊。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #447 镜头光晕 (Lens flare)",
+    "url": "index.html#447",
+    "text": "太阳从建筑后露出，周围出现光芒，光点、六边形和圆环穿过画面中心延伸到另一侧。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #448 鱼眼镜头 (Fisheye lens)",
+    "url": "index.html#448",
+    "text": "街景中心凸起，建筑垂线和道路线条向外弯曲，边角位置不变。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #449 色差 (Chromatic aberration)",
+    "url": "index.html#449",
+    "text": "街景拆为红绿蓝三层，以略有差异的尺寸重叠，主体边缘出现红青条纹，靠两侧更强。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #450 暗角 (Vignette)",
+    "url": "index.html#450",
+    "text": "画面从四角渐渐变暗，中央人物和道路仍然明亮。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #451 高调摄影 (High-key)",
+    "url": "index.html#451",
+    "text": "风景和人物变为接近白色的浅色调，阴影很弱，直方图峰值移向右侧。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #452 低调摄影 (Low-key)",
+    "url": "index.html#452",
+    "text": "画面大部分变暗，太阳消失，半身像仅右侧边缘被照亮，直方图峰值移向左侧。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #453 黑白摄影 (Black and white)",
+    "url": "index.html#453",
+    "text": "同一风景逐渐褪色，阳光和人物变为灰阶，形状仅通过亮度呈现。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #454 双色调 (Duotone)",
+    "url": "index.html#454",
+    "text": "同一风景的颜色被替换为两种颜色，暗部靛蓝、亮部粉色。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #455 青橙色调 (Teal and orange)",
+    "url": "index.html#455",
+    "text": "天空、山丘、地面和阴影人物变青，人物受光边缘与太阳变橙，形成互补对比。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #456 胶片颗粒 (Film grain)",
+    "url": "index.html#456",
+    "text": "同一风景上出现细颗粒，色彩略向暖奶油色偏移。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #457 漏光 (Light leak)",
+    "url": "index.html#457",
+    "text": "画面右边缘渗入缓慢晃动的光带，内部淡黄、边缘偏红。"
+  },
+  {
+    "title": "图片与光影 / 影调与光线 / #458 双重曝光 (Double exposure)",
+    "url": "index.html#458",
+    "text": "背景变白，缩小的山丘、房屋、树木和太阳风景出现在半身像轮廓内部。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #459 papercraft 纸艺风",
+    "url": "index.html#459",
+    "text": "哑光纸面、剪切边缘、层叠拼贴的立体纸模型风格。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #460 rembg AI 抠图",
+    "url": "index.html#460",
+    "text": "本地一行命令出透明底 PNG，封面抠主体、贴纸风配图。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #461 PixelFX 像素特效库",
+    "url": "index.html#461",
+    "text": "22 类 244 个像素特效代码，复古游戏味。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #462 Pixel Search 像素素材",
+    "url": "index.html#462",
+    "text": "可商用像素风素材搜索，与 PixelFX 搭配用。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #463 App 图标生成 skill",
+    "url": "index.html#463",
+    "text": "一句话生成整套 App 图标的几种做法对照。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #464 微交互图鉴原图",
+    "url": "index.html#464",
+    "text": "36 个微交互的原始截图，已逐条转录进微交互类。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #465 动效名字截图 A",
+    "url": "index.html#465",
+    "text": "21 个网页动效名字的原始截图。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #466 动效名字截图 B",
+    "url": "index.html#466",
+    "text": "App 流程 23 个动效名字的原始截图。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #467 p5.js",
+    "url": "index.html#467",
+    "text": "用代码画画的创意编程库（Processing 的 Web 版）。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #468 水彩画 (Watercolor)",
+    "url": "index.html#468",
+    "text": "颜色晕染、留出纸白的淡雅画。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #469 厚涂油画 (Impasto oil painting)",
+    "url": "index.html#469",
+    "text": "颜料堆厚，笔触清晰可见。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #470 水墨画 (Ink wash painting (sumi-e))",
+    "url": "index.html#470",
+    "text": "只用墨色浓淡与晕染来画。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #471 浮世绘木版画 (Ukiyo-e woodblock print)",
+    "url": "index.html#471",
+    "text": "轮廓线加平涂色块的木版画。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #472 点彩画 (Pointillism)",
+    "url": "index.html#472",
+    "text": "用一个个小色点排列成画。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #473 彩色铅笔画 (Colored pencil drawing)",
+    "url": "index.html#473",
+    "text": "细笔触层层叠加，可见纸纹。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #474 麻胶版画 (Linocut print)",
+    "url": "index.html#474",
+    "text": "刻版印出的粗黑白线条。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #475 彩绘玻璃 (Stained glass)",
+    "url": "index.html#475",
+    "text": "黑色铅条分隔的透光彩色玻璃。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #476 波普艺术 (Pop art)",
+    "url": "index.html#476",
+    "text": "原色色块、粗黑轮廓加少量网点。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #477 霓虹灯招牌 (Neon sign)",
+    "url": "index.html#477",
+    "text": "在暗墙上用发光灯管勾出形状。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #478 装饰艺术（Art Deco） (Art Deco)",
+    "url": "index.html#478",
+    "text": "金与黑、放射直线与左右对称。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #479 新艺术运动（Art Nouveau） (Art Nouveau)",
+    "url": "index.html#479",
+    "text": "以花草曲线勾边的装饰风格。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #480 Risograph 孔版印刷 (Risograph print)",
+    "url": "index.html#480",
+    "text": "两三种油墨略微错位叠印。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #481 层叠纸雕 (Layered paper art)",
+    "url": "index.html#481",
+    "text": "彩纸剪开层层叠放，靠阴影做出纵深。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #482 扁平插画 (Flat illustration)",
+    "url": "index.html#482",
+    "text": "只有平涂色块，没有线条和阴影。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #483 线稿 (Line art)",
+    "url": "index.html#483",
+    "text": "只用单色线条，不上色。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #484 像素画 (Pixel art)",
+    "url": "index.html#484",
+    "text": "用方格像素画出的游戏风。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #485 体素艺术 (Voxel art)",
+    "url": "index.html#485",
+    "text": "用小立方体堆成的3D。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #486 低多边形（Low poly） (Low poly)",
+    "url": "index.html#486",
+    "text": "用三角面拼成的3D。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #487 纸模型 (Papercraft)",
+    "url": "index.html#487",
+    "text": "纸张折叠粘贴组成的立体模型。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #488 黏土动画风 (Clay animation style)",
+    "url": "index.html#488",
+    "text": "用黏土捏成、留着指纹的立体造型。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #489 刺绣 (Embroidery)",
+    "url": "index.html#489",
+    "text": "用彩线在布上绣出图案。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #490 合成器浪潮（Synthwave） (Synthwave)",
+    "url": "index.html#490",
+    "text": "80年代风的霓虹网格与条纹夕阳。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #491 蓝图 (Blueprint)",
+    "url": "index.html#491",
+    "text": "蓝底白线的设计图。"
+  },
+  {
+    "title": "图片与光影 / 图片风格与处理 / #492 Nano Banana 3 分层编辑",
+    "url": "index.html#492",
+    "text": "生图从整张重绘变成拆层改一层：点选隔离单个物体、平面图拆背景/物体/文字层、透明背景、HEX 改色、SVG 可编辑文字（Google 官方 2026-12-08）。"
+  },
+  {
+    "title": "图片与光影 / 生图规范与穿搭 / #493 场景穿搭学习总结",
+    "url": "index.html#493",
+    "text": "先定场景，再定一切。"
+  },
+  {
+    "title": "图片与光影 / 生图规范与穿搭 / #494 男装穿搭学习总结",
+    "url": "index.html#494",
+    "text": "土在搭配逻辑，不在单品。"
+  },
+  {
+    "title": "图片与光影 / 生图规范与穿搭 / #495 六步学习流程",
+    "url": "index.html#495",
+    "text": "参考 → 出图 → 成片。"
+  },
+  {
+    "title": "图片与光影 / 生图规范与穿搭 / #496 提示词四段式结构",
+    "url": "index.html#496",
+    "text": "提示词固定四段：场景 → 主体 → 细节 → 风格，每段只管一件事。"
+  },
+  {
+    "title": "图片与光影 / 生图规范与穿搭 / #497 出图前固定检查清单（13 项）",
+    "url": "index.html#497",
+    "text": "每张任务图出图前逐条过，缺一项不生成；出图后自己先按清单核对一遍，有问题先改再发。"
+  },
+  {
+    "title": "图片与光影 / 生图规范与穿搭 / #498 女装搭配九条（出图前逐条核对）",
+    "url": "index.html#498",
+    "text": "1. 先定场合，再挑衣服：场合定错，后面全错。"
+  },
+  {
+    "title": "图片与光影 / 生图规范与穿搭 / #499 男装搭配八条（出图前逐条核对）",
+    "url": "index.html#499",
+    "text": "1. 合身第一，版型第二：肩线落在肩膀边缘；T 恤胸前不堆布；牛仔裤选修身或直筒，不要紧身、不要堆脚。"
+  },
+  {
+    "title": "图片与光影 / 生图规范与穿搭 / #500 生图最低标准（达标线）",
+    "url": "index.html#500",
+    "text": "以后每张人物图至少达到这条线，不达标不出图： - 正面，不贴墙（皮肤不直接接触墙面）。"
+  },
+  {
+    "title": "图片与光影 / 生图规范与穿搭 / #501 手部规范",
+    "url": "index.html#501",
+    "text": "先写死数量和位置。"
+  },
+  {
+    "title": "图片与光影 / 生图规范与穿搭 / #502 画面规范",
+    "url": "index.html#502",
+    "text": "前景、痣、丝袜与猫。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #503 水平摇镜 (Pan)",
+    "url": "index.html#503",
+    "text": "相机原地水平转动，近景和远景的横向位移相同。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #504 垂直摇镜 (Tilt)",
+    "url": "index.html#504",
+    "text": "相机原地向上转动，从地面人物一直看到塔顶。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #505 推镜头 (Dolly in)",
+    "url": "index.html#505",
+    "text": "相机本身向人物靠近，近景迅速变大并移出画面，远山变化很小。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #506 变焦推近 (Zoom in)",
+    "url": "index.html#506",
+    "text": "相机不动，焦距变长，整个画面按相同比例放大。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #507 跟拍 (Tracking shot)",
+    "url": "index.html#507",
+    "text": "相机与行人同速横向移动，人物保持居中，近处柱子更快掠过。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #508 环绕镜头 (Orbit (Arc shot))",
+    "url": "index.html#508",
+    "text": "相机绕人物移动，人物居中，背后的树木和建筑向侧面掠过。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #509 升镜头 (Crane up)",
+    "url": "index.html#509",
+    "text": "相机升高的同时向下俯仰，最终俯视人物。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #510 滑动变焦 (Dolly zoom (Vertigo))",
+    "url": "index.html#510",
+    "text": "相机后退并同步放大焦距，人物大小不变，背景逐渐拉近。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #511 移焦 (Rack focus)",
+    "url": "index.html#511",
+    "text": "机位不变，焦点从前景花朵移向后方人物，两者交替清晰与模糊。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #512 手持拍摄 (Handheld)",
+    "url": "index.html#512",
+    "text": "整幅画面出现轻微的不规则抖动，像手持相机拍摄。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #513 FPV 穿越机镜头 (FPV drone shot)",
+    "url": "index.html#513",
+    "text": "第一人称视角在两排树木间快速低飞，左右倾斜转向。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #514 荷兰角 (Dutch angle)",
+    "url": "index.html#514",
+    "text": "相机绕镜头轴旋转，让地平线保持倾斜。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #515 慢动作 (Slow motion)",
+    "url": "index.html#515",
+    "text": "固定镜头中，跳跃者缓慢上升和落下，树叶也缓慢飘落。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #516 速度渐变 (Speed ramp)",
+    "url": "index.html#516",
+    "text": "同一镜头的播放速度由快到慢平滑变化，左下角曲线显示速度。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #517 延时摄影 (Time-lapse)",
+    "url": "index.html#517",
+    "text": "固定机位把 06:00 到 18:00 压缩为数秒，太阳、云、人和影子快速移动。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #518 定格 (Freeze frame)",
+    "url": "index.html#518",
+    "text": "跳跃者到达最高点时画面暂停，1.4 秒后从同一帧继续。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #519 跳切 (Jump cut)",
+    "url": "index.html#519",
+    "text": "机位和取景不变，人物位置与时钟跳变，略过同一场景中的时间。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #520 匹配剪辑 (Match cut)",
+    "url": "index.html#520",
+    "text": "抛出的球在下一镜头变为同位置、同大小的太阳，用相似形状连接两个场景。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #521 甩镜转场 (Whip pan)",
+    "url": "index.html#521",
+    "text": "相机快速横向转动，在条纹状运动模糊中切换场景。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #522 叠化 (Cross dissolve)",
+    "url": "index.html#522",
+    "text": "下一画面叠加在当前画面上，不透明度逐渐增加，中途两幅画面同时可见。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #523 划像转场 (Wipe)",
+    "url": "index.html#523",
+    "text": "垂直边界从左向右移动，经过的位置替换为下一画面。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #524 猛切 (Smash cut)",
+    "url": "index.html#524",
+    "text": "熟睡的安静场景毫无预兆地切入紧张场景，音量表同时跃升。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #525 J 型剪辑 (J-cut)",
+    "url": "index.html#525",
+    "text": "下一场景的音频先开始，随后画面切换；示例上方为画面，下方为音视频时间线。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #526 L 型剪辑 (L-cut)",
+    "url": "index.html#526",
+    "text": "画面切换后，上一场景的音频继续播放一段时间；下方时间线展示音画关系。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #527 转场与声音",
+    "url": "index.html#527",
+    "text": "转场要有动机，音效落在剪辑点上。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #528 垂直升降镜头 (Pedestal)",
+    "url": "index.html#528",
+    "text": "相机整体垂直上下平移。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #529 横滚镜头 (Barrel roll)",
+    "url": "index.html#529",
+    "text": "相机绕镜头光轴旋转一整圈。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #530 移动延时 (Hyperlapse)",
+    "url": "index.html#530",
+    "text": "相机边移动边拍的延时摄影。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #531 长镜头 (Long take)",
+    "url": "index.html#531",
+    "text": "不切换，一个镜头连续拍到底。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #532 斯坦尼康 (Steadicam)",
+    "url": "index.html#532",
+    "text": "消除抖动，平稳流畅地移动。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #533 背后跟拍 (Follow shot)",
+    "url": "index.html#533",
+    "text": "跟在主体身后移动。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #534 固定镜头 (Locked-off shot)",
+    "url": "index.html#534",
+    "text": "相机固定不动，只有主体移动。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #535 穿越镜头 (Fly-through)",
+    "url": "index.html#535",
+    "text": "穿过窗户或门进入下一个空间。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #536 低角度镜头 (Low angle)",
+    "url": "index.html#536",
+    "text": "从低处向上拍。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #537 高角度镜头 (High angle)",
+    "url": "index.html#537",
+    "text": "从高处向下拍。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #538 POV 镜头 (POV shot)",
+    "url": "index.html#538",
+    "text": "以角色的视线观看。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #539 过肩镜头 (Over-the-shoulder)",
+    "url": "index.html#539",
+    "text": "越过一人的肩膀拍另一人。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #540 鸟瞰镜头 (Bird's-eye view)",
+    "url": "index.html#540",
+    "text": "从正上方垂直向下拍。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #541 深焦镜头 (Deep focus)",
+    "url": "index.html#541",
+    "text": "从近处到远处全部清晰。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #542 定场镜头 (Establishing shot)",
+    "url": "index.html#542",
+    "text": "开场交代地点的远景。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #543 大特写 (Extreme close-up)",
+    "url": "index.html#543",
+    "text": "只放大眼睛或指尖等局部。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #544 插入镜头 (Insert shot)",
+    "url": "index.html#544",
+    "text": "插入同一场景中的细节。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #545 变形剪切 (Morph cut)",
+    "url": "index.html#545",
+    "text": "平滑衔接相同构图的两段画面。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #546 淡出到黑场 (Fade to black)",
+    "url": "index.html#546",
+    "text": "画面逐渐变暗直至全黑。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #547 圈出 (Iris out)",
+    "url": "index.html#547",
+    "text": "圆形窗口收拢，画面变黑。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #548 切出镜头 (Cutaway)",
+    "url": "index.html#548",
+    "text": "切到其他对象后再切回。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #549 交叉剪辑 (Cross-cutting)",
+    "url": "index.html#549",
+    "text": "交替呈现同时发生的两个场景。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #550 子弹时间 (Bullet time)",
+    "url": "index.html#550",
+    "text": "时间静止，相机绕主体旋转。"
+  },
+  {
+    "title": "视频镜头 / 镜头与转场 / #551 蒙太奇 (Montage)",
+    "url": "index.html#551",
+    "text": "用一连串短镜头压缩时间。"
+  },
+  {
+    "title": "视频镜头 / 视频生成与渲染 / #552 HyperFrames",
+    "url": "index.html#552",
+    "text": "HTML/CSS/JS 写成片渲染 MP4，OpenMotion 的渲染底座。"
+  },
+  {
+    "title": "视频镜头 / 视频生成与渲染 / #553 OpenMotion",
+    "url": "index.html#553",
+    "text": "AI 生成动效视频的开源流水线调研。"
+  },
+  {
+    "title": "视频镜头 / 视频生成与渲染 / #554 lemo-opuscar",
+    "url": "index.html#554",
+    "text": "开源 AI 做片工具调研（未过执行检查，不运行其代码）。"
+  },
+  {
+    "title": "视频镜头 / 视频生成与渲染 / #555 MotionGit",
+    "url": "index.html#555",
+    "text": ".motion 包规范：动效模板打包给 AI 助手复用。"
+  },
+  {
+    "title": "视频镜头 / 视频生成与渲染 / #556 Video Shotcraft",
+    "url": "index.html#556",
+    "text": "从真实产品页生成电影感宣传片的 Agent Skill。"
+  },
+  {
+    "title": "视频镜头 / 视频生成与渲染 / #557 FFmpeg",
+    "url": "index.html#557",
+    "text": "视频导出、剪辑、转码的命令行瑞士军刀。"
+  },
+  {
+    "title": "视频镜头 / 视频生成与渲染 / #558 Remotion Skills",
+    "url": "index.html#558",
+    "text": "让 AI 编程助手按官方规范用 React 做真视频。"
+  },
+  {
+    "title": "视频镜头 / 视频生成与渲染 / #559 Blender MCP（MCP for Blender）",
+    "url": "index.html#559",
+    "text": "让 Claude 等 AI 直接操作 Blender 建模、摆场景与出视频。"
+  },
+  {
+    "title": "视频镜头 / 视频生成与渲染 / #560 Motion Canvas",
+    "url": "index.html#560",
+    "text": "用 TypeScript 代码做图解动画，并与配音同步。"
+  },
+  {
+    "title": "视频镜头 / 视频生成与渲染 / #561 Manim",
+    "url": "index.html#561",
+    "text": "用 Python 代码让公式、图形和讲解过程动起来。"
+  },
+  {
+    "title": "视频镜头 / 视频生成与渲染 / #562 2026-12 视频模型五模型选型表",
+    "url": "index.html#562",
+    "text": "Seedance/Kling/PixVerse/HappyWan/Muse Video 2 五模型各占一格，按镜头派活：样片先行、改稿不重跑、多参考调度、手边直达（2026-12 媒体与官方口径，未实测）。"
+  },
+  {
+    "title": "视频镜头 / 视频制作流程 / #563 图生视频总结",
+    "url": "index.html#563",
+    "text": "首帧必须有，末帧可选。"
+  },
+  {
+    "title": "视频镜头 / 视频制作流程 / #564 短视频制作流程总结",
+    "url": "index.html#564",
+    "text": "故事先行，按词对时。"
+  },
+  {
+    "title": "视频镜头 / 视频制作流程 / #565 运动提示词写法",
+    "url": "index.html#565",
+    "text": "只写运动，不写画面。"
+  },
+  {
+    "title": "视频镜头 / 视频制作流程 / #566 图生视频落地清单（每镜开跑前过）",
+    "url": "index.html#566",
+    "text": "每镜开跑前逐项过：首帧来源、动作幅度、手脸风险、验收点。"
+  },
+  {
+    "title": "视频镜头 / 视频制作流程 / #567 字幕大字规则",
+    "url": "index.html#567",
+    "text": "一屏最多 5 个词。"
+  },
+  {
+    "title": "视频镜头 / 视频制作流程 / #568 图生视频工具对照",
+    "url": "index.html#568",
+    "text": "各图生视频工具的首尾帧支持对照，输出比例跟首帧走。"
+  },
+  {
+    "title": "视频镜头 / 视频制作流程 / #569 视频验收清单",
+    "url": "index.html#569",
+    "text": "静帧先行，手机尺寸验。"
+  },
+  {
+    "title": "视频镜头 / 视频制作流程 / #570 图生视频常见失败与对策",
+    "url": "index.html#570",
+    "text": "身份漂移、手脸崩坏等常见失败的成因与对策。"
+  },
+  {
+    "title": "视频镜头 / 视频制作流程 / #571 动效原则",
+    "url": "index.html#571",
+    "text": "时机就是重量。"
+  },
+  {
+    "title": "视频镜头 / 视频制作流程 / #572 抖音发布规范",
+    "url": "index.html#572",
+    "text": "个人号必须本人验证。"
+  },
+  {
+    "title": "视频镜头 / 视频制作流程 / #573 末帧接续",
+    "url": "index.html#573",
+    "text": "长视频是拼出来的，不是等一镜生成的。"
+  },
+  {
+    "title": "视频镜头 / 视频制作流程 / #574 开工前先写 shot table",
+    "url": "index.html#574",
+    "text": "一行一个镜头。"
+  },
+  {
+    "title": "视频镜头 / 视频制作流程 / #575 按词对时",
+    "url": "index.html#575",
+    "text": "动画对到说出的词上，不按秒对时。"
+  },
+  {
+    "title": "方法与工具 / 设计方法 / #576 aesthetic-upgrade 审美外挂",
+    "url": "index.html#576",
+    "text": "给海报网页装审美：去模板感、多风格、3D 跃出。"
+  },
+  {
+    "title": "方法与工具 / 设计方法 / #577 hallmark 去 AI 味设计",
+    "url": "index.html#577",
+    "text": "57 条反 AI 味检查，专治一眼 AI 生成的页面。"
+  },
+  {
+    "title": "方法与工具 / 设计方法 / #578 unslop 去 AI 腔",
+    "url": "index.html#578",
+    "text": "先诊断 AI 腔再按人话重写的写作 skill。"
+  },
+  {
+    "title": "方法与工具 / 设计方法 / #579 动效学习总结",
+    "url": "index.html#579",
+    "text": "底库、提示词、工具站的阶段结论与通用规矩。"
+  },
+  {
+    "title": "方法与工具 / 设计方法 / #580 PPT 风格美化与方案呈现优化",
+    "url": "index.html#580",
+    "text": "从排版原则到 AI 提效。"
+  },
+  {
+    "title": "方法与工具 / 设计方法 / #581 Impeccable",
+    "url": "index.html#581",
+    "text": "给编码 Agent 的设计词汇表，专治 UI 的 AI 味。"
+  },
+  {
+    "title": "方法与工具 / 设计方法 / #582 小红书起号：利他钩子与节点选题",
+    "url": "index.html#582",
+    "text": "从炫技切到利他：节点选题 + 旧爆款翻新、成品惊艳度除以获得门槛、标题降门槛、单篇多拨人加系列关注钩子（Yooee 长文概括，数据作者自报未核实，配图未读）。"
+  },
+  {
+    "title": "方法与工具 / 工具目录 / #583 Designeer",
+    "url": "index.html#583",
+    "text": "设计师/前端精选目录，找界面动效工具先查它。"
+  },
+  {
+    "title": "方法与工具 / 工具目录 / #584 LeiBox",
+    "url": "index.html#584",
+    "text": "58 个可交互动效组件收藏站，可装成 AI Skill。"
+  },
+  {
+    "title": "方法与工具 / 工具目录 / #585 DesignBookmark Motion",
+    "url": "index.html#585",
+    "text": "动效组件书签站，代表组件标题已抓取对照。"
+  },
+  {
+    "title": "方法与工具 / 工具目录 / #586 BoardUI",
+    "url": "index.html#586",
+    "text": "105 个 React 组件与 400+ design tokens，免费源码 MIT。"
+  },
+  {
+    "title": "方法与工具 / 工具目录 / #587 UI/UX 设计资源清单（Ethan 帖 + 用户清单）",
+    "url": "index.html#587",
+    "text": "两份清单汇总：灵感库、组件站与字体查询入口。"
+  },
+  {
+    "title": "方法与工具 / 工具目录 / #588 前端 UI 设计工作室 15 项目清单",
+    "url": "index.html#588",
+    "text": "补审美、组件、丝滑、自检四阶段 15 个 GitHub 项目，优先 5 个。"
+  },
+  {
+    "title": "方法与工具 / 工具目录 / #589 社媒自动运营工具清单",
+    "url": "index.html#589",
+    "text": "小红书/抖音/公众号/多平台分发 4 个开源工具，含封号与未验收风险。"
+  },
+  {
+    "title": "方法与工具 / 工具目录 / #590 11 个设计资源站核实清单",
+    "url": "index.html#590",
+    "text": "逐站核实免费/付费与许可：灵感画廊免费看、图标与模板多为付费墙，Modulify 系五站同源，商用前先核许可。"
+  },
+  {
+    "title": "方法与工具 / 工具与 Skill / #591 Stringers",
+    "url": "index.html#591",
+    "text": "独立开发者移动应用全栈 Skill + MCP 工具包。"
+  },
+  {
+    "title": "方法与工具 / 工具与 Skill / #592 Obscura",
+    "url": "index.html#592",
+    "text": "给 AI Agent 用的 Rust 无头浏览器（CDP + MCP）。"
+  },
+  {
+    "title": "方法与工具 / 工具与 Skill / #593 Anthropic Skills",
+    "url": "index.html#593",
+    "text": "官方 Agent 技能合集，设计类也齐了。"
+  },
+  {
+    "title": "方法与工具 / 工具与 Skill / #594 icon-design",
+    "url": "index.html#594",
+    "text": "SVG 图标设计 Skill：匹配现有图标库、修偏心与深色模式、审计或从零画图标族。"
+  },
+  {
+    "title": "方法与工具 / 工具与 Skill / #595 Taste Skill",
+    "url": "index.html#595",
+    "text": "治 AI 网页模板感的前端审美 Skill：视觉风格、构图与留白。"
+  },
+  {
+    "title": "方法与工具 / 工具与 Skill / #596 UI UX Pro Max",
+    "url": "index.html#596",
+    "text": "按产品类型生成配色、字体、布局与交互规范的设计 Skill。"
+  },
+  {
+    "title": "方法与工具 / 工具与 Skill / #597 Emil Kowalski Skills",
+    "url": "index.html#597",
+    "text": "22 个界面设计与动效 Skill：按钮反馈、惯性、回弹与转场细化到参数。"
+  },
+  {
+    "title": "方法与工具 / 工具与 Skill / #598 diagram-design",
+    "url": "index.html#598",
+    "text": "54 种编辑风图型生成自包含 HTML+SVG 图表 Skill，可导入 Mermaid/draw.io/Excalidraw/PlantUML 重绘，含 graphite 等三套皮肤预设。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #599 猫咪互动",
+    "url": "index.html#599",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / UI交互 / #600 邮箱订阅邮筒旗帜",
+    "url": "index.html#600",
+    "text": "可交互原生前端实战特效（UI交互）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / UI交互 / #601 CSS 动态渐变动画合集",
+    "url": "index.html#601",
+    "text": "可交互原生前端实战特效（UI交互）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / UI交互 / #602 3D 悬浮视差卡片",
+    "url": "index.html#602",
+    "text": "可交互原生前端实战特效（UI交互）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / UI交互 / #603 脉冲烟花爱心点赞",
+    "url": "index.html#603",
+    "text": "可交互原生前端实战特效（UI交互）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / UI交互 / #604 3D 鼠标倾斜与跑马灯",
+    "url": "index.html#604",
+    "text": "可交互原生前端实战特效（UI交互）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #605 阅后即焚粒子焚烧",
+    "url": "index.html#605",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #606 生态天气留言卡片",
+    "url": "index.html#606",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #607 拉花卡布奇诺",
+    "url": "index.html#607",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 加载动画 / #608 兰博小猪加载",
+    "url": "index.html#608",
+    "text": "可交互原生前端实战特效（加载动画）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #609 大叔眨眼追踪",
+    "url": "index.html#609",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #610 海底泡泡多角鱼",
+    "url": "index.html#610",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #611 万圣节礼物盒子",
+    "url": "index.html#611",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #612 生一群熊猫玩玩",
+    "url": "index.html#612",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #613 小黄人",
+    "url": "index.html#613",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 加载动画 / #614 巫师加载",
+    "url": "index.html#614",
+    "text": "可交互原生前端实战特效（加载动画）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / UI交互 / #615 卫生纸开关",
+    "url": "index.html#615",
+    "text": "可交互原生前端实战特效（UI交互）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #616 有趣的小星星",
+    "url": "index.html#616",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #617 彩色卡片",
+    "url": "index.html#617",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / UI交互 / #618 嘻嘻不嘻嘻狗狗版",
+    "url": "index.html#618",
+    "text": "可交互原生前端实战特效（UI交互）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #619 炫彩键盘",
+    "url": "index.html#619",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 实用组件 / #620 彩色数字时钟",
+    "url": "index.html#620",
+    "text": "可交互原生前端实战特效（实用组件）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / UI交互 / #621 阴天与晴天",
+    "url": "index.html#621",
+    "text": "可交互原生前端实战特效（UI交互）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #622 灯光追踪",
+    "url": "index.html#622",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 3D视觉 / #623 3D警车模型",
+    "url": "index.html#623",
+    "text": "可交互原生前端实战特效（3D视觉）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #624 漏水的水龙头",
+    "url": "index.html#624",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #625 穿越太空的火箭",
+    "url": "index.html#625",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #626 会滑行的小球",
+    "url": "index.html#626",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #627 线性切换",
+    "url": "index.html#627",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #628 战斗机出击",
+    "url": "index.html#628",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / UI交互 / #629 路径动画复选框",
+    "url": "index.html#629",
+    "text": "可交互原生前端实战特效（UI交互）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 加载动画 / #630 煎锅加载",
+    "url": "index.html#630",
+    "text": "可交互原生前端实战特效（加载动画）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #631 动画表情评分",
+    "url": "index.html#631",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #632 别捅马蜂窝",
+    "url": "index.html#632",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 加载动画 / #633 彩虹猪加载",
+    "url": "index.html#633",
+    "text": "可交互原生前端实战特效（加载动画）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / UI交互 / #634 动态搜索框",
+    "url": "index.html#634",
+    "text": "可交互原生前端实战特效（UI交互）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / UI交互 / #635 内凹导航栏",
+    "url": "index.html#635",
+    "text": "可交互原生前端实战特效（UI交互）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 实用组件 / #636 罗盘时钟",
+    "url": "index.html#636",
+    "text": "可交互原生前端实战特效（实用组件）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #637 日夜交替",
+    "url": "index.html#637",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #638 烟花模拟器",
+    "url": "index.html#638",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / UI交互 / #639 嘻嘻不嘻嘻",
+    "url": "index.html#639",
+    "text": "可交互原生前端实战特效（UI交互）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / UI交互 / #640 灯光效果按钮",
+    "url": "index.html#640",
+    "text": "可交互原生前端实战特效（UI交互）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #641 线性灯光文字",
+    "url": "index.html#641",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #642 爱心柯基❤",
+    "url": "index.html#642",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #643 图片悬停组件",
+    "url": "index.html#643",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #644 手风琴效果扩展",
+    "url": "index.html#644",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #645 蜡烛吹灭动画",
+    "url": "index.html#645",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 加载动画 / #646 喵星人与洗衣机的快乐时光",
+    "url": "index.html#646",
+    "text": "可交互原生前端实战特效（加载动画）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #647 小幽灵盯着我的鼠标怎么办",
+    "url": "index.html#647",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 加载动画 / #648 马里奥&坦克大战加载",
+    "url": "index.html#648",
+    "text": "可交互原生前端实战特效（加载动画）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 加载动画 / #649 边缘融合加载组件",
+    "url": "index.html#649",
+    "text": "可交互原生前端实战特效（加载动画）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #650 星际旋转",
+    "url": "index.html#650",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / UI交互 / #651 天气盒子",
+    "url": "index.html#651",
+    "text": "可交互原生前端实战特效（UI交互）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #652 通用天气特效",
+    "url": "index.html#652",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #653 简约登录注册表单",
+    "url": "index.html#653",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #654 右键菜单案例",
+    "url": "index.html#654",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #655 开灯！关灯！",
+    "url": "index.html#655",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #656 禁止打开盖子",
+    "url": "index.html#656",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #657 霓虹灯背景魔术卡",
+    "url": "index.html#657",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #658 虚拟键盘",
+    "url": "index.html#658",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #659 四叶草布局特效",
+    "url": "index.html#659",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #660 鼠标粒子特效",
+    "url": "index.html#660",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / UI交互 / #661 萤火虫按钮",
+    "url": "index.html#661",
+    "text": "可交互原生前端实战特效（UI交互）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 实用组件 / #662 好看的摆钟",
+    "url": "index.html#662",
+    "text": "可交互原生前端实战特效（实用组件）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #663 抓蝴蝶",
+    "url": "index.html#663",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #664 会跳舞的花朵",
+    "url": "index.html#664",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 加载动画 / #665 老爷爷拄拐杖",
+    "url": "index.html#665",
+    "text": "可交互原生前端实战特效（加载动画）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #666 人群流动模拟动画",
+    "url": "index.html#666",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 互动游戏 / #667 碰撞检测穿马路动画游戏",
+    "url": "index.html#667",
+    "text": "可交互原生前端实战特效（互动游戏）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 3D视觉 / #668 3D鼠标滑过动画",
+    "url": "index.html#668",
+    "text": "可交互原生前端实战特效（3D视觉）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 加载动画 / #669 漩涡样式的Loading加载动画",
+    "url": "index.html#669",
+    "text": "可交互原生前端实战特效（加载动画）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #670 图片切换动画",
+    "url": "index.html#670",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #671 动画表情",
+    "url": "index.html#671",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #672 青蛙表情",
+    "url": "index.html#672",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #673 太阳系行星运行动画",
+    "url": "index.html#673",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #674 模拟自行车行驶",
+    "url": "index.html#674",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #675 蓝蝴蝶",
+    "url": "index.html#675",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #676 下雨动画",
+    "url": "index.html#676",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #677 天气动画",
+    "url": "index.html#677",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #678 小蜜蜂",
+    "url": "index.html#678",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 互动游戏 / #679 简易版仿超级玛丽小游戏",
+    "url": "index.html#679",
+    "text": "可交互原生前端实战特效（互动游戏）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 互动游戏 / #680 赛车游戏",
+    "url": "index.html#680",
+    "text": "可交互原生前端实战特效（互动游戏）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #681 打字效果",
+    "url": "index.html#681",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 加载动画 / #682 随机设备加载组件",
+    "url": "index.html#682",
+    "text": "可交互原生前端实战特效（加载动画）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #683 隐式动态侧边栏",
+    "url": "index.html#683",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 3D视觉 / #684 可以射击的3D直升机",
+    "url": "index.html#684",
+    "text": "可交互原生前端实战特效（3D视觉）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / UI交互 / #685 带光按钮",
+    "url": "index.html#685",
+    "text": "可交互原生前端实战特效（UI交互）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / UI交互 / #686 霓虹灯",
+    "url": "index.html#686",
+    "text": "可交互原生前端实战特效（UI交互）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 加载动画 / #687 品字加载",
+    "url": "index.html#687",
+    "text": "可交互原生前端实战特效（加载动画）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #688 萤火虫背景",
+    "url": "index.html#688",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 趣味动效 / #689 擎天柱",
+    "url": "index.html#689",
+    "text": "可交互原生前端实战特效（趣味动效）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  },
+  {
+    "title": "实战特效 / 加载动画 / #690 组装电脑加载",
+    "url": "index.html#690",
+    "text": "可交互原生前端实战特效（加载动画）· 悬停卡片实时运行，点击展开全屏沙盒与 AI 复刻提示词。"
+  }
 ]
