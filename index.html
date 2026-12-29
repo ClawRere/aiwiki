@@ -42,13 +42,38 @@
 
   <section class="wrap masthead">
     <div class="masthead-main">
-      <div class="kicker">VISUAL &amp; MOTION VOCABULARY</div>
+      <div class="kicker">VISUAL &amp; MOTION VOCABULARY · 60FPS SHOWREEL</div>
       <h1>AI Wiki</h1>
       <p class="subtitle">一词一动效 · 先看动态样式挑准 #编号，再一键复制结构化指令喂给 AI。</p>
     </div>
     <div class="quick-prompt">
       <code id="quick-cmd">请按 AI Wiki #001「鼠标聚光灯」实现深色卡片追光，仅使用 transform/opacity 并兼容 prefers-reduced-motion。</code>
       <button type="button" class="btn btn-accent" data-copy-target="#quick-cmd">复制范例</button>
+    </div>
+  </section>
+
+  <!-- 60fps Generative Motion Showreel Hero -->
+  <section class="wrap showreel-wrap" aria-label="60fps 动效实力演示舞台">
+    <div class="showreel-stage">
+      <canvas id="hero-showreel-canvas" width="1280" height="420"></canvas>
+      <div class="showreel-overlay">
+        <div class="showreel-top">
+          <span class="showreel-badge"><span class="live-dot"></span> 60FPS GENERATIVE SHOWREEL</span>
+          <div class="showreel-scenes" role="tablist" aria-label="切换演示场景">
+            <button type="button" class="sr-pill is-active" data-sr-scene="0">01 星轨引力</button>
+            <button type="button" class="sr-pill" data-sr-scene="1">02 流光波形</button>
+            <button type="button" class="sr-pill" data-sr-scene="2">03 棱镜矩阵</button>
+            <button type="button" class="sr-pill" data-sr-scene="3">04 粒子星云</button>
+          </div>
+        </div>
+        <div class="showreel-bottom">
+          <div class="showreel-caption">
+            <strong id="sr-title">Orbital Gravity &amp; Kinetic Typography</strong>
+            <span id="sr-sub">零外链视频流 · 纯 Canvas 60fps 实时演算，鼠标移入可产生引力扰动</span>
+          </div>
+          <button type="button" id="sr-play-btn" class="sr-btn">⏸ 暂停演绎</button>
+        </div>
+      </div>
     </div>
   </section>
 

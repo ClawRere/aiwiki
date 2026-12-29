@@ -1688,6 +1688,130 @@
       });
     }
 
+    // 60fps Generative Motion Showreel Hero
+    const srCanvas = document.getElementById('hero-showreel-canvas');
+    if (srCanvas) {
+      const sCtx = srCanvas.getContext('2d');
+      const srTitle = document.getElementById('sr-title');
+      const srSub = document.getElementById('sr-sub');
+      const srPlayBtn = document.getElementById('sr-play-btn');
+      const srPills = Array.from(document.querySelectorAll('[data-sr-scene]'));
+      const SCENES = [
+        { title: 'Orbital Gravity & Kinetic Typography', sub: '零外链视频流 · 纯 Canvas 60fps 实时演算，鼠标移入可产生引力扰动' },
+        { title: 'Harmonic Ribbon & Audio-Style Waveform', sub: '多相正弦谐波流光带 · 60fps 丝滑缓动插值' },
+        { title: 'Isometric Prism Matrix & Spotlight', sub: '3D 等距棱镜矩阵 · 动态追光与景深错位' },
+        { title: 'Constellation Particle Nebula', sub: '星尘粒子引力场 · 实时连线与动态光晕' },
+      ];
+      let srScene = 0;
+      let srPlaying = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let srT = 0;
+      let mx = -999, my = -999;
+      const pts = Array.from({ length: 42 }, () => ({
+        x: Math.random(), y: Math.random(),
+        vx: (Math.random() - 0.5) * 0.0018, vy: (Math.random() - 0.5) * 0.0018,
+      }));
+      const setScene = (idx) => {
+        srScene = idx;
+        srPills.forEach((b, i) => b.classList.toggle('is-active', i === idx));
+        if (srTitle) srTitle.textContent = SCENES[idx].title;
+        if (srSub) srSub.textContent = SCENES[idx].sub;
+      };
+      srPills.forEach((b, i) => b.addEventListener('click', () => setScene(i)));
+      if (srPlayBtn) {
+        srPlayBtn.addEventListener('click', () => {
+          srPlaying = !srPlaying;
+          srPlayBtn.textContent = srPlaying ? '⏸ 暂停演绎' : '▶ 继续演绎';
+        });
+      }
+      srCanvas.addEventListener('mousemove', (e) => {
+        const r = srCanvas.getBoundingClientRect();
+        mx = ((e.clientX - r.left) / r.width) * srCanvas.width;
+        my = ((e.clientY - r.top) / r.height) * srCanvas.height;
+      });
+      srCanvas.addEventListener('mouseleave', () => { mx = -999; my = -999; });
+      setInterval(() => { if (srPlaying) setScene((srScene + 1) % SCENES.length); }, 6500);
+
+      const drawShowreel = () => {
+        if (srPlaying) srT += 0.022;
+        const w = srCanvas.width, h = srCanvas.height;
+        const cx = w / 2, cy = h / 2;
+        sCtx.clearRect(0, 0, w, h);
+
+        if (srScene === 0) {
+          for (let i = 0; i < 4; i++) {
+            sCtx.save();
+            sCtx.translate(cx, cy);
+            sCtx.rotate(srT * (0.18 + i * 0.07) * (i % 2 ? 1 : -1));
+            sCtx.strokeStyle = i === 0 ? 'rgba(240,113,82,0.7)' : 'rgba(56,189,248,0.35)';
+            sCtx.lineWidth = 1.6;
+            sCtx.beginPath();
+            sCtx.ellipse(0, 0, 150 + i * 65, 48 + i * 22, 0.25, 0, Math.PI * 2);
+            sCtx.stroke();
+            const ang = srT * (1.2 - i * 0.2);
+            sCtx.fillStyle = i % 2 === 0 ? '#fbbf24' : '#5eead4';
+            sCtx.beginPath();
+            sCtx.arc(Math.cos(ang) * (150 + i * 65), Math.sin(ang) * (48 + i * 22), 5.5, 0, Math.PI * 2);
+            sCtx.fill();
+            sCtx.restore();
+          }
+          sCtx.fillStyle = 'rgba(248,250,252,0.9)';
+          sCtx.font = '700 44px system-ui, sans-serif';
+          sCtx.textAlign = 'center';
+          sCtx.fillText('AI WIKI · MOTION', cx, cy + 14);
+        } else if (srScene === 1) {
+          const cols = ['#f07152', '#38bdf8', '#5eead4', '#fbbf24', '#a78bfa'];
+          for (let l = 0; l < 5; l++) {
+            sCtx.beginPath();
+            for (let x = 0; x <= w; x += 8) {
+              const pull = mx > 0 ? Math.exp(-Math.pow((x - mx) / 140, 2)) * (my - cy) * 0.35 : 0;
+              const y = cy + Math.sin(x * 0.008 + srT * 1.5 + l * 0.6) * (42 + l * 9) + pull;
+              if (x === 0) sCtx.moveTo(x, y); else sCtx.lineTo(x, y);
+            }
+            sCtx.strokeStyle = cols[l];
+            sCtx.lineWidth = 2.4;
+            sCtx.stroke();
+          }
+        } else if (srScene === 2) {
+          const cols = 10, rows = 4;
+          for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+              const bx = (w / (cols + 1)) * (c + 1);
+              const by = (h / (rows + 1)) * (r + 1);
+              const d = Math.hypot(bx - mx, by - my);
+              const sc = mx > 0 ? 1 + Math.max(0, 1 - d / 220) * 0.5 : 1 + Math.sin(srT * 2 + c * 0.5 + r) * 0.18;
+              sCtx.save();
+              sCtx.translate(bx, by);
+              sCtx.rotate(srT * 0.6 + (c + r) * 0.25);
+              sCtx.scale(sc, sc);
+              sCtx.strokeStyle = (c + r) % 2 === 0 ? '#f07152' : '#38bdf8';
+              sCtx.lineWidth = 1.6;
+              sCtx.strokeRect(-14, -14, 28, 28);
+              sCtx.restore();
+            }
+          }
+        } else {
+          for (let i = 0; i < pts.length; i++) {
+            const p = pts[i];
+            if (srPlaying) { p.x = (p.x + p.vx + 1) % 1; p.y = (p.y + p.vy + 1) % 1; }
+            const px = p.x * w, py = p.y * h;
+            sCtx.fillStyle = i % 3 === 0 ? '#f07152' : '#5eead4';
+            sCtx.beginPath(); sCtx.arc(px, py, 2.5, 0, Math.PI * 2); sCtx.fill();
+            for (let j = i + 1; j < pts.length; j++) {
+              const qx = pts[j].x * w, qy = pts[j].y * h;
+              const dist = Math.hypot(px - qx, py - qy);
+              if (dist < 150) {
+                sCtx.strokeStyle = `rgba(148,163,184,${(1 - dist / 150) * 0.35})`;
+                sCtx.lineWidth = 1;
+                sCtx.beginPath(); sCtx.moveTo(px, py); sCtx.lineTo(qx, qy); sCtx.stroke();
+              }
+            }
+          }
+        }
+        requestAnimationFrame(drawShowreel);
+      };
+      drawShowreel();
+    }
+
     document.querySelectorAll('[data-copy-target]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const sel = btn.getAttribute('data-copy-target');

@@ -82,7 +82,7 @@ function normalizeConceptKey(packId, subcat, title) {
 }
 
 function loadLegacyHtml(fileName) {
-  return execSync(`git -C "${AIWIKI_DIR}" show backup/legacy-before-20261229:${fileName}`, {
+  return execSync(`git -C "${AIWIKI_DIR}" show origin/main:${fileName}`, {
     encoding: 'utf8',
     maxBuffer: 16 * 1024 * 1024,
   });
@@ -151,7 +151,7 @@ if (brokenCount > 0) throw new Error(`Still have ${brokenCount} broken/stub entr
 // Extra curated resources added beyond the legacy HTML snapshots
 const EXTRA_CURATED_ITEMS = [
   {
-    legacyId: 'i598',
+    legacyId: 'i600',
     pack: 'method',
     packName: '方法',
     subcat: '工具目录',
