@@ -1678,6 +1678,16 @@
       });
     }
 
+    const randomBtn = document.getElementById('random-btn');
+    if (randomBtn) {
+      randomBtn.addEventListener('click', () => {
+        const pool = filteredList.length ? filteredList : catalog;
+        if (!pool.length) return;
+        const pick = pool[Math.floor(Math.random() * pool.length)];
+        openModal(pick);
+      });
+    }
+
     document.querySelectorAll('[data-copy-target]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const sel = btn.getAttribute('data-copy-target');
