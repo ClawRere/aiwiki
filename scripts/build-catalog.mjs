@@ -148,6 +148,38 @@ const brokenCount = catalog.filter((c) => /^i\d+$/.test(c.title) || !c.desc || c
 console.log(`Parsed ${catalog.length} clean deduplicated vocabulary entries (broken/stub: ${brokenCount}).`);
 if (brokenCount > 0) throw new Error(`Still have ${brokenCount} broken/stub entries!`);
 
+// Extra curated resources added beyond the legacy HTML snapshots
+const EXTRA_CURATED_ITEMS = [
+  {
+    legacyId: 'i598',
+    pack: 'method',
+    packName: '方法',
+    subcat: '工具目录',
+    title: 'GradientsHub · 渐变生成器',
+    desc: '可视化 CSS / Tailwind 渐变与网纹背景生成器，内置渐变文字工具、抽象纹理库与多色定制，支持代码一键复制。',
+    extUrl: 'https://gradientshub.com/gradient-generator',
+    keywords: 'gradientshub gradient generator css tailwind 渐变 生成器 配色 网纹 背景',
+  },
+];
+
+for (const extra of EXTRA_CURATED_ITEMS) {
+  const numCode = String(seq).padStart(3, '0');
+  catalog.push({
+    num: numCode,
+    legacyId: extra.legacyId,
+    pack: extra.pack,
+    packName: extra.packName,
+    subcat: extra.subcat,
+    title: extra.title,
+    desc: extra.desc,
+    search: `${numCode} #${numCode} ${extra.title} ${extra.subcat} ${extra.desc} ${extra.keywords}`.toLowerCase(),
+    extUrl: extra.extUrl,
+    imgSrc: '',
+    livePath: '',
+  });
+  seq++;
+}
+
 // Copy deduplicated verified live effects from ClawRere.github.io/public/effects
 const effectsJson = JSON.parse(
   fs.readFileSync(path.join(MAIN_SITE_DIR, 'src/data/effects.json'), 'utf8')

@@ -72,6 +72,7 @@
       if (t.includes('diagram') || t.includes('图表') || t.includes('ppt')) return 'mth_diagram';
       if (t.includes('token') || t.includes('boardui') || t.includes('pro max') || t.includes('icon')) return 'mth_tokens';
       if (t.includes('kowalski') || t.includes('动效学习') || t.includes('leibox') || t.includes('motion')) return 'mth_curve_spec';
+      if (t.includes('gradient') || t.includes('渐变')) return 'mth_gradient_tool';
       if (t.includes('obscura') || t.includes('skill') || t.includes('stringers') || t.includes('运营')) return 'mth_agent_cli';
       return 'mth_directory';
     }
@@ -1152,6 +1153,22 @@
         ctx.fillText(`> score: ${88 + Math.floor(p * 11)}/100`, cx - 60, cy + 14);
         break;
       }
+      case 'mth_gradient_tool': {
+        const gShift = Math.sin(ph) * 28;
+        const grad = ctx.createLinearGradient(cx - 72 + gShift, cy - 34, cx + 72 - gShift, cy + 34);
+        grad.addColorStop(0, pal.pri);
+        grad.addColorStop(0.5, pal.sec);
+        grad.addColorStop(1, pal.acc);
+        ctx.fillStyle = grad;
+        ctx.beginPath(); ctx.roundRect(cx - 74, cy - 38, 148, 76, 12); ctx.fill();
+        ctx.fillStyle = 'rgba(12,13,18,0.62)';
+        ctx.beginPath(); ctx.roundRect(cx - 56, cy + 12, 112, 18, 9); ctx.fill();
+        ctx.fillStyle = '#f8fafc';
+        ctx.font = '600 10px ui-monospace, monospace';
+        ctx.textAlign = 'center';
+        ctx.fillText('linear-gradient(135deg)', cx, cy + 24);
+        break;
+      }
       case 'mth_directory': {
         for (let r = 0; r < 2; r++) {
           for (let c = 0; c < 3; c++) {
@@ -1716,7 +1733,21 @@
       catalog = data.map((it) => ({ ...it, _arch: detectArchetype(it) }));
 
       const factTotal = document.getElementById('fact-total');
-      if (factTotal) factTotal.textContent = String(catalog.length);
+      if (factTotal) {
+        const targetCount = isDedicatedPackPage
+          ? catalog.filter((i) => i.pack === defaultPackAttr).length
+          : catalog.length;
+        factTotal.textContent = String(targetCount);
+      }
+      const packCounts = {};
+      catalog.forEach((it) => { packCounts[it.pack] = (packCounts[it.pack] || 0) + 1; });
+      document.querySelectorAll('[data-nav-pack]').forEach((el) => {
+        const p = el.getAttribute('data-nav-pack');
+        if (p && p !== 'all' && packCounts[p] != null) {
+          const base = el.textContent.replace(/\s*\d+$/, '').trim();
+          el.textContent = `${base} ${packCounts[p]}`;
+        }
+      });
 
       const params = new URLSearchParams(location.search);
       if (params.get('pack')) activePack = params.get('pack');
