@@ -3003,5 +3003,40 @@
   "title": "方法 / 设计方法 / 12 种吸引力原型",
   "url": "method.html#i600",
   "text": "个人 IP 先定吸引力原型、建专属意义系统：12 种原型按吸引力与受众共鸣度由低到高排列，内容少做冗余动作，让曝光发挥最大价值。"
+ },
+ {
+  "title": "动效 / 动效组件 / Liquid Glass React",
+  "url": "motion.html#i601",
+  "text": "苹果液态玻璃质感的 React 组件：透镜边缘折射弯曲背景文字，一秒做出液态玻璃效果。"
+ },
+ {
+  "title": "动效 / 动效组件 / NumberFlow",
+  "url": "motion.html#i602",
+  "text": "数字逐位滚动更新的动画组件，百分号与单位稳稳对齐，React/Vue/Svelte/TS 都有。"
+ },
+ {
+  "title": "动效 / 动效组件 / dnd kit",
+  "url": "motion.html#i603",
+  "text": "现代拖拽排序工具包：卡片拖起时相邻项提前腾位，松手自然落位。"
+ },
+ {
+  "title": "动效 / 动效组件 / Animate UI",
+  "url": "motion.html#i604",
+  "text": "全动画组件分发库：开关回弹、按钮等待/完成态、动画图标，基于 Motion 与 shadcn CLI。"
+ },
+ {
+  "title": "动效 / 动效组件 / Magic UI",
+  "url": "motion.html#i605",
+  "text": "150+ 动画 React 组件复制粘贴即用：复制按钮、进度条等微交互配好，Pro 模板另付费。"
+ },
+ {
+  "title": "动效 / 动效组件 / Bézier Easing",
+  "url": "motion.html#i606",
+  "text": "cubic-bezier 缓动实现：调两个控制点，精准掌控动效起步与减速节奏。"
+ },
+ {
+  "title": "方法 / 工具目录 / prompts.chat",
+  "url": "method.html#i607",
+  "text": "开源提示词库可自托管：代码 MIT、提示词数据 CC0，npx 一键起私有库或 Docker+PostgreSQL。"
  }
 ]
