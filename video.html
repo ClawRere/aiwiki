@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>视频镜头分册 (73) · AI Wiki 视觉与动效术语图鉴</title>
-  <meta name="description" content="73 条电影运镜、剪辑转场、Remotion 程序化渲染与 AI 视频分镜落地工作流。">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%2317171a'/%3E%3Ctext x='16' y='21' font-size='16' text-anchor='middle' fill='%23f07152'%3E✦%3C/text%3E%3C/svg%3E">
+  <title>视频 · AI Wiki</title>
+  <meta name="description" content="73 条电影运镜、剪辑转场与程序化视频渲染词条。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%231c1917'/%3E%3Ctext x='16' y='21' font-size='16' text-anchor='middle' fill='%23e8744a'%3E✦%3C/text%3E%3C/svg%3E">
   <script>
     try {
       const t = localStorage.getItem('aiwiki-theme');
@@ -15,100 +15,88 @@
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body data-default-pack="video">
-  <header class="top">
-    <div class="wrap top-in">
+  <div class="dock-wrap">
+    <header class="dock">
       <a href="index.html" class="brand">
         <span class="brand-mark">✦</span>
         <span>AI Wiki</span>
-        <span class="brand-badge">VIDEO · 73</span>
+        <span class="brand-count">73</span>
       </a>
-      <nav class="top-nav" aria-label="主导航">
-        <a href="index.html" class="top-link">全部图鉴</a>
-        <a href="index.html?pack=livelab" class="top-link top-hide-sm">实战特效 92</a>
-        <a href="motion.html" class="top-link top-hide-sm">动效 434</a>
-        <a href="video.html" class="top-link is-active">视频 73</a>
-        <a href="image.html" class="top-link top-hide-sm">图片 68</a>
-        <a href="method.html" class="top-link top-hide-sm">方法 23</a>
-        <a href="https://clawrere.github.io/" target="_blank" rel="noopener" class="top-link">← 磊大大主站</a>
-        <button type="button" id="theme-toggle" class="icon-btn" title="切换明暗主题" aria-label="切换明暗主题">◐</button>
+      <nav class="dock-nav" aria-label="主导航">
+        <a href="index.html" data-nav-pack="all" class="nav-pill">全部</a>
+        <a href="index.html?pack=livelab" data-nav-pack="livelab" class="nav-pill">实战 90</a>
+        <a href="motion.html" data-nav-pack="motion" class="nav-pill">动效 420</a>
+        <a href="video.html" data-nav-pack="video" class="nav-pill is-active">视频 73</a>
+        <a href="image.html" data-nav-pack="image" class="nav-pill">图片 65</a>
+        <a href="method.html" data-nav-pack="method" class="nav-pill">方法 23</a>
       </nav>
-    </div>
-  </header>
-
-  <section class="wrap hero">
-    <div>
-      <p class="eyebrow">PACK 03 · CINEMATOGRAPHY, CUTS &amp; PROGRAMMATIC VIDEO</p>
-      <h1>镜头运动与视频渲染分册，<br>给 AI 视频与 Remotion 下导演指令。</h1>
-      <p class="lead">
-        涵盖推拉摇移、滑动变焦（Vertigo）、匹配剪辑、J/L 型声画剪辑等 49 种经典电影语言，以及 Remotion、Motion Canvas、Manim 等程序化视频流水线规范。
-      </p>
-      <dl class="facts">
-        <div><dt>运镜与工作流</dt><dd>73</dd></div>
-        <div><dt>核心模块</dt><dd>03</dd></div>
-        <div><dt>全库总计</dt><dd id="fact-total">690</dd></div>
-      </dl>
-    </div>
-    <div class="hero-side">
-      <div class="prompt-box">
-        <h2><span>导演级运镜指令模板</span><span style="font:600 11px var(--mono);color:var(--accent)">SHOT TABLE</span></h2>
-        <p>图生视频与 Remotion 分镜提示词核心法则——只写机位轨迹与运动节奏：</p>
-        <div class="copy-row">
-          <code id="hero-cmd-v">请按 AI Wiki「滑动变焦 (Dolly zoom)」与「匹配剪辑 (Match cut)」设计两段宣传片分镜衔接，音效严格对齐剪辑落点。</code>
-          <button type="button" class="btn btn-accent" data-copy-target="#hero-cmd-v">复制指令</button>
-        </div>
+      <div class="dock-actions">
+        <a href="https://clawrere.github.io/" target="_blank" rel="noopener" class="home-pill">主站 ↗</a>
+        <button type="button" id="theme-toggle" class="icon-btn" title="切换明暗主题" aria-label="切换明暗主题">◐</button>
       </div>
+    </header>
+  </div>
+
+  <section class="wrap masthead">
+    <div class="masthead-main">
+      <div class="kicker">CINEMATOGRAPHY &amp; CUTS</div>
+      <h1>镜头与转场</h1>
+      <p class="subtitle">推拉摇移、滑动变焦、声画剪辑与 Remotion 代码渲染规范。</p>
     </div>
   </section>
 
-  <div class="tools">
-    <div class="wrap tools-in">
-      <div class="tools-top">
-        <div id="pack-chips" class="chips" role="tablist" aria-label="大类筛选"></div>
-        <div class="tools-right">
+  <div class="wrap">
+    <div class="filter-bar">
+      <div class="filter-row">
+        <div id="subcat-chips" class="chips chips-sub" aria-label="小类筛选"></div>
+        <div class="controls-right">
           <label class="search-box" for="q">
             <span style="color:var(--muted);font-size:13px" aria-hidden="true">⌕</span>
-            <input type="search" id="q" placeholder="搜滑动变焦、环绕、匹配剪辑、Remotion…" autocomplete="off">
+            <input type="search" id="q" placeholder="搜滑动变焦、移焦、剪辑、Remotion…" autocomplete="off">
+            <span class="kbd-hint hide-sm">/</span>
           </label>
-          <button type="button" id="play-toggle" class="btn">⏸ 暂停动画</button>
+          <button type="button" id="play-toggle" class="btn">⏸ 暂停</button>
         </div>
       </div>
-      <div id="subcat-chips" class="chips chips-sub" aria-label="小类筛选"></div>
+      <div id="pack-chips" hidden></div>
     </div>
   </div>
 
   <main class="wrap">
     <div class="status-bar">
-      <span id="result-count">正在加载视频镜头分册…</span>
-      <span class="top-hide-sm">点击任意卡片查看完整镜头说明与 AI 提示词</span>
+      <span id="result-count">加载中…</span>
+      <span class="hide-sm">点击任意卡片检视运镜图解与 AI 提示词</span>
     </div>
     <div id="gallery-root"></div>
   </main>
 
   <footer class="wrap site-footer">
-    <div><strong>AI Wiki · 视频镜头分册</strong> — Curated by <a href="https://clawrere.github.io/" target="_blank" rel="noopener" style="text-decoration:underline">余磊 (Larry / 磊大大)</a></div>
-    <div style="display:flex;gap:16px"><a href="index.html">查看全部 690 条 →</a><a href="https://clawrere.github.io/" target="_blank" rel="noopener">返回主站 ↗</a></div>
+    <div><strong>AI Wiki · 视频</strong></div>
+    <div style="display:flex;gap:16px"><a href="index.html">全部 671 项 →</a><a href="https://clawrere.github.io/" target="_blank" rel="noopener">返回主站 ↗</a></div>
   </footer>
 
   <div id="inspector-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="m-title">
     <div class="modal-card">
       <div class="modal-stage">
         <canvas id="modal-canvas" width="640" height="360"></canvas>
-        <iframe id="modal-iframe" title="实战特效实时交互沙盒" hidden></iframe>
+        <div id="modal-loader" class="modal-loader" hidden>加载中…</div>
+        <iframe id="modal-iframe" title="交互沙盒" hidden></iframe>
         <img id="modal-img" alt="" hidden>
       </div>
       <div class="modal-info">
         <div class="modal-head">
-          <div><div id="m-meta" class="modal-meta">#001</div><h3 id="m-title" class="modal-title">术语标题</h3></div>
+          <div><div id="m-meta" class="modal-meta">#001</div><h3 id="m-title" class="modal-title">标题</h3></div>
           <button type="button" id="m-close" class="icon-btn" aria-label="关闭">✕</button>
         </div>
-        <p id="m-desc" style="color:var(--muted);font-size:14.5px;line-height:1.7"></p>
+        <p id="m-desc" style="color:var(--muted);font-size:14px;line-height:1.7"></p>
         <pre id="m-prompt" class="modal-prompt"></pre>
         <div class="modal-actions">
           <div style="display:flex;gap:8px;flex-wrap:wrap">
-            <button type="button" id="m-copy" class="btn btn-accent">复制完整 AI 提示词</button>
-            <a id="m-ext" href="#" target="_blank" rel="noopener" class="btn" hidden>查看参考来源 ↗</a>
+            <button type="button" id="m-copy" class="btn btn-accent">复制 AI 提示词</button>
+            <button type="button" id="m-link" class="btn">复制直达链接</button>
+            <a id="m-ext" href="#" target="_blank" rel="noopener" class="btn" hidden>参考来源 ↗</a>
           </div>
-          <span style="font:11.5px var(--mono);color:var(--muted)">按 ESC 关闭</span>
+          <span style="font:11px var(--mono);color:var(--muted)">← → 切换 · ESC 关闭</span>
         </div>
       </div>
     </div>
