@@ -2993,5 +2993,10 @@
   "title": "视频 / 视频生成与渲染 / huashu-motion",
   "url": "video.html#i598",
   "text": "让编程 Agent 用一个 index.html 直出产品宣传片：先给三方向与节奏表、ABC 谱作曲卡点，浏览器里指着帧改，本地渲染 MP4/GIF（MIT，未安装未实测）。"
+ },
+ {
+  "title": "图片 / 生图规范与穿搭 / POSE & CHARACTER Atlas AI 角色四合一参考库",
+  "url": "image.html#i599",
+  "text": "原创角色卡 1000 张 + 姿势 288 种（素体/深度图）+ 服装 3224 套 + 人像 1499 张，选人像/服装/姿势组合喂生图或 ComfyUI，带 Remote MCP；代码 MIT，图片版权归原作者、商用未明示。"
  }
 ]
