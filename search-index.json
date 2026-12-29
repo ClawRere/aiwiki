@@ -2988,5 +2988,10 @@
   "title": "方法 / 工具目录 / 11 个设计资源站核实清单",
   "url": "method.html#i597",
   "text": "逐站核实免费/付费与许可：灵感画廊免费看、图标与模板多为付费墙，Modulify 系五站同源，商用前先核许可。"
+ },
+ {
+  "title": "视频 / 视频生成与渲染 / huashu-motion",
+  "url": "video.html#i598",
+  "text": "让编程 Agent 用一个 index.html 直出产品宣传片：先给三方向与节奏表、ABC 谱作曲卡点，浏览器里指着帧改，本地渲染 MP4/GIF（MIT，未安装未实测）。"
  }
 ]
