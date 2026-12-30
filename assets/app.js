@@ -1701,6 +1701,7 @@
         { title: 'Harmonic Ribbon & Audio-Style Waveform', sub: '多相正弦谐波流光带 · 60fps 丝滑缓动插值' },
         { title: 'Isometric Prism Matrix & Spotlight', sub: '3D 等距棱镜矩阵 · 动态追光与景深错位' },
         { title: 'Constellation Particle Nebula', sub: '星尘粒子引力场 · 实时连线与动态光晕' },
+        { title: 'Status Pulse & Step Flow Conduit', sub: 'on/eval 状态呼吸灯与步骤流光传输 · 吸收自知识库卡片体系' },
       ];
       let srScene = 0;
       let srPlaying = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1789,7 +1790,7 @@
               sCtx.restore();
             }
           }
-        } else {
+        } else if (srScene === 3) {
           for (let i = 0; i < pts.length; i++) {
             const p = pts[i];
             if (srPlaying) { p.x = (p.x + p.vx + 1) % 1; p.y = (p.y + p.vy + 1) % 1; }
@@ -1806,6 +1807,41 @@
               }
             }
           }
+        } else {
+          // Scene 4: Status Pulse Beacon + Step Flow Conduit
+          const steps = ['Auth Token', 'Fetch API', 'Parse Schema', 'Sync Catalog'];
+          const yMid = cy;
+          const xStart = w * 0.16;
+          const xStep = (w * 0.68) / (steps.length - 1);
+          sCtx.strokeStyle = 'rgba(148,163,184,0.28)';
+          sCtx.lineWidth = 3;
+          sCtx.beginPath(); sCtx.moveTo(xStart, yMid); sCtx.lineTo(xStart + xStep * (steps.length - 1), yMid); sCtx.stroke();
+          const pulsePos = (srT * 0.45) % (steps.length - 1);
+          const px = xStart + pulsePos * xStep;
+          const grad = sCtx.createLinearGradient(xStart, yMid, px, yMid);
+          grad.addColorStop(0, '#38bdf8');
+          grad.addColorStop(1, '#34d399');
+          sCtx.strokeStyle = grad;
+          sCtx.lineWidth = 3.5;
+          sCtx.beginPath(); sCtx.moveTo(xStart, yMid); sCtx.lineTo(px, yMid); sCtx.stroke();
+          steps.forEach((label, idx) => {
+            const nx = xStart + idx * xStep;
+            const active = pulsePos >= idx - 0.15;
+            const ring = 18 + Math.sin(srT * 4 + idx) * 4;
+            if (active) {
+              sCtx.strokeStyle = 'rgba(52,211,153,0.35)';
+              sCtx.lineWidth = 2;
+              sCtx.beginPath(); sCtx.arc(nx, yMid, ring, 0, Math.PI * 2); sCtx.stroke();
+            }
+            sCtx.fillStyle = active ? '#10b981' : '#1e293b';
+            sCtx.strokeStyle = active ? '#6ee7b7' : 'rgba(148,163,184,0.4)';
+            sCtx.lineWidth = 2;
+            sCtx.beginPath(); sCtx.arc(nx, yMid, 12, 0, Math.PI * 2); sCtx.fill(); sCtx.stroke();
+            sCtx.fillStyle = '#e2e8f0';
+            sCtx.font = '600 12px ui-monospace, monospace';
+            sCtx.textAlign = 'center';
+            sCtx.fillText(label, nx, yMid + 38);
+          });
         }
         requestAnimationFrame(drawShowreel);
       };
