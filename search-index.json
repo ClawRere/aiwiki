@@ -3413,5 +3413,15 @@
     "title": "方法 / 工具与 Skill / #683 muse-active-learning",
     "url": "index.html#683",
     "text": "Muse 主动学习 Skill：任务卡住或结果不符时先查记忆、再去 GitHub 等来源找方法，经用户确认后试用，满意方法记进 memory/方法.md，用满 5 次改进 2 次提议升级独立 skill。纯 Markdown，MIT。只收录，未安装未运行。"
+  },
+  {
+    "title": "方法 / 工具与 Skill / #684 publish_moments",
+    "url": "index.html#684",
+    "text": "Muse 带图动态发布 Skill（shiker1996/muse-moment，MIT）：把公开 HTTPS 图片直链+用户认可配文发为动态，创建后必须读回验收系统头图、正文无 Markdown 图、只留一张图，提交成功不等于发布成功。只收录，未安装未运行。"
+  },
+  {
+    "title": "方法 / 工具与 Skill / #685 image_cdn_upload",
+    "url": "index.html#685",
+    "text": "图片上传公开 CDN Skill（shiker1996/muse-moment，MIT）：本地图片传到使用者自己的又拍云（S3 兼容接口，Node 18+ 内置模块），返回可匿名访问的 HTTPS 直链供发动态；凭证只存使用者自己的 .env。只收录，未安装未运行，未写任何凭证。"
   }
 ]
